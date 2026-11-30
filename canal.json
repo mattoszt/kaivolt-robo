@@ -79,7 +79,6 @@
    }
   },
   "slots": {
-   "2026-10-23-12": 1,
    "2026-10-24-12": 1,
    "2026-10-24-20": 1,
    "2026-10-26-20": 1,
@@ -98,9 +97,25 @@
    "2026-11-21-20": 1,
    "2026-11-25-20": 1,
    "2026-11-26-12": 1,
-   "2026-11-26-20": 1
+   "2026-11-26-20": 1,
+   "2026-11-29-20": 1
   },
   "fila_zap": [
+   {
+    "d": "29/11 21:38",
+    "n": "Hytoos brocas de carboneto de segurança para unhas, revestimento verde...",
+    "txt": "*Hytoos brocas de carboneto de segurança para unhas, revestimento verde...*\n\n💰 *R$ 22,99* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 5,0 · +2,2 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4mAlEJj\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "29/11 21:18",
+    "n": "MALETA FURADEIRA MULTI USO EASYCASE",
+    "txt": "*MALETA FURADEIRA MULTI USO EASYCASE*\n\n💰 *R$ 21,70* na Shopee\n⭐ 4,9 · +1,2 mil vendidos na loja\n\n👉 https://s.shopee.com.br/2gD4gtjxPA\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "29/11 20:58",
+    "n": "Zealot-S32Pro Mini Caixa de Som Bluetooth Portátil Sem Fio Coluna HIFI...",
+    "txt": "*Zealot-S32Pro Mini Caixa de Som Bluetooth Portátil Sem Fio Coluna HIFI...*\n\n💰 *R$ 149,99* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +781 vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4Wg1zbP\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
    {
     "d": "29/11 15:20",
     "n": "Cabeça de Corte Substituível para Barbeador Elétrico Masculino 5/6/7/8...",
@@ -235,21 +250,6 @@
     "d": "23/11 18:53",
     "n": "Kit 50/40/30/20/10 Cabides Para Roupas Em Aço Inoxidável Reforçados...",
     "txt": "*Kit 50/40/30/20/10 Cabides Para Roupas Em Aço Inoxidável Reforçados...*\n\n💰 *R$ 24,66* na Shopee\n⭐ 5,0 · +1,4 mil vendidos na loja\n\n👉 https://s.shopee.com.br/2gCx2q7rOq\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "23/11 18:33",
-    "n": "Luzes de tira led com 44 teclas controle remoto 1m 5m 10m 20m rgb fita led...",
-    "txt": "*Luzes de tira led com 44 teclas controle remoto 1m 5m 10m 20m rgb fita led...*\n\n💰 *R$ 16,69* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +33,6 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4T8282D\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "23/11 18:13",
-    "n": "Creme Modelador Forte #todecacho Cachos dos Sonhos 500ml",
-    "txt": "*Creme Modelador Forte #todecacho Cachos dos Sonhos 500ml*\n\n💰 *R$ 21,00* na Shopee\n⭐ 4,9 · +5,9 mil vendidos na loja\n\n👉 https://s.shopee.com.br/1qdnVEJaV4\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "22/11 21:51",
-    "n": "Carregador de carro usb 350w pd qc3.0 adaptador tipo c de carga rápida...",
-    "txt": "*Carregador de carro usb 350w pd qc3.0 adaptador tipo c de carga rápida...*\n\n💰 *R$ 18,29* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +18,4 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c39EYgTj\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
    }
   ],
   "garimpo": {
@@ -1614,7 +1614,7 @@
    "shp:40331456554": "2026-10-17",
    "1005007635222173": "2026-10-17",
    "shp:23997629367": "2026-10-17",
-   "1005009719281141": "2026-10-17",
+   "1005009719281141": "2026-11-30",
    "1005010759531585": "2026-10-17",
    "shp:18925092309": "2026-10-17",
    "1005012524162015": "2026-10-17",
@@ -1992,15 +1992,17 @@
    "shp:23097538559": "2026-11-28",
    "1005013393526107": "2026-11-29",
    "1005009649309024": "2026-11-29",
-   "1005007171011455": "2026-11-29"
+   "1005007171011455": "2026-11-29",
+   "1005010043983554": "2026-11-29",
+   "shp:18277247167": "2026-11-30"
   },
-  "kw": 867,
-  "ultimo": "2026-11-29 15:20",
+  "kw": 869,
+  "ultimo": "2026-11-29 21:38",
   "dia": {
    "d": "2026-11-29",
-   "n": 3
+   "n": 6
   },
-  "ml_n": 598,
+  "ml_n": 600,
   "ml_extras": [
    {
     "d": "09/10 12:41",
@@ -2010,7 +2012,7 @@
   ],
   "vez_ml": false,
   "vez": 2,
-  "shopee_n": 958,
+  "shopee_n": 962,
   "shopee_q": {
    "Celular": 69,
    "Tech": 69,
@@ -2018,10 +2020,10 @@
    "Games": 69,
    "Moda": 69,
    "Beleza": 69,
-   "Esportes": 68,
-   "Casa": 68,
-   "Eletro": 68,
-   "Ferramentas": 68,
+   "Esportes": 69,
+   "Casa": 69,
+   "Eletro": 69,
+   "Ferramentas": 69,
    "Carro": 68,
    "Pet": 68,
    "Brinquedos": 68,
