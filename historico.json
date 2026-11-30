@@ -133,7 +133,7 @@
   "2026-11-27": 16.1,
   "2026-11-28": 16.09,
   "2026-11-29": 16.09,
-  "2026-11-30": 16.09
+  "2026-11-30": 16.27
  },
  "cabo-usbc-100w": {
   "2026-09-26": 11.89,
@@ -201,7 +201,7 @@
   "2026-11-27": 13.14,
   "2026-11-28": 16.09,
   "2026-11-29": 11.34,
-  "2026-11-30": 11.34
+  "2026-11-30": 11.46
  },
  "fone-tws-anc": {
   "2026-09-26": 71.49,
@@ -269,7 +269,7 @@
   "2026-11-27": 75.59,
   "2026-11-28": 67.99,
   "2026-11-29": 75.99,
-  "2026-11-30": 67.99
+  "2026-11-30": 76.89
  },
  "mouse-gamer-rgb": {
   "2026-09-26": 25.99,
@@ -337,7 +337,7 @@
   "2026-11-27": 26.69,
   "2026-11-28": 26.69,
   "2026-11-29": 26.8,
-  "2026-11-30": 26.8
+  "2026-11-30": 27.1
  },
  "powerbank-20000": {
   "2026-09-26": 46.79,
@@ -609,7 +609,7 @@
   "2026-11-27": 10.01,
   "2026-11-28": 10.0,
   "2026-11-29": 10.05,
-  "2026-11-30": 10.05
+  "2026-11-30": 10.01
  },
  "headset-gamer": {
   "2026-09-26": 104.39,
@@ -826,7 +826,7 @@
   "2026-11-27": 39.19,
   "2026-11-28": 31.24,
   "2026-11-29": 31.24,
-  "2026-11-30": 39.39
+  "2026-11-30": 31.24
  },
  "caneta-stylus": {
   "2026-09-26": 31.69,
@@ -962,7 +962,7 @@
   "2026-11-27": 15.89,
   "2026-11-28": 15.89,
   "2026-11-29": 15.89,
-  "2026-11-30": 15.89
+  "2026-11-30": 15.99
  },
  "teclado-tablet": {
   "2026-09-26": 41.59,
@@ -1030,7 +1030,7 @@
   "2026-11-27": 44.91,
   "2026-11-28": 41.99,
   "2026-11-29": 41.99,
-  "2026-11-30": 41.99
+  "2026-11-30": 49.9
  },
  "fone-tws": {
   "2026-09-26": 29.19,
@@ -1234,7 +1234,7 @@
   "2026-11-27": 118.59,
   "2026-11-28": 115.65,
   "2026-11-29": 134.7,
-  "2026-11-30": 134.7
+  "2026-11-30": 117.6
  },
  "cabo-lightning": {
   "2026-09-26": 8.21,
@@ -1302,7 +1302,7 @@
   "2026-11-27": 10.31,
   "2026-11-28": 9.99,
   "2026-11-29": 10.0,
-  "2026-11-30": 10.0
+  "2026-11-30": 9.5
  },
  "mouse-sem-fio": {
   "2026-09-26": 17.89,
@@ -1370,7 +1370,7 @@
   "2026-11-27": 17.96,
   "2026-11-28": 18.58,
   "2026-11-29": 18.58,
-  "2026-11-30": 18.58
+  "2026-11-30": 20.79
  },
  "_anuncios": {
   "powerbank-10000|AliExpress|1005012621183397": {
@@ -1900,7 +1900,7 @@
    "2026-11-27": 28.0,
    "2026-11-28": 26.69,
    "2026-11-29": 26.8,
-   "2026-11-30": 26.8
+   "2026-11-30": 27.1
   },
   "mouse-gamer-rgb|Mercado Livre|MLB1813858157": {
    "2026-10-27": 104.54,
@@ -2044,7 +2044,7 @@
    "2026-11-27": 112.99,
    "2026-11-28": 109.71,
    "2026-11-29": 110.31,
-   "2026-11-30": 110.31
+   "2026-11-30": 111.59
   },
   "hub-usbc|AliExpress|1005007038224873": {
    "2026-09-27": 44.51,
@@ -2318,7 +2318,7 @@
    "2026-11-27": 79.4,
    "2026-11-28": 75.59,
    "2026-11-29": 75.99,
-   "2026-11-30": 75.99
+   "2026-11-30": 76.89
   },
   "fone-tws-anc|Mercado Livre|MLB5410636044": {
    "2026-10-27": 196.5,
@@ -2355,7 +2355,7 @@
    "2026-11-27": 177.66,
    "2026-11-28": 177.66,
    "2026-11-29": 177.66,
-   "2026-11-30": 177.66
+   "2026-11-30": 189.0
   },
   "fone-tws|AliExpress|1005012099786090": {
    "2026-09-27": 29.19,
@@ -2397,7 +2397,7 @@
    "2026-11-27": 112.8,
    "2026-11-28": 112.8,
    "2026-11-29": 112.8,
-   "2026-11-30": 112.8
+   "2026-11-30": 120.0
   },
   "caixa-som|AliExpress|1005007170742868": {
    "2026-09-27": 41.11
@@ -2631,7 +2631,7 @@
    "2026-11-27": 21.48,
    "2026-11-28": 20.42,
    "2026-11-29": 20.59,
-   "2026-11-30": 20.59
+   "2026-11-30": 20.79
   },
   "teclado-tablet|AliExpress|1005005820727589": {
    "2026-09-27": 44.08
@@ -2671,7 +2671,7 @@
    "2026-11-27": 10.83,
    "2026-11-28": 10.31,
    "2026-11-29": 10.35,
-   "2026-11-30": 10.35
+   "2026-11-30": 10.48
   },
   "caneta-stylus|AliExpress|1005012049621672": {
    "2026-09-27": 20.79,
@@ -2790,7 +2790,7 @@
    "2026-11-27": 66.19,
    "2026-11-28": 62.99,
    "2026-11-29": 63.39,
-   "2026-11-30": 63.39
+   "2026-11-30": 64.09
   },
   "suporte-tablet|AliExpress|1005012479790240": {
    "2026-09-27": 17.43,
@@ -3703,7 +3703,6 @@
    "2026-10-07": 19.98
   },
   "webcam-fullhd|Shopee|22994995312": {
-   "2026-10-23": 31.24,
    "2026-10-24": 31.24,
    "2026-10-25": 31.24,
    "2026-10-26": 31.24,
@@ -3737,7 +3736,8 @@
    "2026-11-25": 31.24,
    "2026-11-26": 31.24,
    "2026-11-28": 31.24,
-   "2026-11-29": 31.24
+   "2026-11-29": 31.24,
+   "2026-11-30": 31.24
   },
   "caixa-som|AliExpress|1005008660067934": {
    "2026-10-04": 45.19,
@@ -3779,7 +3779,7 @@
    "2026-11-27": 41.19,
    "2026-11-28": 39.19,
    "2026-11-29": 39.39,
-   "2026-11-30": 39.39
+   "2026-11-30": 39.8
   },
   "powerbank-magsafe|Shopee|22493919031": {
    "2026-10-05": 57.9,
@@ -3985,7 +3985,8 @@
    "2026-10-30": 118.9,
    "2026-10-31": 113.36,
    "2026-11-28": 115.65,
-   "2026-11-29": 116.28
+   "2026-11-29": 116.28,
+   "2026-11-30": 117.6
   },
   "carregador-20w|Shopee|17686068278": {
    "2026-10-08": 47.99
@@ -4076,7 +4077,8 @@
    "2026-11-25": 9.5,
    "2026-11-26": 9.5,
    "2026-11-27": 9.5,
-   "2026-11-29": 9.5
+   "2026-11-29": 9.5,
+   "2026-11-30": 9.5
   },
   "carregador-gan-65w|AliExpress|1005009295911745": {
    "2026-10-09": 67.99
@@ -4503,7 +4505,7 @@
    "2026-11-18": 12.0,
    "2026-11-25": 12.12,
    "2026-11-29": 11.34,
-   "2026-11-30": 11.34
+   "2026-11-30": 11.46
   },
   "carregador-20w|AliExpress|1005007540029137": {
    "2026-10-28": 15.04,
@@ -4533,7 +4535,7 @@
    "2026-11-27": 16.99,
    "2026-11-28": 16.1,
    "2026-11-29": 16.09,
-   "2026-11-30": 16.09
+   "2026-11-30": 16.27
   },
   "webcam-fullhd|AliExpress|1005006782749985": {
    "2026-10-29": 47.89,
@@ -4667,7 +4669,7 @@
    "2026-11-27": 129.83,
    "2026-11-28": 123.57,
    "2026-11-29": 123.57,
-   "2026-11-30": 123.57
+   "2026-11-30": 124.96
   },
   "teclado-tablet|AliExpress|1005012115918227": {
    "2026-11-02": 57.59,
@@ -4732,7 +4734,8 @@
    "2026-11-17": 10.69,
    "2026-11-18": 10.89,
    "2026-11-20": 10.44,
-   "2026-11-21": 10.44
+   "2026-11-21": 10.44,
+   "2026-11-30": 10.01
   },
   "suporte-tablet|AliExpress|1005006994519669": {
    "2026-11-06": 15.99,
@@ -4742,7 +4745,7 @@
    "2026-11-27": 15.89,
    "2026-11-28": 15.89,
    "2026-11-29": 15.89,
-   "2026-11-30": 15.89
+   "2026-11-30": 16.01
   },
   "teclado-tablet|AliExpress|1005006966444204": {
    "2026-11-07": 57.49,
@@ -4802,7 +4805,7 @@
    "2026-11-27": 100.59,
    "2026-11-28": 95.19,
    "2026-11-29": 95.69,
-   "2026-11-30": 95.69
+   "2026-11-30": 96.79
   },
   "fone-tws|Shopee|40331456554": {
    "2026-11-10": 20.63,
@@ -4966,7 +4969,7 @@
    "2026-11-27": 32.49,
    "2026-11-28": 30.99,
    "2026-11-29": 31.1,
-   "2026-11-30": 31.1
+   "2026-11-30": 31.49
   },
   "cabo-usbc-100w|AliExpress|1005010452468706": {
    "2026-11-19": 10.33,
@@ -5022,7 +5025,8 @@
    "2026-11-25": 60.11,
    "2026-11-26": 60.11,
    "2026-11-27": 58.85,
-   "2026-11-28": 55.99
+   "2026-11-28": 55.99,
+   "2026-11-30": 56.63
   },
   "fone-tws|Shopee|23798855636": {
    "2026-11-23": 22.22,
@@ -5083,11 +5087,14 @@
    "2026-11-30": 40.99
   },
   "powerbank-10000|AliExpress|1005010051122475": {
-   "2026-11-30": 60.69
+   "2026-11-30": 65.86
+  },
+  "cabo-usbc-100w|Shopee|58269836450": {
+   "2026-11-30": 15.99
   }
  },
  "_meta": {
-  "ultimo_total": 21
+  "ultimo_total": 20
  },
  "_divulgacao": {
   "postados": {
@@ -5150,14 +5157,14 @@
   }
  },
  "_achados_meta": {
-  "n": 2411,
-  "ali_n": 5003,
+  "n": 2412,
+  "ali_n": 5008,
   "ali_q": {
-   "Beleza": 338,
-   "Esportes": 338,
-   "Casa": 338,
-   "Eletro": 338,
-   "Ferramentas": 338,
+   "Beleza": 339,
+   "Esportes": 339,
+   "Casa": 339,
+   "Eletro": 339,
+   "Ferramentas": 339,
    "Carro": 338,
    "Pet": 338,
    "Brinquedos": 338,
@@ -5168,16 +5175,16 @@
    "Games": 338,
    "Moda": 338
   },
-  "shopee_n": 7560,
+  "shopee_n": 7568,
   "shopee_q": {
-   "Celular": 540,
-   "Tech": 540,
-   "Áudio e TV": 540,
-   "Games": 540,
-   "Moda": 540,
-   "Beleza": 540,
-   "Esportes": 540,
-   "Casa": 540,
+   "Celular": 541,
+   "Tech": 541,
+   "Áudio e TV": 541,
+   "Games": 541,
+   "Moda": 541,
+   "Beleza": 541,
+   "Esportes": 541,
+   "Casa": 541,
    "Eletro": 540,
    "Ferramentas": 540,
    "Carro": 540,
@@ -5215,1054 +5222,6 @@
    "cat": "Áudio e TV",
    "ic": "🎧"
   },
-  "ali:1005008406508136": {
-   "n": "Capa de Substituição para Gamepad Nintendo Switch, Carcaça...",
-   "t": "Capa de Substituição para Gamepad Nintendo Switch, Carcaça Transparente para Controle Joy-con, Proteção para o Controle Esquerdo e Direito",
-   "g": "Games",
-   "loja": "AliExpress",
-   "por": 21.11,
-   "nota": 4.9,
-   "vendas": 1072,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S0b335ac307bc4b67b58221ae9f089f86o.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4mU9kCZ",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005007038380500": {
-   "n": "Capa protetora dividida tpu para nintendo switch, console de jogos...",
-   "t": "Capa protetora dividida tpu para nintendo switch, console de jogos oled, joypad, capa de pele transparente, acessórios protetores de moldura",
-   "g": "Games",
-   "loja": "AliExpress",
-   "por": 20.79,
-   "nota": 4.9,
-   "vendas": 995,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S7dff3a9fa801447b830d857d1f0454cex.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3uJFmUt",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006996627656": {
-   "n": "Capa Protetora Transparente de TPU Macio para Console Nintendo Switch...",
-   "t": "Capa Protetora Transparente de TPU Macio para Console Nintendo Switch OLED, Protetor de Carcaça Dividida para Acessórios NS Switch",
-   "g": "Games",
-   "loja": "AliExpress",
-   "por": 19.99,
-   "nota": 4.9,
-   "vendas": 985,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S96b32aae24f74d8597545e3979b5aaf9U.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3Ra97wp",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010044193317": {
-   "n": "Universal Limited Game Controller Bag, Carregando Saco De...",
-   "t": "Universal Limited Game Controller Bag, Carregando Saco De Armazenamento, Protetor Zipper Case, Nintendo Switch Pro, PS4, Xbox One, Novo",
-   "g": "Games",
-   "loja": "AliExpress",
-   "por": 31.19,
-   "nota": 4.9,
-   "vendas": 982,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S5d571b4a666e4b968d61194c500bd66b1.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3n9b8gv",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006996193806": {
-   "n": "Cintos masculinos de alta qualidade couro genuíno longo grande pino...",
-   "t": "Cintos masculinos de alta qualidade couro genuíno longo grande pino fivela de metal fivela automática cintos masculinos cinta masculina",
-   "g": "Moda",
-   "loja": "AliExpress",
-   "por": 32.69,
-   "nota": 4.9,
-   "vendas": 1991,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S064783f58f734f80ba1afccebab7395bS.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c2yUNvLL",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006861075150": {
-   "n": "Couro masculino de alta qualidade fivela jeans couro casual cinto de...",
-   "t": "Couro masculino de alta qualidade fivela jeans couro casual cinto de negócios denim cinto de moda masculina 2025 novo",
-   "g": "Moda",
-   "loja": "AliExpress",
-   "por": 24.09,
-   "nota": 4.9,
-   "vendas": 1926,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S17ab1f33f17d4d94a23ff4385790a3547.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4SygFFF",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005008145001144": {
-   "n": "Masculino feminino 2.4 2.8 3.0 3.5 cm de largura cinto sem fivela...",
-   "t": "Masculino feminino 2.4 2.8 3.0 3.5 cm de largura cinto sem fivela para fivela automática cintos de couro pu de alta qualidade tiras corporai",
-   "g": "Moda",
-   "loja": "AliExpress",
-   "por": 18.14,
-   "nota": 4.9,
-   "vendas": 1907,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S09863c9ebb5345e19f761f6beaf587933.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4P2emvF",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005007011764360": {
-   "n": "Cinto de couro genuíno real para homens plus size 170 160 150 140...",
-   "t": "Cinto de couro genuíno real para homens plus size 170 160 150 140 130cm cintos de alta qualidade homens cowskin moda cinta jeans masculinos",
-   "g": "Moda",
-   "loja": "AliExpress",
-   "por": 36.51,
-   "nota": 4.9,
-   "vendas": 1820,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S8be5215c2ee94b76b171e940e9837809l.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3sGdpdn",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005007010372495": {
-   "n": "360 ° Vaporizador Facial Rotativo de Névoa Quente, Instrumento de...",
-   "t": "360 °   Vaporizador Facial Rotativo de Névoa Quente, Instrumento de Beleza Multifuncional para Spa em Casa, Hidratação Profunda para Cuidado",
-   "g": "Beleza",
-   "loja": "AliExpress",
-   "por": 160.99,
-   "nota": 4.9,
-   "vendas": 530,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S6d49473f747a4f99a2b447acfc8e7c8fr.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c32cSJQp",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Beleza",
-   "ic": "💄",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006863788773": {
-   "n": "3 pçs/set, cinto de tensão de yoga, faixa elástica de resistência de...",
-   "t": "3 pçs/set, cinto de tensão de yoga, faixa elástica de resistência de fitness para homens mulheres, cinto de estiramento de yoga para treinam",
-   "g": "Esportes",
-   "loja": "AliExpress",
-   "por": 29.59,
-   "nota": 4.9,
-   "vendas": 2681,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S0a2327e6507b447a8d3d7c6cf619ac27o.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3GXnmKV",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006995365103": {
-   "n": "Conjunto de 11 Faixas de Resistência TPE, Faixas de Resistência com...",
-   "t": "Conjunto de 11 Faixas de Resistência TPE, Faixas de Resistência com Âncora para Porta, Alças, Bolsa de Transporte, Faixas para Pernas e Torn",
-   "g": "Esportes",
-   "loja": "AliExpress",
-   "por": 41.69,
-   "nota": 4.9,
-   "vendas": 1909,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S1c91a3f845ac4db4bd0929b6f485c35fh.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4DtkNQt",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005008406021875": {
-   "n": "Alça de tornozelo para máquina de cabos com conjunto de faixas de...",
-   "t": "Alça de tornozelo para máquina de cabos com conjunto de faixas de resistência, equipamento ajustável para exercícios de glúteos e pernas, po",
-   "g": "Esportes",
-   "loja": "AliExpress",
-   "por": 27.99,
-   "nota": 4.9,
-   "vendas": 914,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd6a78c852da14d018bb05be8a7355b6d4.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3eQ4OhF",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010043944957": {
-   "n": "Conjunto de faixas de resistência para exercícios, com 5 níveis de...",
-   "t": "Conjunto de faixas de resistência para exercícios, com 5 níveis de resistência, adequado para a pele, para fitness interno, treinamento de f",
-   "g": "Esportes",
-   "loja": "AliExpress",
-   "por": 22.81,
-   "nota": 4.9,
-   "vendas": 680,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S350dec1391f940bc931288ad5ae2cc2bP.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3adYSvx",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": [
-    {
-     "loja": "Shopee",
-     "por": 13.99,
-     "nota": 4.9,
-     "vendas": 726,
-     "t": "2 Thera Band Faixa Elástica 1,5 Metro Para Exercícios Multifuncionais",
-     "link": "https://s.shopee.com.br/4qHbAdwIW6",
-     "sim": true
-    }
-   ]
-  },
-  "shp:18277247167": {
-   "n": "MALETA FURADEIRA MULTI USO EASYCASE",
-   "t": "MALETA FURADEIRA MULTI USO EASYCASE",
-   "g": "Ferramentas",
-   "loja": "Shopee",
-   "por": 21.7,
-   "nota": 4.9,
-   "vendas": 1245,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-loygd8qoerw22e",
-   "od": 0,
-   "link": "https://s.shopee.com.br/2gD4gtjxPA",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧",
-   "cmp_em": "2026-11-29T21:30+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:22694425770": {
-   "n": "Kit 05 Flanela Microfibra Automotiva 30x40 30x60 600GSM Pano de...",
-   "t": "Kit 05 Flanela Microfibra Automotiva 30x40 30x60 600GSM Pano de Limpeza Automotivo Toalha para Lavar e Secar Carro Moto",
-   "g": "Carro",
-   "loja": "Shopee",
-   "por": 29.9,
-   "nota": 4.9,
-   "vendas": 608,
-   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi4k9q7nbi82c5",
-   "od": 0,
-   "link": "https://s.shopee.com.br/2qWUtD0vC0",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Carro",
-   "ic": "🚗",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:49016468248": {
-   "n": "Kit Restauração Farol Automotivo 100ml Copo Atomizador Vapor Polímero...",
-   "t": "Kit Restauração Farol Automotivo 100ml Copo Atomizador Vapor Polímero Revitalizante Reparo Farol Amarelado",
-   "g": "Carro",
-   "loja": "Shopee",
-   "por": 77.99,
-   "nota": 4.9,
-   "vendas": 461,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-8258s-ms6r98iegqh3ac",
-   "od": 0,
-   "link": "https://s.shopee.com.br/3B9LHozeW6",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Carro",
-   "ic": "🚗",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:58270327110": {
-   "n": "Kit Cera Automotiva Alien Ind Lataria + Plástico Riscos Queimados...",
-   "t": "Kit Cera Automotiva Alien Ind Lataria + Plástico Riscos Queimados Ressacado Revitalizador",
-   "g": "Carro",
-   "loja": "Shopee",
-   "por": 31.99,
-   "nota": 4.9,
-   "vendas": 453,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-825b3-mu89uqp2exoja3",
-   "od": 0,
-   "link": "https://s.shopee.com.br/7KyuFTjn3w",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Carro",
-   "ic": "🚗",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:22194960434": {
-   "n": "Kit (1) (2) (3) Toalhas de Secagem Automotiva 400 GSM Dupla Camada...",
-   "t": "Kit (1) (2) (3) Toalhas de Secagem Automotiva 400 GSM Dupla Camada 70x50cm Microfibra Grande",
-   "g": "Carro",
-   "loja": "Shopee",
-   "por": 23.92,
-   "nota": 4.9,
-   "vendas": 439,
-   "img": "https://cf.shopee.com.br/file/br-11134201-820m5-muwdswzt4poh87",
-   "od": 0,
-   "link": "https://s.shopee.com.br/7AfU3AkQP1",
-   "visto": "2026-11-28T16:56+00:00",
-   "cat": "Carro",
-   "ic": "🚗",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010589611563": {
-   "n": "Ferro a vapor portátil para roupas, engomar multifuncional, máquina...",
-   "t": "Ferro a vapor portátil para roupas, engomar multifuncional, máquina portátil para viagem, engomar roupas",
-   "g": "Eletro",
-   "loja": "AliExpress",
-   "por": 234.12,
-   "nota": 4.9,
-   "vendas": 2831,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S1a7fec7630374b19893eac2758c846daN.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4C8SbhB",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Eletro",
-   "ic": "🍳",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005011824420963": {
-   "n": "Ferro a vapor portátil para roupas, engomar multifuncional, máquina...",
-   "t": "Ferro a vapor portátil para roupas, engomar multifuncional, máquina portátil para viagem, engomar roupas",
-   "g": "Eletro",
-   "loja": "AliExpress",
-   "por": 234.79,
-   "nota": 4.9,
-   "vendas": 2823,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S1a7fec7630374b19893eac2758c846daN.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4KqH9M9",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Eletro",
-   "ic": "🍳",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010109598611": {
-   "n": "Mini Vaporizador de Roupas Portátil, Ferro de Passar a Vapor 2 em 1...",
-   "t": "Mini Vaporizador de Roupas Portátil, Ferro de Passar a Vapor 2 em 1 para Uso Doméstico e em Viagens, Ferro a Vapor Prático para Remover Ruga",
-   "g": "Eletro",
-   "loja": "AliExpress",
-   "por": 159.99,
-   "nota": 4.9,
-   "vendas": 1694,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Se2a09d8a2d21459ebfdd4589b3dbcc72V.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3u8o67n",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Eletro",
-   "ic": "🍳",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005012374536344": {
-   "n": "Vaporizador a vácuo de alta potência, 1000W, com função de passar a...",
-   "t": "Vaporizador a vácuo de alta potência, 1000W, com função de passar a ferro a vapor e a seco, vaporizador portátil para roupas, ideal para ali",
-   "g": "Eletro",
-   "loja": "AliExpress",
-   "por": 323.99,
-   "nota": 4.9,
-   "vendas": 1262,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S37ca9476a607491fb240f01752c03ff94.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3BgTUnB",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Eletro",
-   "ic": "🍳",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006861039290": {
-   "n": "Ht208a/d ac/dc medidor de braçadeira digital multímetro pinza...",
-   "t": "Ht208a/d ac/dc medidor de braçadeira digital multímetro pinza amperimétrica true rms alta precisão capacitância ncv ohm hz tester",
-   "g": "Ferramentas",
-   "loja": "AliExpress",
-   "por": 209.61,
-   "nota": 4.9,
-   "vendas": 1764,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb16796db87394e548ee14debbaf77b3ej.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4oa89MV",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006863890126": {
-   "n": "Multímetro Digital A3005+B20 Profissional com Caneta de Teste de...",
-   "t": "Multímetro Digital A3005+B20 Profissional com Caneta de Teste de Tensão Isolada, Testador de Tensão AC/DC Sem Contato e Chave de Fenda de Po",
-   "g": "Ferramentas",
-   "loja": "AliExpress",
-   "por": 41.79,
-   "nota": 4.9,
-   "vendas": 1666,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sba4723cf26c644fba368d70bd65eed72O.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3k84mtx",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006997348716": {
-   "n": "Multímetro Digital ANENG A3006 Tipo Caneta, Mini, 4000 Contagens...",
-   "t": "Multímetro Digital ANENG A3006 Tipo Caneta, Mini, 4000 Contagens, Profissional, Teste de Tensão AC/DC, Ohm, Diodo, Capacitância, Resistência",
-   "g": "Ferramentas",
-   "loja": "AliExpress",
-   "por": 39.39,
-   "nota": 4.9,
-   "vendas": 1576,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S336f26ba08f54d7aa839a97470589b6dE.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4c6qnlf",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧",
-   "cmp_em": "2026-11-30T02:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005012010965795": {
-   "n": "Multímetro Digital Profissional ANENG, Testador de Tensão e Corrente...",
-   "t": "Multímetro Digital Profissional ANENG, Testador de Tensão e Corrente AC/DC, Medidor de Ohms, Buzzer, Função de Retenção de Dados, Tela LCD R",
-   "g": "Ferramentas",
-   "loja": "AliExpress",
-   "por": 29.49,
-   "nota": 4.9,
-   "vendas": 1507,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S9eb2366e3fc445348d8303c018c031fbW.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3WskTDX",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧"
-  },
-  "ali:1005012258513651": {
-   "n": "Spray Profissional para Interior de Carros, Cuidado Suave e Neutro...",
-   "t": "Spray Profissional para Interior de Carros, Cuidado Suave e Neutro para Revestimentos de Assentos e Tetos, Renovação Geral de Interiores par",
-   "g": "Carro",
-   "loja": "AliExpress",
-   "por": 23.36,
-   "nota": 4.9,
-   "vendas": 5008,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Se8f8ad5e7d7b41e1806e17ecb71e47bf1.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3CyRcOV",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Carro",
-   "ic": "🚗"
-  },
-  "ali:1005013255439853": {
-   "n": "Capa de Assento Dianteiro para Carro, Antiderrapante, Tipo Toalha...",
-   "t": "Capa de Assento Dianteiro para Carro, Antiderrapante, Tipo Toalha, para Caminhão e SUV",
-   "g": "Carro",
-   "loja": "AliExpress",
-   "por": 67.89,
-   "nota": 4.9,
-   "vendas": 2605,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Saab0f1f50a7248288c5b5f44b6ade809D.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3GZsuZT",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Carro",
-   "ic": "🚗"
-  },
-  "ali:1005008721457352": {
-   "n": "Almofadas de Silicone Macias e Elásticas Multiuso para Assentos de...",
-   "t": "Almofadas de Silicone Macias e Elásticas Multiuso para Assentos de Carro, Capas Removíveis com Zíperes Duráveis, Antiderrapantes e Decorativ",
-   "g": "Carro",
-   "loja": "AliExpress",
-   "por": 65.29,
-   "nota": 4.9,
-   "vendas": 2303,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S6782a72c469044ca92862c33f1ef501d5.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3dxOmil",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Carro",
-   "ic": "🚗"
-  },
-  "ali:1005010759373892": {
-   "n": "Capa Protetora Multifuncional para Assento de Carro em Couro PU...",
-   "t": "Capa Protetora Multifuncional para Assento de Carro em Couro PU, Protetor Anti-Chute com Bolsos, Bolsa de Armazenamento para Encosto de Asse",
-   "g": "Carro",
-   "loja": "AliExpress",
-   "por": 44.59,
-   "nota": 4.9,
-   "vendas": 2200,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S7da96159ed4d430cb9b70251e08eea3a5.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c2zEVwiV",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Carro",
-   "ic": "🚗"
-  },
-  "ali:1005008248109446": {
-   "n": "2.2l carregamento sem fio indução gato e cão alimentador de água...",
-   "t": "2.2l carregamento sem fio indução gato e cão alimentador de água carregamento indução grande capacidade pet bebedouro tigela",
-   "g": "Pet",
-   "loja": "AliExpress",
-   "por": 159.99,
-   "nota": 4.9,
-   "vendas": 578,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd281baabbf594a7bade0d9552aad8d545.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3TAp62V",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Pet",
-   "ic": "🐾"
-  },
-  "ali:1005007987714459": {
-   "n": "Bebedouro automático para animais de estimação, tigela para água com...",
-   "t": "Bebedouro automático para animais de estimação, tigela para água com filtro, alimentado por USB, elétrico, silencioso, dispensador de água p",
-   "g": "Pet",
-   "loja": "AliExpress",
-   "por": 70.29,
-   "nota": 4.9,
-   "vendas": 576,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S572ad0d619e8440f8bc01493f14c51a0q.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c2QopGOH",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Pet",
-   "ic": "🐾"
-  },
-  "ali:1005007823638057": {
-   "n": "Filtro da fonte de água do gato do bloco 6/12, filtros da...",
-   "t": "Filtro da fonte de água do gato do bloco 6/12, filtros da substituição do filtro da fonte do animal de estimação compatíveis com a fonte de ",
-   "g": "Pet",
-   "loja": "AliExpress",
-   "por": 27.69,
-   "nota": 4.9,
-   "vendas": 549,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Se18aabd9e7e649cdb23058fb1d765e13S.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c36bLy5b",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Pet",
-   "ic": "🐾"
-  },
-  "ali:1005008554604569": {
-   "n": "Filtro de Reposição para Bebedouro de Gatos, Pacote com 4/8 Filtros...",
-   "t": "Filtro de Reposição para Bebedouro de Gatos, Pacote com 4/8 Filtros Compatíveis com Bebedouro Automático Quadrado de 2.5L para Cães e Gatos",
-   "g": "Pet",
-   "loja": "AliExpress",
-   "por": 23.03,
-   "nota": 4.9,
-   "vendas": 517,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S277b05c7579149babb61465675ce9f398.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4OLqWQd",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Pet",
-   "ic": "🐾"
-  },
-  "ali:1005012043874130": {
-   "n": "Quebra-Cabeça Personalizado para Dropshipping: Crie Seu Próprio...",
-   "t": "Quebra-Cabeça Personalizado para Dropshipping: Crie Seu Próprio Quebra-Cabeça com Foto Personalizada, Brinquedo DIY para Crianças, Melhor Pr",
-   "g": "Brinquedos",
-   "loja": "AliExpress",
-   "por": 62.99,
-   "nota": 5.0,
-   "vendas": 1239,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S23b00eee86db4492b982bd1a9fe7b199I.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c44KGHol",
-   "visto": "2026-11-28T22:49+00:00",
-   "cmp_em": "2026-11-28T22:49+00:00",
-   "cmp_v": 7,
-   "cmp": [],
-   "cat": "Brinquedos",
-   "ic": "🧸"
-  },
-  "ali:1005007344886615": {
-   "n": "Brinquedo de laço de madeira educacional frutas rosqueamento...",
-   "t": "Brinquedo de laço de madeira educacional frutas rosqueamento atividade quebra-cabeças estudando habilidade motora fina carro brinquedo conju",
-   "g": "Brinquedos",
-   "loja": "AliExpress",
-   "por": 16.69,
-   "nota": 4.9,
-   "vendas": 1654,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S9b1327e3ae60438998ba642bfce9972bY.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3TeOuY1",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Brinquedos",
-   "ic": "🧸"
-  },
-  "ali:1005006994618519": {
-   "n": "Ovos parafusos 3d quebra-cabeça montessori aprendizagem educação...",
-   "t": "Ovos parafusos 3d quebra-cabeça montessori aprendizagem educação matemática brinquedos crianças forma jogo inteligente para crianças present",
-   "g": "Brinquedos",
-   "loja": "AliExpress",
-   "por": 19.79,
-   "nota": 4.9,
-   "vendas": 1592,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S575bb0e459bc4badb2e3882f9b021a020.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c31o9Vf3",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Brinquedos",
-   "ic": "🧸"
-  },
-  "ali:1005012010835993": {
-   "n": "Cubo Mágico Série Moyu Meilong MFJS, Cubo Mágico de Formato Especial...",
-   "t": "Cubo Mágico Série Moyu Meilong MFJS, Cubo Mágico de Formato Especial 2x2 3x3 4x4 5x5 6x6 7x7, Brinquedo Educativo para Crianças, Presente",
-   "g": "Brinquedos",
-   "loja": "AliExpress",
-   "por": 17.14,
-   "nota": 4.9,
-   "vendas": 1399,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd56e3affc7c941928953de425c7c4b21m.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3HuOaV3",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Brinquedos",
-   "ic": "🧸"
-  },
-  "shp:58254729932": {
-   "n": "Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 AL-006",
-   "t": "Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 AL-006",
-   "g": "Áudio e TV",
-   "loja": "Shopee",
-   "por": 30.96,
-   "nota": 4.9,
-   "vendas": 2999,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-8260z-mkcuz65ruigy31",
-   "od": 0,
-   "link": "https://s.shopee.com.br/8fUDogvJbR",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Áudio e TV",
-   "ic": "🎧"
-  },
-  "shp:58256624715": {
-   "n": "Rádio Portátil Bluetooth Painel Solar com lanterna BT TF USB Radio...",
-   "t": "Rádio Portátil Bluetooth Painel Solar com lanterna BT TF USB Radio Retro Caixa de Som Usb Sd Am Fm multimídia",
-   "g": "Áudio e TV",
-   "loja": "Shopee",
-   "por": 98.99,
-   "nota": 4.9,
-   "vendas": 2921,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lt-muu0n0vx0wzk1e",
-   "od": 0,
-   "link": "https://s.shopee.com.br/9AQUPbtPaY",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Áudio e TV",
-   "ic": "🎧"
-  },
-  "shp:19199870733": {
-   "n": "INOVA Caixa De Som Bluetooth Tws Estéreo Alta Hifi Longa Duração IPX6...",
-   "t": "INOVA Caixa De Som Bluetooth Tws Estéreo Alta Hifi Longa Duração IPX6 Speaker Portátil Som Potente Casa Caixa Som P2 FM",
-   "g": "Áudio e TV",
-   "loja": "Shopee",
-   "por": 79.99,
-   "nota": 4.9,
-   "vendas": 1735,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820ma-mntlub0nek1tc4",
-   "od": 0,
-   "link": "https://s.shopee.com.br/9fMmfJi32q",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Áudio e TV",
-   "ic": "🎧"
-  },
-  "shp:22094981741": {
-   "n": "Caixa de Som Portátil Bluetooth 50W TWS LED/USB/SD/FM com Graves...",
-   "t": "Caixa de Som Portátil Bluetooth 50W TWS LED/USB/SD/FM com Graves Potentes",
-   "g": "Áudio e TV",
-   "loja": "Shopee",
-   "por": 50.96,
-   "nota": 4.9,
-   "vendas": 1419,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820m8-mnd3euz4ngn858",
-   "od": 0,
-   "link": "https://s.shopee.com.br/5qA46GwdpF",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Áudio e TV",
-   "ic": "🎧"
-  },
-  "shp:58206456372": {
-   "n": "mochila saco masculina e feminina sport bolsa sacola impermeavel...",
-   "t": "mochila saco masculina e feminina sport bolsa sacola impermeavel bolsa de costas",
-   "g": "Moda",
-   "loja": "Shopee",
-   "por": 17.99,
-   "nota": 4.9,
-   "vendas": 1300,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lj-mvorff4puxvn3a",
-   "od": 0,
-   "link": "https://s.shopee.com.br/AKcWDIWmXA",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Moda",
-   "ic": "👟"
-  },
-  "shp:58257736580": {
-   "n": "Mochila Pochete Tática Masculina Impermeável Preta Versátil - Bolsa...",
-   "t": "Mochila Pochete Tática Masculina Impermeável Preta Versátil - Bolsa de Peito Esportiva",
-   "g": "Moda",
-   "loja": "Shopee",
-   "por": 39.99,
-   "nota": 4.9,
-   "vendas": 946,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-825zy-mmia18yollhh62",
-   "od": 0,
-   "link": "https://s.shopee.com.br/6L6NRwm0eW",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Moda",
-   "ic": "👟"
-  },
-  "shp:23398887391": {
-   "n": "3 metro de tecido Bagum Napa, impermeável ótimo para bolsas, mochilas...",
-   "t": "3 metro de tecido Bagum Napa, impermeável ótimo para bolsas, mochilas e decorações 1,40cm de largura",
-   "g": "Moda",
-   "loja": "Shopee",
-   "por": 37.58,
-   "nota": 4.9,
-   "vendas": 939,
-   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf181v6p4kxz43",
-   "od": 0,
-   "link": "https://s.shopee.com.br/6fjDqYkjyo",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Moda",
-   "ic": "👟"
-  },
-  "shp:58202297715": {
-   "n": "Mochila Transversal Masculina - Bolsa de Peito Multifuncional...",
-   "t": "Mochila Transversal Masculina - Bolsa de Peito Multifuncional Impermeável",
-   "g": "Moda",
-   "loja": "Shopee",
-   "por": 29.9,
-   "nota": 4.9,
-   "vendas": 716,
-   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mii8ujlunw1ud7",
-   "od": 0,
-   "link": "https://s.shopee.com.br/3VmC4jwnPH",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Moda",
-   "ic": "👟"
-  },
-  "shp:23093627719": {
-   "n": "Mochila Chl Couro GRANDE 45L Urbana Impermeável 6 Bolsos",
-   "t": "Mochila Chl Couro GRANDE 45L Urbana Impermeável 6 Bolsos",
-   "g": "Moda",
-   "loja": "Shopee",
-   "por": 75.77,
-   "nota": 4.8,
-   "vendas": 1153,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-7ra1q-m4ntg3ytt847e2",
-   "od": 0,
-   "link": "https://s.shopee.com.br/9zzfogY3D8",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Moda",
-   "ic": "👟"
-  },
-  "shp:26744903175": {
-   "n": "Escova Secadora 110/220v Alisador Elétrica Escova de ar quente...",
-   "t": "Escova Secadora 110/220v Alisador Elétrica Escova de ar quente Modeladores de cabelo Com 3 Em1 Hair",
-   "g": "Beleza",
-   "loja": "Shopee",
-   "por": 50.48,
-   "nota": 4.9,
-   "vendas": 590,
-   "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvzdk1sh8v0mbe",
-   "od": 0,
-   "link": "https://s.shopee.com.br/2gD55DHZDt",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Beleza",
-   "ic": "💄"
-  },
-  "shp:57358539921": {
-   "n": "Escova Alisadora e Modelador de Cachos 3 em 1 Térmica 38mm com Íons...",
-   "t": "Escova Alisadora e Modelador de Cachos 3 em 1 Térmica 38mm com Íons 120–200°C",
-   "g": "Beleza",
-   "loja": "Shopee",
-   "por": 139.99,
-   "nota": 4.9,
-   "vendas": 247,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-81zvn-mmvjhnnsb8jmc4",
-   "od": 0,
-   "link": "https://s.shopee.com.br/6L6NRx3bmx",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Beleza",
-   "ic": "💄"
-  },
-  "shp:58220569058": {
-   "n": "Escova Alisadora Bivolt 5 em 1 Profissional Anti Frizz Alinha Modela...",
-   "t": "Escova Alisadora Bivolt 5 em 1 Profissional Anti Frizz Alinha Modela Hidrata",
-   "g": "Beleza",
-   "loja": "Shopee",
-   "por": 21.99,
-   "nota": 4.8,
-   "vendas": 766,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-825aj-mu9zmkgdf7cx5a",
-   "od": 0,
-   "link": "https://s.shopee.com.br/30pvTpGIXz",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Beleza",
-   "ic": "💄"
-  },
-  "shp:58251587379": {
-   "n": "Escova Secadora de Cabelo 4 em 1 110V/220V – Alisador Elétrico Quente...",
-   "t": "Escova Secadora de Cabelo 4 em 1 110V/220V – Alisador Elétrico Quente e Modelador",
-   "g": "Beleza",
-   "loja": "Shopee",
-   "por": 89.99,
-   "nota": 4.8,
-   "vendas": 581,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-822zg-mhxpddzrrfuq41",
-   "od": 0,
-   "link": "https://s.shopee.com.br/2LaEgbIptn",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Beleza",
-   "ic": "💄"
-  },
-  "shp:20297918515": {
-   "n": "Escova de cabelo Secadora de Cabelo 110V/220V Alisador Elétrica...",
-   "t": "Escova de cabelo Secadora de Cabelo 110V/220V Alisador Elétrica Quente  Prancha alisadora de cabelo",
-   "g": "Beleza",
-   "loja": "Shopee",
-   "por": 50.99,
-   "nota": 4.8,
-   "vendas": 491,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1tsmarnqvbc3a",
-   "od": 0,
-   "link": "https://s.shopee.com.br/4qHZfC9JpU",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Beleza",
-   "ic": "💄"
-  },
-  "shp:22197447035": {
-   "n": "Luva Goleiro Futebol Infantil Kids Campo Importada Drb Rk3.0",
-   "t": "Luva Goleiro Futebol Infantil Kids Campo Importada Drb Rk3.0",
-   "g": "Esportes",
-   "loja": "Shopee",
-   "por": 33.99,
-   "nota": 4.9,
-   "vendas": 1709,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lto12ps9zmew20",
-   "od": 0,
-   "link": "https://s.shopee.com.br/3B9Lg8XGJn",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️"
-  },
-  "shp:21499188888": {
-   "n": "Par Caneleira Tornozeleira de Peso 2kg Fit Life",
-   "t": "Par Caneleira Tornozeleira de Peso 2kg Fit Life",
-   "g": "Esportes",
-   "loja": "Shopee",
-   "por": 25.92,
-   "nota": 4.9,
-   "vendas": 1244,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lg-mpxvdconv5ds28",
-   "od": 0,
-   "link": "https://s.shopee.com.br/40iSffU5d2",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️"
-  },
-  "shp:19997627950": {
-   "n": "PAR Caneleira de Peso Tornozeleira Musculaçao Ginastica Exercicios...",
-   "t": "PAR Caneleira de Peso Tornozeleira Musculaçao Ginastica Exercicios Treino Profissional Academia",
-   "g": "Esportes",
-   "loja": "Shopee",
-   "por": 27.0,
-   "nota": 4.9,
-   "vendas": 1189,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lw-mqxwd9fcwdfo70",
-   "od": 0,
-   "link": "https://s.shopee.com.br/3qP2TMUixz",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️"
-  },
-  "shp:3290332989": {
-   "n": "Caneleira Com Peso 1kg Par Tornozeleira Peso Treino Exercício...",
-   "t": "Caneleira Com Peso 1kg Par Tornozeleira Peso Treino Exercício Crossfit Fitness Academia Musculação Par ou Unidade",
-   "g": "Esportes",
-   "loja": "Shopee",
-   "por": 16.9,
-   "nota": 4.9,
-   "vendas": 935,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820li-mui58ey7i6f693",
-   "od": 0,
-   "link": "https://s.shopee.com.br/4VejGaSBcB",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️"
-  },
-  "shp:58209275054": {
-   "n": "Kit Meias Jcolour masculinas com caneleira + meias de futebol...",
-   "t": "Kit Meias Jcolour masculinas com caneleira + meias de futebol antiderrapantes confortável resistente",
-   "g": "Esportes",
-   "loja": "Shopee",
-   "por": 27.99,
-   "nota": 4.9,
-   "vendas": 837,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820m2-mplo9i8ajzeqcf",
-   "od": 0,
-   "link": "https://s.shopee.com.br/4LLJ4HSox8",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️"
-  },
-  "shp:20199773414": {
-   "n": "Mini Processador Multifunções 120W - Kian",
-   "t": "Mini Processador Multifunções 120W - Kian",
-   "g": "Eletro",
-   "loja": "Shopee",
-   "por": 102.9,
-   "nota": 4.9,
-   "vendas": 2780,
-   "img": "https://cf.shopee.com.br/file/br-11134207-81zu0-mkjkq4x8mltv8f",
-   "od": 0,
-   "link": "https://s.shopee.com.br/7AfURUZUo7",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Eletro",
-   "ic": "🍳"
-  },
-  "shp:58200404935": {
-   "n": "Picador De Alimentos Moedor Elétrico Triturador Potente Carne Legumes...",
-   "t": "Picador De Alimentos Moedor Elétrico Triturador Potente Carne Legumes Temperos Inox 110v Pronta Entrega yb",
-   "g": "Eletro",
-   "loja": "Shopee",
-   "por": 64.99,
-   "nota": 4.9,
-   "vendas": 2496,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-820nt-mneai9gt93pf5c",
-   "od": 0,
-   "link": "https://s.shopee.com.br/70M4FBa894",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Eletro",
-   "ic": "🍳"
-  },
-  "shp:23098943069": {
-   "n": "Multiprocessador de Alimentos Elétrico 3L Triturador Picador Ralador...",
-   "t": "Multiprocessador de Alimentos Elétrico  3L Triturador Picador Ralador Inox Cozinha Prático",
-   "g": "Eletro",
-   "loja": "Shopee",
-   "por": 66.8,
-   "nota": 4.9,
-   "vendas": 2050,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-824i1-mf7myyf62sr1c2",
-   "od": 0,
-   "link": "https://s.shopee.com.br/6L6NRxcfV8",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Eletro",
-   "ic": "🍳"
-  },
-  "shp:23397648410": {
-   "n": "Novo Moedor Automatico Eletrico De Temperos Sal Grosso Pimenta",
-   "t": "Novo Moedor Automatico Eletrico De Temperos Sal Grosso Pimenta",
-   "g": "Eletro",
-   "loja": "Shopee",
-   "por": 47.26,
-   "nota": 4.9,
-   "vendas": 1924,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyr7454y9iddac",
-   "od": 0,
-   "link": "https://s.shopee.com.br/5fqgejfCqw",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Eletro",
-   "ic": "🍳"
-  },
-  "shp:58267495951": {
-   "n": "Nível Digital Medidor de Ângulo 360° Inclinômetro com Laser...",
-   "t": "Nível Digital Medidor de Ângulo 360° Inclinômetro com Laser Recarregável USB Ferramenta Profissional",
-   "g": "Ferramentas",
-   "loja": "Shopee",
-   "por": 69.99,
-   "nota": 4.8,
-   "vendas": 240,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820l7-mvk9amyi2v4186",
-   "od": 0,
-   "link": "https://s.shopee.com.br/9pgFcOcXmP",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧"
-  },
-  "shp:22797501162": {
-   "n": "Nível Laser Multifuncional Level Pro3 - Precisão Profissional com 3...",
-   "t": "Nível Laser Multifuncional Level Pro3 - Precisão Profissional com 3 Linhas e Trena Integrada",
-   "g": "Ferramentas",
-   "loja": "Shopee",
-   "por": 27.88,
-   "nota": 4.8,
-   "vendas": 239,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-7rd46-lvat7olxn8vy64",
-   "od": 0,
-   "link": "https://s.shopee.com.br/9AQYpAf585",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧"
-  },
-  "shp:23594989894": {
-   "n": "Nível A Laser Multiuso 5 Linhas Com Tripé Ajustável Luz Vermelha...",
-   "t": "Nível A Laser Multiuso 5 Linhas Com Tripé Ajustável Luz Vermelha Construção Profissional Luatek LV-06",
-   "g": "Ferramentas",
-   "loja": "Shopee",
-   "por": 38.86,
-   "nota": 4.7,
-   "vendas": 262,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lv-moo6xen4szr4f7",
-   "od": 0,
-   "link": "https://s.shopee.com.br/2Vtesv4Seg",
-   "visto": "2026-11-28T22:49+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧"
-  },
   "ali:1005007171042908": {
    "n": "Monitor de Bebê com Vídeo de 3.2 Polegadas, Câmera de Segurança com...",
    "t": "Monitor de Bebê com Vídeo de 3.2 Polegadas, Câmera de Segurança com Pan e Tilt, Visão Noturna, VOX, Comunicação Bidirecional, Monitoramento ",
@@ -6276,7 +5235,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3QYSbSV",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Bebês",
-   "ic": "🍼"
+   "ic": "🍼",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005001604803924": {
    "n": "Novo monitor de bebê com vídeo de 5 polegadas com câmera e áudio...",
@@ -6291,7 +5253,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4mUjIbT",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Bebês",
-   "ic": "🍼"
+   "ic": "🍼",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005006966240636": {
    "n": "Monitor de Bebê HTMCK de 3,5 Polegadas com Câmera, Tela LCD, Babá...",
@@ -6306,7 +5271,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3g3qDLf",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Bebês",
-   "ic": "🍼"
+   "ic": "🍼",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005007476867385": {
    "n": "Monitor inteligente sem fios para bebés, com ecrã LCD de 3,2...",
@@ -6321,7 +5289,10 @@
    "link": "https://s.click.aliexpress.com/e/_c39PxGkl",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Bebês",
-   "ic": "🍼"
+   "ic": "🍼",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005006465809603": {
    "n": "Cabo USB C Baseus para iPhone 14 13 12 11 Pro Max Xs Plus, Cabo de...",
@@ -6336,7 +5307,10 @@
    "link": "https://s.click.aliexpress.com/e/_c39IPO8H",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Celular",
-   "ic": "📱"
+   "ic": "📱",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005009920784278": {
    "n": "Cabo USB-C UGREEN 240W com Tela Digital PD3.1 para Laptop, iPhone...",
@@ -6351,7 +5325,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4rWLA73",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Celular",
-   "ic": "📱"
+   "ic": "📱",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005013148585077": {
    "n": "Cabo USB Tipo C Essager 2 em 1, 100W PD, Carregamento Rápido, Cabo...",
@@ -6366,7 +5343,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3iUhTvF",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Celular",
-   "ic": "📱"
+   "ic": "📱",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005005912953188": {
    "n": "Baseus-Cabo USB Tipo C para iPhone, Cabo de carregamento rápido de...",
@@ -6381,7 +5361,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3CnUOgH",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Celular",
-   "ic": "📱"
+   "ic": "📱",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005013684322299": {
    "n": "Mouse Sem Fio Ultraleve ATTACK SHARK X11Ultra/X11/X11SE 42000DPI...",
@@ -6396,7 +5379,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4DFGEvJ",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Tech",
-   "ic": "💻"
+   "ic": "💻",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005008706702583": {
    "n": "ATK VXE Dragonfly R1 Mouse do jogo E-Sports Bateria de longa duração...",
@@ -6411,7 +5397,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3F0WFjX",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Tech",
-   "ic": "💻"
+   "ic": "💻",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005009916144912": {
    "n": "SMAILWOLF RS7 Bluetooth mouse para jogos sem fio PAW3311 macro driver...",
@@ -6426,7 +5415,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3RfTIDP",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Tech",
-   "ic": "💻"
+   "ic": "💻",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005009794039912": {
    "n": "SMAILWOLF RS7 Bluetooth mouse para jogos sem fio PAW3311 macro driver...",
@@ -6441,7 +5433,10 @@
    "link": "https://s.click.aliexpress.com/e/_c382nbFR",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Tech",
-   "ic": "💻"
+   "ic": "💻",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005010037199725": {
    "n": "Fones de Ouvido Bluetooth 5.4 KEBIDUMEI com Tela Colorida, Headsets...",
@@ -6456,7 +5451,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3V0a8Y9",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Áudio e TV",
-   "ic": "🎧"
+   "ic": "🎧",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005011587307237": {
    "n": "I35 fones de ouvido bluetooth 5.1 esporte fones microfone embutido...",
@@ -6471,7 +5469,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3D3uNSN",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Áudio e TV",
-   "ic": "🎧"
+   "ic": "🎧",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005009384496250": {
    "n": "Tela hd fones de ouvido bluetooth 5.4 neckband fones tws sem fio alta...",
@@ -6486,7 +5487,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3yLmTyD",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Áudio e TV",
-   "ic": "🎧"
+   "ic": "🎧",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005012010939891": {
    "n": "Fones de ouvido sem fio intra-auriculares com tecnologia magnética...",
@@ -6501,7 +5505,20 @@
    "link": "https://s.click.aliexpress.com/e/_c3K67tO9",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Áudio e TV",
-   "ic": "🎧"
+   "ic": "🎧",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "Shopee",
+     "por": 21.34,
+     "nota": 4.8,
+     "vendas": 2149,
+     "t": " Fones de Ouvido X55 TWS Mini Sono Sem Fio Bluetooth Display LED HIFI Som Estéreo IPX5 À P",
+     "link": "https://s.shopee.com.br/30pwzEm0OD",
+     "sim": false
+    }
+   ]
   },
   "ali:1005013064626882": {
    "n": "Savage Raven da Skull & Co. JoyGrip Pro Suporte de Carregamento com...",
@@ -6534,7 +5551,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3CzAeCH",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Games",
-   "ic": "🎮"
+   "ic": "🎮",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005005097231212": {
    "n": "2 pçs/set para nintendo switch esquerda direita joy-con controlador...",
@@ -6549,7 +5569,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4ocCCUd",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Games",
-   "ic": "🎮"
+   "ic": "🎮",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005013324471937": {
    "n": "Punhos de Volante (4 Peças) TNS-5109S para Joy-Con do Switch/Switch 2...",
@@ -6564,7 +5587,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4NQtxdb",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Games",
-   "ic": "🎮"
+   "ic": "🎮",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23994770049": {
    "n": "Suporte Veicular Imã Magnético Para Carro Celular Universal 360°...",
@@ -6579,7 +5605,10 @@
    "link": "https://s.shopee.com.br/6Amxa3Xvvt",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58220322350": {
    "n": "Carregador Veicular 120W Turbo 4 Em 1 Com 2 Cabos Retrátil Para...",
@@ -6594,7 +5623,10 @@
    "link": "https://s.shopee.com.br/7pvBZ7RaYN",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58207551093": {
    "n": "Carregador Veicular Turbo 60W Porta Dupla USB e Tipo-C Carregamento...",
@@ -6609,7 +5641,10 @@
    "link": "https://s.shopee.com.br/5qA7BRZCbv",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58270346411": {
    "n": "Carregador Veicular 120W Turbo 4 Em 1 Com 2 Cabos Retrátil Para...",
@@ -6624,7 +5659,10 @@
    "link": "https://s.shopee.com.br/2gD5PclG2W",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22793528443": {
    "n": "H'maston CJ-02 Suporte Celular GPS Veicular Carro Universal Automóvel...",
@@ -6639,7 +5677,10 @@
    "link": "https://s.shopee.com.br/7KyuyCTUZE",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-11-30T13:44+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58250604844": {
    "n": "Areia para Gato Classic 12kg Pipicat",
@@ -6946,21 +5987,6 @@
    "img": "https://cf.shopee.com.br/file/br-11134207-820lw-mue7szlvuqddee",
    "od": 0,
    "link": "https://s.shopee.com.br/gS11y1Ggn",
-   "visto": "2026-11-29T03:47+00:00",
-   "cat": "Áudio e TV",
-   "ic": "🎧"
-  },
-  "shp:23398537114": {
-   "n": "Suporte Tv Tri Articulado Lcd Led Plasma 17 A 60 Pol para parede 32...",
-   "t": "Suporte Tv Tri Articulado Lcd Led Plasma 17 A 60 Pol para parede 32 40 42 43 47 50 52 55 polegadas",
-   "g": "Áudio e TV",
-   "loja": "Shopee",
-   "por": 47.9,
-   "nota": 4.9,
-   "vendas": 928,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820ma-mu3wkd4p2ozk9b",
-   "od": 0,
-   "link": "https://s.shopee.com.br/1qdyQ6wpK6",
    "visto": "2026-11-29T03:47+00:00",
    "cat": "Áudio e TV",
    "ic": "🎧"
@@ -8783,6 +7809,456 @@
    "visto": "2026-11-30T02:59+00:00",
    "cat": "Bebês",
    "ic": "🍼"
+  },
+  "ali:1005009582293795": {
+   "n": "Modelador de cabelo automático 32mm, rolo de cabelo cerâmico rotativo...",
+   "t": "Modelador de cabelo automático 32mm, rolo de cabelo cerâmico rotativo automático, modelador de cabelo profissional, varinha de ondulação",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 73.61,
+   "nota": 4.9,
+   "vendas": 900,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7dc53f19f59400c86382d7c088957faf.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4r7njxR",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005008077534343": {
+   "n": "Modelador de cabelo automático 28mm íons negativos elétrico cerâmica...",
+   "t": "Modelador de cabelo automático 28mm íons negativos elétrico cerâmica curling vara de cabelo rotativa onda ondas anti-emaranhado curling ferr",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 113.89,
+   "nota": 4.9,
+   "vendas": 671,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S59ee7920e1c243b7b557536cc53c28f5S.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3Bpq4bT",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005008406393300": {
+   "n": "Venda quente um passo pente de cabelo íon negativo secador de cabelo...",
+   "t": "Venda quente um passo pente de cabelo íon negativo secador de cabelo escova curling em linha reta molhado e seco modelador de ar quente pent",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 91.39,
+   "nota": 4.9,
+   "vendas": 544,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa05b1d3b112745bd847a982471b64578j.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3U236Tb",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005007190362489": {
+   "n": "Modelador de cabelo automático 28mm íons negativos elétrico cerâmica...",
+   "t": "Modelador de cabelo automático 28mm íons negativos elétrico cerâmica curling vara de cabelo rotativa onda ondas anti-emaranhado curling ferr",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 124.99,
+   "nota": 4.7,
+   "vendas": 611,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S59ee7920e1c243b7b557536cc53c28f5S.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3zHDmCN",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005012977857852": {
+   "n": "Yoga ajoelhado esteira engrossado absorção de choque suporte esteira...",
+   "t": "Yoga ajoelhado esteira engrossado absorção de choque suporte esteira joelheira portátil cotovelo almofada yoga exercício fitness yoga acessó",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 19.4,
+   "nota": 4.9,
+   "vendas": 3550,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S4f52e353e829458581f860c9d2ab6393p.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3ysVBl3",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005007857239353": {
+   "n": "Tapete de yoga dobrável, ecológico, eva, dobrável, viagem, fitness...",
+   "t": "Tapete de yoga dobrável, ecológico, eva, dobrável, viagem, fitness, exercício, 3mm/4mm/6mm de espessura para yoga, pilates e treinos de chão",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 33.81,
+   "nota": 4.9,
+   "vendas": 2238,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S2257ca91174b4889b14af415e518602cj.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4OMglaz",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005007791605630": {
+   "n": "Blocos de Yoga, Cubos de Pilates, Tapetes de Reforço, Suprimentos de...",
+   "t": "Blocos de Yoga, Cubos de Pilates, Tapetes de Reforço, Suprimentos de Yoga, Equipamentos de Exercício em Casa, Fitness Eva",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 21.04,
+   "nota": 4.9,
+   "vendas": 2073,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Scef8fed2dfe047ff8f07b54e452b6b9dX.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3ytpcZX",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005012014054404": {
+   "n": "Tapete de treino de equilíbrio antiderrapante, com alta capacidade de...",
+   "t": "Tapete de treino de equilíbrio antiderrapante, com alta capacidade de recuperação e espuma espessa, para estabilidade do core, yoga, fitness",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 24.29,
+   "nota": 4.9,
+   "vendas": 1368,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S5fa518daa2c84659a8a50a93726efc52u.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3Mbuljf",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005010806508255": {
+   "n": "Batente de Porta de Silicone Sem Furos com Forte Sucção para Proteção...",
+   "t": "Batente de Porta de Silicone Sem Furos com Forte Sucção para Proteção de Paredes de Quartos, Batente de Chão Anticolisão para Uso Doméstico",
+   "g": "Casa",
+   "loja": "AliExpress",
+   "por": 19.25,
+   "nota": 4.9,
+   "vendas": 19674,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S808d27a4370941dbad3e17ca2a752fdeT.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3XK1uZX",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Casa",
+   "ic": "🏠"
+  },
+  "ali:1005013357879618": {
+   "n": "Fita de vedação autoadesiva para a parte inferior da porta, em...",
+   "t": "Fita de vedação autoadesiva para a parte inferior da porta, em borracha, para proteção contra intempéries, isolamento acústico, espessada, p",
+   "g": "Casa",
+   "loja": "AliExpress",
+   "por": 15.36,
+   "nota": 4.9,
+   "vendas": 16595,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Se04db0b0f74d463f9921e70183f20e21r.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4pbgglJ",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Casa",
+   "ic": "🏠"
+  },
+  "ali:1005007171265192": {
+   "n": "Fita de Vedação para Portas e Janelas de 5m/10m, Adesiva, Antirruído...",
+   "t": "Fita de Vedação para Portas e Janelas de 5m/10m, Adesiva, Antirruído, Isolante Térmica e Acústica, de Borracha",
+   "g": "Casa",
+   "loja": "AliExpress",
+   "por": 17.32,
+   "nota": 4.9,
+   "vendas": 15430,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S8a668c56b1434285955aeab2859a0f50e.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c32Wa4ZP",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Casa",
+   "ic": "🏠"
+  },
+  "ali:1005007344924974": {
+   "n": "Fita de vedação flexível para a parte inferior da porta, para selar a...",
+   "t": "Fita de vedação flexível para a parte inferior da porta, para selar a fenda da porta, isolamento acústico, proteção contra vento e poeira, f",
+   "g": "Casa",
+   "loja": "AliExpress",
+   "por": 28.49,
+   "nota": 4.9,
+   "vendas": 12255,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S13cdb5b1a770445d85fe6fff6c083f92I.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4PNgUZR",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Casa",
+   "ic": "🏠"
+  },
+  "ali:1005006861868193": {
+   "n": "Nebulizador médico de malha silenciosa, inalador portátil para asma...",
+   "t": "Nebulizador médico de malha silenciosa, inalador portátil para asma, atomizador, cuidados de saúde para crianças, mini umidificador nebuliza",
+   "g": "Eletro",
+   "loja": "AliExpress",
+   "por": 24.4,
+   "nota": 4.9,
+   "vendas": 9082,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S36847fc2c4ca4f9cbe32c9175701bfd4h.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c38klhDT",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Eletro",
+   "ic": "🍳"
+  },
+  "ali:1005012640153580": {
+   "n": "Ventilador de spray portátil mini umidificador ventilador 4...",
+   "t": "Ventilador de spray portátil mini umidificador ventilador 4 velocidades vento poderoso usb recarregável spray água névoa ventilador ao ar li",
+   "g": "Eletro",
+   "loja": "AliExpress",
+   "por": 29.99,
+   "nota": 4.9,
+   "vendas": 5802,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S4aa502d01d384c9bb65a9aac199d7cf56.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3im42Mz",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Eletro",
+   "ic": "🍳"
+  },
+  "ali:1005010376345637": {
+   "n": "Mini Vaporizador Facial Revitalizante e Umidificador 2 em 1 com Névoa...",
+   "t": "Mini Vaporizador Facial Revitalizante e Umidificador 2 em 1 com Névoa de Íons Nano para Hidratação da Pele e Umidificação do Ar com Tanque d",
+   "g": "Eletro",
+   "loja": "AliExpress",
+   "por": 22.43,
+   "nota": 4.9,
+   "vendas": 4945,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sbf77eaa744e940dc8fb1e1011d1a21ccl.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3F1q0qt",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Eletro",
+   "ic": "🍳"
+  },
+  "ali:1005007857319061": {
+   "n": "Humidificador USB com dois bicos, capacidade de 600 ml/h, emissão de...",
+   "t": "Humidificador USB com dois bicos, capacidade de 600 ml/h, emissão de névoa intensa, funcionamento extremamente silencioso, dispositivo de hi",
+   "g": "Eletro",
+   "loja": "AliExpress",
+   "por": 28.49,
+   "nota": 4.9,
+   "vendas": 3726,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S2bf040d599e347da855019e17361f98fJ.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3p185JJ",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Eletro",
+   "ic": "🍳"
+  },
+  "ali:1005007477049037": {
+   "n": "Conjunto de chave de fenda elétrica de precisão 154 em 1 com 120 bits...",
+   "t": "Conjunto de chave de fenda elétrica de precisão 154 em 1 com 120 bits de chave de fenda magnética sem fio tipo-c kit de ferramentas de repar",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 218.99,
+   "nota": 4.9,
+   "vendas": 2743,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/See4fd6efbe9a41f6b597e21dc3bb725e9.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3ZdRLtx",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005007345384902": {
+   "n": "Conjunto de Chaves de Precisão 132 em 1 com Pontas Magnéticas...",
+   "t": "Conjunto de Chaves de Precisão 132 em 1 com Pontas Magnéticas Phillips e Torx, Caixa de Armazenamento e Kit de Ferramentas Manuais Pequenas ",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 118.59,
+   "nota": 4.9,
+   "vendas": 2470,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S2100f88badf84e7497279c3554ff3964v.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3afnPdb",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005012649955990": {
+   "n": "Conjunto de Chaves de Precisão Mini 132 em 1, Kits de Ferramentas...",
+   "t": "Conjunto de Chaves de Precisão Mini 132 em 1, Kits de Ferramentas Magnéticas para Reparos com Caixa de Armazenamento, 108 Pontas, Kits de Fe",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 113.69,
+   "nota": 4.9,
+   "vendas": 2216,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S7a13010bf55b4ad9920e28693cba62f9z.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c2IGiwLF",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005010228796666": {
+   "n": "Conjunto de chave de fenda elétrica kit de ferramentas elétricas de...",
+   "t": "Conjunto de chave de fenda elétrica kit de ferramentas elétricas de precisão recarregável com luz led 30 bits para pc ferramentas de reparo ",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 109.29,
+   "nota": 4.9,
+   "vendas": 2097,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sbf908c6ebd28461098f4e202f5f916fdq.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3wE1NRP",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "shp:23297548294": {
+   "n": "Carregador Original Para iPhone 11 12 13 14 15 16 Fonte + Cabo 20w PD...",
+   "t": "Carregador Original Para iPhone 11 12 13 14 15 16 Fonte + Cabo 20w PD Turbo Rapido Tipo C Lightning",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 27.98,
+   "nota": 4.9,
+   "vendas": 2024,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820m5-mvezeqqbpq8184",
+   "od": 0,
+   "link": "https://s.shopee.com.br/1CMUdBgga",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:22392521679": {
+   "n": "Carregador Turbo Completo kit Font c/ Cabo 4.1A 20W H'maston Pro...",
+   "t": "Carregador Turbo Completo kit Font c/ Cabo 4.1A 20W  H'maston Pro Iphone IOS / TIPO C / V8 Original",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 17.98,
+   "nota": 4.9,
+   "vendas": 471,
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-luqijsde4rdg41",
+   "od": 0,
+   "link": "https://s.shopee.com.br/1BOJsm7FJv",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:22397710724": {
+   "n": "Baseus Carregador De Parede Turbo 20w Tipo-c + Cabo iPhone 7 8 9 X XR...",
+   "t": "Baseus Carregador De Parede Turbo 20w Tipo-c + Cabo iPhone 7 8 9 X XR 11 12 13 14 Pro Max Plus",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 119.9,
+   "nota": 4.9,
+   "vendas": 421,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-7rdxc-lynulm1z58l335",
+   "od": 0,
+   "link": "https://s.shopee.com.br/1W1AHO5ye1",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:22992986660": {
+   "n": "Carregador Cabo e Fonte Turbo PD 20W Saída Tipo-C para Lightning...",
+   "t": "Carregador Cabo e Fonte Turbo PD 20W Saída Tipo-C para Lightning iPhone 1m Kaidi KD-108A",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 29.8,
+   "nota": 4.9,
+   "vendas": 415,
+   "img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk65mb2juc5e44",
+   "od": 0,
+   "link": "https://s.shopee.com.br/8VAucFfKRX",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:55157659832": {
+   "n": "Carregador iPhone 20W Turbo iPhone 11 12 13 14 Pro Xr Xs Usb C Lacrado",
+   "t": "Carregador iPhone 20W Turbo iPhone 11 12 13 14 Pro Xr Xs Usb C Lacrado",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 34.15,
+   "nota": 4.9,
+   "vendas": 410,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820mh-mm86hlow45c6fc",
+   "od": 0,
+   "link": "https://s.shopee.com.br/8KrUPwfxmU",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:40560410118": {
+   "n": "Senbenbao X55 Fones De Ouvido TWS Sleep Wireless Bluetooth Led Displa...",
+   "t": "Senbenbao X55 Fones De Ouvido TWS Sleep Wireless Bluetooth Led Displa HIFI Som Estéreo Fone À Prova D'água Com Cancelame",
+   "g": "Áudio e TV",
+   "loja": "Shopee",
+   "por": 19.52,
+   "nota": 4.9,
+   "vendas": 1524,
+   "img": "https://cf.shopee.com.br/file/sg-11134301-81zvq-miobpmdgb7r57f",
+   "od": 0,
+   "link": "https://s.shopee.com.br/114tgTU15P",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Áudio e TV",
+   "ic": "🎧"
+  },
+  "shp:58261589613": {
+   "n": "Conjunto de 5 fones de ouvido sem fio Bluetooth TWS, som estéreo...",
+   "t": "Conjunto de 5 fones de ouvido sem fio Bluetooth TWS, som estéreo, fáceis de usar",
+   "g": "Áudio e TV",
+   "loja": "Shopee",
+   "por": 74.99,
+   "nota": 4.9,
+   "vendas": 1413,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-823r7-moss74o8vs3z7a",
+   "od": 0,
+   "link": "https://s.shopee.com.br/8VAucG1SsB",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Áudio e TV",
+   "ic": "🎧"
+  },
+  "shp:41581456549": {
+   "n": "Fones de Ouvido X55 TWS Mini Sleep Sem Fio Bluetooth com Display LED...",
+   "t": "Fones de Ouvido X55 TWS Mini Sleep Sem Fio Bluetooth com Display LED, Som Estéreo HIFI, IPX5 à Prova d’Água e",
+   "g": "Áudio e TV",
+   "loja": "Shopee",
+   "por": 26.98,
+   "nota": 4.8,
+   "vendas": 2748,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-823rp-mp7x1cv6r7da88",
+   "od": 0,
+   "link": "https://s.shopee.com.br/qlTUAUeQK",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Áudio e TV",
+   "ic": "🎧"
+  },
+  "shp:58220906526": {
+   "n": "Fone Bluetooth Com Led A6S Sem Fio Wireless TWS",
+   "t": "Fone Bluetooth Com Led A6S Sem Fio Wireless TWS",
+   "g": "Áudio e TV",
+   "loja": "Shopee",
+   "por": 21.99,
+   "nota": 4.8,
+   "vendas": 2018,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825a5-muj7kc9ugbgi3d",
+   "od": 0,
+   "link": "https://s.shopee.com.br/1qe0g0QqOk",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Áudio e TV",
+   "ic": "🎧"
+  },
+  "shp:22099559666": {
+   "n": "Kit 4 Fones De Ouvido Clipe De Orelha Bluetooth LED Display...",
+   "t": "Kit 4 Fones De Ouvido Clipe De Orelha Bluetooth LED Display Inteligente On-Ear 5.4 uriculares TWS -B6",
+   "g": "Áudio e TV",
+   "loja": "Shopee",
+   "por": 68.99,
+   "nota": 4.8,
+   "vendas": 1531,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820lc-mvmnijsdh5oid6",
+   "od": 0,
+   "link": "https://s.shopee.com.br/LpCtFWYRL",
+   "visto": "2026-11-30T13:44+00:00",
+   "cat": "Áudio e TV",
+   "ic": "🎧"
   }
  },
  "teclado-mecanico": {
