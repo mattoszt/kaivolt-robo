@@ -79,7 +79,6 @@
    }
   },
   "slots": {
-   "2026-10-26-20": 1,
    "2026-10-28-12": 1,
    "2026-10-30-20": 1,
    "2026-11-01-12": 1,
@@ -98,9 +97,25 @@
    "2026-11-26-20": 1,
    "2026-11-29-20": 1,
    "2026-12-04-20": 1,
-   "2026-12-05-20": 1
+   "2026-12-05-20": 1,
+   "2026-12-06-20": 1
   },
   "fila_zap": [
+   {
+    "d": "06/12 20:54",
+    "n": "25,78'' Bastão de Selfie Magnético Dupla Face de Bolso com Suporte para...",
+    "txt": "*25,78'' Bastão de Selfie Magnético Dupla Face de Bolso com Suporte para...*\n\n💰 *R$ 85,49* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +796 vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3Dhf8CH\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "06/12 20:34",
+    "n": "Bolsa Verão De Praia Com Compartimento Térmico Embutid",
+    "txt": "*Bolsa Verão De Praia Com Compartimento Térmico Embutid*\n\n💰 *R$ 18,99* na Shopee\n⭐ 4,9 · +1,7 mil vendidos na loja\n\n👉 https://s.shopee.com.br/8AYERSTei4\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "06/12 20:14",
+    "n": "Guarda-chuva dobrável totalmente automático à prova de vento com fivela de...",
+    "txt": "*Guarda-chuva dobrável totalmente automático à prova de vento com fivela de...*\n\n💰 *R$ 74,09* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +766 vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4ccsH3n\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
    {
     "d": "06/12 14:38",
     "n": "Bolsa multifuncional portátil para armazenamento de utensílios de mesa e...",
@@ -235,21 +250,6 @@
     "d": "29/11 14:40",
     "n": "Kit Completo de 13 Pincéis de Maquiagem Macios com Pincéis para Pó, Blush...",
     "txt": "*Kit Completo de 13 Pincéis de Maquiagem Macios com Pincéis para Pó, Blush...*\n\n💰 *R$ 21,45* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +3,6 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c2yGdMyH\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "28/11 21:48",
-    "n": "Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 AL-006",
-    "txt": "*Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 AL-006*\n\n💰 *R$ 30,96* na Shopee\n⭐ 4,9 · +2,9 mil vendidos na loja\n\n👉 https://s.shopee.com.br/8fUDogvJbR\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "28/11 21:28",
-    "n": "Bonito mini ventilador kipas portátil mão dobrável cabeceira escritório...",
-    "txt": "*Bonito mini ventilador kipas portátil mão dobrável cabeceira escritório...*\n\n💰 *R$ 23,79* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +3,4 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3CULQlF\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "28/11 16:30",
-    "n": "Suporte Para Telefone Celular De Motocicleta Com Capacete Pequeno E...",
-    "txt": "*Suporte Para Telefone Celular De Motocicleta Com Capacete Pequeno E...*\n\n💰 *R$ 21,88* na Shopee\n⭐ 4,9 · +2,6 mil vendidos na loja\n\n👉 https://s.shopee.com.br/2Vtc8BhijO\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
    }
   ],
   "garimpo": {
@@ -1888,7 +1888,7 @@
    "1005009874257309": "2026-11-01",
    "shp:22194655193": "2026-11-01",
    "1005013266302236": "2026-11-01",
-   "1005011743758411": "2026-11-01",
+   "1005011743758411": "2026-12-06",
    "shp:23094819028": "2026-11-01",
    "1005009791864974": "2026-11-02",
    "shp:58217601055": "2026-11-02",
@@ -2007,15 +2007,17 @@
    "1005010706713580": "2026-12-05",
    "1005012218295443": "2026-12-06",
    "shp:22798875695": "2026-12-06",
-   "1005012221820240": "2026-12-06"
+   "1005012221820240": "2026-12-06",
+   "shp:58250013488": "2026-12-06",
+   "1005013148569035": "2026-12-06"
   },
-  "kw": 895,
-  "ultimo": "2026-12-06 14:38",
+  "kw": 898,
+  "ultimo": "2026-12-06 20:54",
   "dia": {
    "d": "2026-12-06",
-   "n": 3
+   "n": 6
   },
-  "ml_n": 616,
+  "ml_n": 618,
   "ml_extras": [
    {
     "d": "09/10 12:41",
@@ -2025,13 +2027,13 @@
   ],
   "vez_ml": false,
   "vez": 2,
-  "shopee_n": 983,
+  "shopee_n": 985,
   "shopee_q": {
    "Celular": 71,
    "Tech": 71,
    "Áudio e TV": 71,
-   "Games": 70,
-   "Moda": 70,
+   "Games": 71,
+   "Moda": 71,
    "Beleza": 70,
    "Esportes": 70,
    "Casa": 70,
