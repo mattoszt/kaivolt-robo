@@ -76,7 +76,7 @@
   "2026-12-08": 65.14,
   "2026-12-09": 38.99,
   "2026-12-10": 41.89,
-  "2026-12-11": 38.99
+  "2026-12-11": 62.97
  },
  "carregador-20w": {
   "2026-09-26": 15.89,
@@ -234,7 +234,7 @@
   "2026-12-08": 11.43,
   "2026-12-09": 11.31,
   "2026-12-10": 11.62,
-  "2026-12-11": 11.69
+  "2026-12-11": 11.6
  },
  "fone-tws-anc": {
   "2026-09-26": 71.49,
@@ -313,7 +313,7 @@
   "2026-12-08": 118.59,
   "2026-12-09": 120.99,
   "2026-12-10": 67.99,
-  "2026-12-11": 123.59
+  "2026-12-11": 67.99
  },
  "mouse-gamer-rgb": {
   "2026-09-26": 25.99,
@@ -392,7 +392,7 @@
   "2026-12-08": 27.0,
   "2026-12-09": 27.99,
   "2026-12-10": 28.39,
-  "2026-12-11": 28.49
+  "2026-12-11": 28.59
  },
  "powerbank-20000": {
   "2026-09-26": 46.79,
@@ -471,7 +471,7 @@
   "2026-12-08": 59.39,
   "2026-12-09": 59.39,
   "2026-12-10": 52.99,
-  "2026-12-11": 52.99
+  "2026-12-11": 59.39
  },
  "powerbank-magsafe": {
   "2026-09-26": 109.13,
@@ -629,7 +629,7 @@
   "2026-12-08": 63.7,
   "2026-12-09": 59.0,
   "2026-12-10": 59.0,
-  "2026-12-11": 66.89
+  "2026-12-11": 67.59
  },
  "suporte-veicular": {
   "2026-09-26": 10.32,
@@ -708,7 +708,7 @@
   "2026-12-08": 10.24,
   "2026-12-09": 10.59,
   "2026-12-10": 10.79,
-  "2026-12-11": 10.89
+  "2026-12-11": 10.99
  },
  "headset-gamer": {
   "2026-09-26": 104.39,
@@ -787,7 +787,7 @@
   "2026-12-08": 111.69,
   "2026-12-09": 43.99,
   "2026-12-10": 43.99,
-  "2026-12-11": 43.99
+  "2026-12-11": 118.59
  },
  "hub-usbc": {
   "2026-09-26": 31.44,
@@ -958,7 +958,7 @@
   "2026-12-08": 31.24,
   "2026-12-09": 40.0,
   "2026-12-10": 40.89,
-  "2026-12-11": 38.19
+  "2026-12-11": 38.59
  },
  "caneta-stylus": {
   "2026-09-26": 31.69,
@@ -1116,7 +1116,7 @@
   "2026-12-08": 16.79,
   "2026-12-09": 17.14,
   "2026-12-10": 15.99,
-  "2026-12-11": 15.99
+  "2026-12-11": 15.07
  },
  "teclado-tablet": {
   "2026-09-26": 41.59,
@@ -1195,7 +1195,7 @@
   "2026-12-08": 49.9,
   "2026-12-09": 49.9,
   "2026-12-10": 42.66,
-  "2026-12-11": 42.66
+  "2026-12-11": 49.9
  },
  "fone-tws": {
   "2026-09-26": 29.19,
@@ -1274,7 +1274,7 @@
   "2026-12-08": 20.37,
   "2026-12-09": 26.19,
   "2026-12-10": 20.37,
-  "2026-12-11": 26.59
+  "2026-12-11": 20.37
  },
  "caixa-som": {
   "2026-09-26": 41.11,
@@ -1432,7 +1432,7 @@
   "2026-12-08": 119.1,
   "2026-12-09": 120.32,
   "2026-12-10": 66.99,
-  "2026-12-11": 121.87
+  "2026-12-11": 122.54
  },
  "cabo-lightning": {
   "2026-09-26": 8.21,
@@ -1511,7 +1511,7 @@
   "2026-12-08": 9.5,
   "2026-12-09": 9.5,
   "2026-12-10": 9.5,
-  "2026-12-11": 13.12
+  "2026-12-11": 12.4
  },
  "mouse-sem-fio": {
   "2026-09-26": 17.89,
@@ -1590,7 +1590,7 @@
   "2026-12-08": 19.47,
   "2026-12-09": 19.47,
   "2026-12-10": 18.38,
-  "2026-12-11": 18.43
+  "2026-12-11": 18.7
  },
  "_anuncios": {
   "powerbank-10000|AliExpress|1005012621183397": {
@@ -2124,7 +2124,7 @@
    "2026-12-08": 27.0,
    "2026-12-09": 27.99,
    "2026-12-10": 28.39,
-   "2026-12-11": 28.49
+   "2026-12-11": 28.59
   },
   "mouse-gamer-rgb|Mercado Livre|MLB1813858157": {
    "2026-11-07": 80.91,
@@ -2161,7 +2161,7 @@
    "2026-12-08": 93.37,
    "2026-12-09": 93.37,
    "2026-12-10": 93.37,
-   "2026-12-11": 93.37
+   "2026-12-11": 101.34
   },
   "mouse-sem-fio|AliExpress|1005010653523244": {
    "2026-09-27": 17.89,
@@ -2268,7 +2268,7 @@
    "2026-12-08": 111.69,
    "2026-12-09": 115.59,
    "2026-12-10": 117.59,
-   "2026-12-11": 117.59
+   "2026-12-11": 118.59
   },
   "hub-usbc|AliExpress|1005007038224873": {
    "2026-09-27": 44.51,
@@ -2302,7 +2302,7 @@
    "2026-12-08": 54.09,
    "2026-12-09": 54.09,
    "2026-12-10": 53.69,
-   "2026-12-11": 53.79
+   "2026-12-11": 53.99
   },
   "hub-usbc|Mercado Livre|MLB7413454264": {
    "2026-11-07": 54.02,
@@ -2715,7 +2715,7 @@
    "2026-12-08": 139.0,
    "2026-12-09": 139.0,
    "2026-12-10": 139.0,
-   "2026-12-11": 133.0
+   "2026-12-11": 139.0
   },
   "carregador-20w|AliExpress|1005008923724270": {
    "2026-09-27": 16.27,
@@ -2882,7 +2882,6 @@
    "2026-09-27": 44.08
   },
   "cabo-lightning|AliExpress|1005008592241664": {
-   "2026-10-25": 9.82,
    "2026-10-26": 9.82,
    "2026-10-27": 10.38,
    "2026-10-28": 10.38,
@@ -2916,7 +2915,8 @@
    "2026-12-05": 12.59,
    "2026-12-07": 11.99,
    "2026-12-08": 12.06,
-   "2026-12-09": 12.06
+   "2026-12-09": 12.06,
+   "2026-12-11": 12.4
   },
   "caneta-stylus|AliExpress|1005012049621672": {
    "2026-09-27": 20.79,
@@ -3035,7 +3035,7 @@
    "2026-12-07": 67.49,
    "2026-12-08": 63.7,
    "2026-12-10": 66.69,
-   "2026-12-11": 66.89
+   "2026-12-11": 67.59
   },
   "suporte-tablet|AliExpress|1005012479790240": {
    "2026-09-27": 17.43,
@@ -3141,7 +3141,6 @@
    "2026-11-16": 50.69
   },
   "suporte-tablet|AliExpress|1005010439453151": {
-   "2026-09-30": 15.26,
    "2026-10-01": 15.18,
    "2026-10-02": 15.24,
    "2026-10-03": 15.24,
@@ -3175,7 +3174,8 @@
    "2026-11-27": 15.27,
    "2026-12-05": 15.69,
    "2026-12-06": 15.69,
-   "2026-12-07": 15.69
+   "2026-12-07": 15.69,
+   "2026-12-11": 15.07
   },
   "fone-tws|AliExpress|1005012013858942": {
    "2026-10-17": 25.59,
@@ -3212,7 +3212,7 @@
    "2026-12-08": 25.99,
    "2026-12-09": 26.19,
    "2026-12-10": 26.49,
-   "2026-12-11": 26.59
+   "2026-12-11": 26.81
   },
   "powerbank-10000|Shopee|58256077874": {
    "2026-10-01": 45.99,
@@ -3394,7 +3394,6 @@
    "2026-10-08": 10.46
   },
   "mouse-gamer-rgb|Shopee|58214472841": {
-   "2026-10-31": 44.62,
    "2026-11-01": 44.62,
    "2026-11-02": 44.62,
    "2026-11-03": 44.62,
@@ -3428,7 +3427,8 @@
    "2026-12-07": 46.48,
    "2026-12-08": 46.48,
    "2026-12-09": 46.48,
-   "2026-12-10": 46.48
+   "2026-12-10": 46.48,
+   "2026-12-11": 46.48
   },
   "mouse-sem-fio|Shopee|22294689106": {
    "2026-11-01": 18.58,
@@ -4037,7 +4037,7 @@
    "2026-12-08": 39.79,
    "2026-12-09": 40.0,
    "2026-12-10": 40.89,
-   "2026-12-11": 38.19
+   "2026-12-11": 38.59
   },
   "powerbank-magsafe|Shopee|22493919031": {
    "2026-10-05": 57.9,
@@ -4262,7 +4262,7 @@
    "2026-12-08": 119.1,
    "2026-12-09": 120.32,
    "2026-12-10": 121.56,
-   "2026-12-11": 121.87
+   "2026-12-11": 122.54
   },
   "carregador-20w|Shopee|17686068278": {
    "2026-10-08": 47.99
@@ -4880,7 +4880,7 @@
    "2026-12-08": 10.24,
    "2026-12-09": 10.59,
    "2026-12-10": 10.79,
-   "2026-12-11": 10.89
+   "2026-12-11": 10.99
   },
   "caixa-som|Shopee|22194652188": {
    "2026-10-30": 46.99,
@@ -4976,7 +4976,7 @@
    "2026-12-08": 114.59,
    "2026-12-09": 116.59,
    "2026-12-10": 118.59,
-   "2026-12-11": 118.99
+   "2026-12-11": 120.59
   },
   "caneta-stylus|AliExpress|1005008997933704": {
    "2026-11-02": 115.66,
@@ -5166,7 +5166,8 @@
    "2026-12-07": 20.37,
    "2026-12-08": 20.37,
    "2026-12-09": 20.37,
-   "2026-12-10": 20.37
+   "2026-12-10": 20.37,
+   "2026-12-11": 20.37
   },
   "powerbank-20000|AliExpress|1005013389748986": {
    "2026-11-10": 53.49,
@@ -5309,7 +5310,8 @@
    "2026-11-29": 11.99,
    "2026-11-30": 11.99,
    "2026-12-01": 11.99,
-   "2026-12-04": 11.99
+   "2026-12-04": 11.99,
+   "2026-12-11": 11.99
   },
   "fone-tws|Shopee|22793090494": {
    "2026-11-18": 21.99,
@@ -5381,7 +5383,8 @@
    "2026-12-06": 68.79,
    "2026-12-08": 67.99,
    "2026-12-09": 68.79,
-   "2026-12-10": 67.99
+   "2026-12-10": 67.99,
+   "2026-12-11": 67.99
   },
   "caneta-stylus|Shopee|58220487689": {
    "2026-11-21": 32.99,
@@ -5534,7 +5537,7 @@
   "mouse-sem-fio|AliExpress|1005012594144905": {
    "2026-12-04": 20.0,
    "2026-12-10": 18.38,
-   "2026-12-11": 18.43
+   "2026-12-11": 18.7
   },
   "caneta-stylus|AliExpress|1005007171085530": {
    "2026-12-04": 29.59,
@@ -5542,7 +5545,7 @@
    "2026-12-08": 28.1,
    "2026-12-09": 29.19,
    "2026-12-10": 29.59,
-   "2026-12-11": 29.69
+   "2026-12-11": 30.39
   },
   "fone-tws-anc|AliExpress|1005005222129894": {
    "2026-12-04": 117.45
@@ -5578,7 +5581,7 @@
    "2026-12-08": 118.59,
    "2026-12-09": 120.99,
    "2026-12-10": 122.99,
-   "2026-12-11": 123.59
+   "2026-12-11": 124.59
   },
   "headphone-bt|Shopee|58200448338": {
    "2026-12-04": 66.99,
@@ -5620,7 +5623,7 @@
   }
  },
  "_meta": {
-  "ultimo_total": 21
+  "ultimo_total": 20
  },
  "_divulgacao": {
   "postados": {
@@ -5683,12 +5686,12 @@
   }
  },
  "_achados_meta": {
-  "n": 2433,
-  "ali_n": 5113,
+  "n": 2434,
+  "ali_n": 5118,
   "ali_q": {
-   "Beleza": 346,
-   "Esportes": 346,
-   "Casa": 346,
+   "Beleza": 347,
+   "Esportes": 347,
+   "Casa": 347,
    "Eletro": 346,
    "Ferramentas": 346,
    "Carro": 346,
@@ -5698,25 +5701,25 @@
    "Celular": 346,
    "Tech": 346,
    "Áudio e TV": 346,
-   "Games": 345,
-   "Moda": 345
+   "Games": 346,
+   "Moda": 346
   },
-  "shopee_n": 7736,
+  "shopee_n": 7744,
   "shopee_q": {
-   "Celular": 553,
-   "Tech": 553,
+   "Celular": 554,
+   "Tech": 554,
    "Áudio e TV": 553,
    "Games": 553,
    "Moda": 553,
    "Beleza": 553,
    "Esportes": 553,
    "Casa": 553,
-   "Eletro": 552,
-   "Ferramentas": 552,
-   "Carro": 552,
-   "Pet": 552,
-   "Brinquedos": 552,
-   "Bebês": 552
+   "Eletro": 553,
+   "Ferramentas": 553,
+   "Carro": 553,
+   "Pet": 553,
+   "Brinquedos": 553,
+   "Bebês": 553
   }
  },
  "_achados": {
@@ -5737,478 +5740,6 @@
    "cmp": [],
    "cat": "Games",
    "ic": "🎮"
-  },
-  "ali:1005012575036777": {
-   "n": "Sintetizador FM Portátil M-VAVE FM-1, Teclado MIDI, Alto-falante...",
-   "t": "Sintetizador FM Portátil M-VAVE FM-1, Teclado MIDI, Alto-falante Integrado, 128 Sons Predefinidos, Bluetooth MIDI, Bateria de 12 Horas",
-   "g": "Áudio e TV",
-   "loja": "AliExpress",
-   "por": 393.99,
-   "nota": 5.0,
-   "vendas": 1396,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S2f8d40b200d340329f04c4dd32ec4c69c.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c2ydoT4D",
-   "visto": "2026-12-09T19:00+00:00",
-   "cmp_em": "2026-12-09T19:00+00:00",
-   "cmp_v": 7,
-   "cmp": [],
-   "cat": "Áudio e TV",
-   "ic": "🎧"
-  },
-  "ali:1005006861694914": {
-   "n": "Sem fio bluetooth alto-falante ao ar livre portátil subwoofer rádio...",
-   "t": "Sem fio bluetooth alto-falante ao ar livre portátil subwoofer rádio fm música caixa de som mini aux blutooth bocina blootooth mp3 áudio alto",
-   "g": "Áudio e TV",
-   "loja": "AliExpress",
-   "por": 64.21,
-   "nota": 4.9,
-   "vendas": 1541,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sbab2eb42c61b4dc69270747b671a2df01.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c43UsTiH",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Áudio e TV",
-   "ic": "🎧",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010089200332": {
-   "n": "Ineyes g200 portátil bluetooth alto-falante hidate rgb iluminação...",
-   "t": "Ineyes g200 portátil bluetooth alto-falante hidate rgb iluminação alto-falante magnético bt5.3 mini caixa de som 7 horas reprodução suporte ",
-   "g": "Áudio e TV",
-   "loja": "AliExpress",
-   "por": 32.79,
-   "nota": 4.9,
-   "vendas": 1525,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb0d1b71d40cc41dda15196be96e2cb09p.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c35q8ITF",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Áudio e TV",
-   "ic": "🎧",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010706514997": {
-   "n": "Upgrade 5 em 1: alto-falante sem fio com indução automática, luz RGB...",
-   "t": "Upgrade 5 em 1: alto-falante sem fio com indução automática, luz RGB, suporte para celular, som estéreo, portátil, suporte Bluetooth para ce",
-   "g": "Áudio e TV",
-   "loja": "AliExpress",
-   "por": 80.59,
-   "nota": 4.9,
-   "vendas": 1522,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Ab21e50301dad4adaa0708755f7a768073.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4bAO2Bj",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Áudio e TV",
-   "ic": "🎧",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005011587166999": {
-   "n": "EVA Skin Carry Hard Case Bolsa para console 3DS XL LL Capa protetora...",
-   "t": "EVA Skin Carry Hard Case Bolsa para console 3DS XL LL Capa protetora Bolsa de armazenamento portátil para novo 3DS XL 3DS LL",
-   "g": "Games",
-   "loja": "AliExpress",
-   "por": 26.39,
-   "nota": 4.9,
-   "vendas": 4511,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S85bba52540834b0b9e35f4f3013ff20fa.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3VN60y5",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010265509212": {
-   "n": "Savage Raven by Skull & Co. FissionGrip Capa protetora dividida...",
-   "t": "Savage Raven by Skull & Co. FissionGrip Capa protetora dividida revolucionária acoplável para Nintendo Switch 2",
-   "g": "Games",
-   "loja": "AliExpress",
-   "por": 120.23,
-   "nota": 4.9,
-   "vendas": 3206,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sdb10534432524dce90f7004aeadb23ecW.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c40suKBT",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005013205534421": {
-   "n": "Capa protetora macia de PC + TPU para o comando do Nintendo Switch 2...",
-   "t": "Capa protetora macia de PC + TPU para o comando do Nintendo Switch 2, capa divisível para o joystick, revestimento protetor para o Switch 2,",
-   "g": "Games",
-   "loja": "AliExpress",
-   "por": 23.5,
-   "nota": 4.9,
-   "vendas": 2892,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S54c676b5689d4dbc9f1e56116efcad1bD.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4NybfsZ",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010228952122": {
-   "n": "Bolsa de armazenamento para nintendo switch console, maleta de...",
-   "t": "Bolsa de armazenamento para nintendo switch console, maleta de transporte para switch oled com 20 cartuchos de jogos, bolsa protetora de arm",
-   "g": "Games",
-   "loja": "AliExpress",
-   "por": 31.39,
-   "nota": 4.9,
-   "vendas": 2764,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sf41f32eba2cb44c8a6df94c8f35521ces.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3wTBds1",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005013148555051": {
-   "n": "Camiseta oversized feminina casual solta com mangas morcego, costas...",
-   "t": "Camiseta oversized feminina casual solta com mangas morcego, costas nuas com renda e transpasse, estilo folgado e fino.",
-   "g": "Moda",
-   "loja": "AliExpress",
-   "por": 42.59,
-   "nota": 4.9,
-   "vendas": 2201,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S810406f93f324f079d85a3a7ea82161eD.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3qeipgD",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": [
-    {
-     "loja": "Shopee",
-     "por": 26.99,
-     "nota": 4.9,
-     "vendas": 646,
-     "t": "Camiseta Oversized Feminina 100% Algodão  (EM VARIAS AS CORES) APROVEITEM !",
-     "link": "https://s.shopee.com.br/2gDORDVXuw",
-     "sim": true
-    }
-   ]
-  },
-  "ali:1005012814846381": {
-   "n": "Camisetas Femininas Y2K Cutecore de Verão, Estilo Coreano Japonês...",
-   "t": "Camisetas Femininas Y2K Cutecore de Verão, Estilo Coreano Japonês Harajuku, Manga Curta, Egirl Anime, Estética Oversized Kawaii, Blusas e Ro",
-   "g": "Moda",
-   "loja": "AliExpress",
-   "por": 53.09,
-   "nota": 4.9,
-   "vendas": 936,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S0e574dd0b14c4fcd9d1cd06895b18d235.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4k1poHP",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005012308456778": {
-   "n": "Camisetas femininas Y2K 100% algodão, camiseta casual de cor sólida...",
-   "t": "Camisetas femininas Y2K 100% algodão, camiseta casual de cor sólida, gola redonda, tops de verão para mulheres, moda oversized, roupas espor",
-   "g": "Moda",
-   "loja": "AliExpress",
-   "por": 39.1,
-   "nota": 4.9,
-   "vendas": 847,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S0254006ae2ba452a92790e733fe312d0B.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3Lfratn",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": [
-    {
-     "loja": "Shopee",
-     "por": 32.5,
-     "nota": 4.8,
-     "vendas": 239,
-     "t": "Camiseta Y2k Feminina Adventure Time Moderna Finn E Jake Estilosa 100% Algodão Malha Premi",
-     "link": "https://s.shopee.com.br/W8trEzJNc",
-     "sim": false
-    }
-   ]
-  },
-  "ali:1005013205458913": {
-   "n": "Camiseta Feminina Oversized Solta e Estilosa com Decote V Desfiado e...",
-   "t": "Camiseta Feminina Oversized Solta e Estilosa com Decote V Desfiado e Mangas Longas Ombro a Ombro para Primavera e Outono",
-   "g": "Moda",
-   "loja": "AliExpress",
-   "por": 60.39,
-   "nota": 4.9,
-   "vendas": 652,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S0df1e30d36e44750b4a06a2c5684b47ac.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4E7Pxyp",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": [
-    {
-     "loja": "Shopee",
-     "por": 43.9,
-     "nota": 4.8,
-     "vendas": 722,
-     "t": "Vestido Camiseta Feminino Oversized Estampa Borboleta Sol e Lua Manga Curta Bolso Decote P",
-     "link": "https://s.shopee.com.br/3B9f28Tdu1",
-     "sim": true
-    }
-   ]
-  },
-  "ali:1005012918204814": {
-   "n": "Conjunto Profissional de Pincéis de Maquiagem de Dupla Ponta Inclui...",
-   "t": "Conjunto Profissional de Pincéis de Maquiagem de Dupla Ponta Inclui Pincel para Base, Pincel para Contorno, Pincel para Blush, Pincel para P",
-   "g": "Beleza",
-   "loja": "AliExpress",
-   "por": 26.59,
-   "nota": 4.9,
-   "vendas": 3271,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S8582802b43e14eb0a6e1894cca8083e56.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c2yX8pNT",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Beleza",
-   "ic": "💄",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005008429935465": {
-   "n": "alça de metal macio conjunto de escova de maquiagem anime cartão...",
-   "t": "5 pçs alça de metal macio conjunto de escova de maquiagem anime cartão captor sakura cosméticos pó escova rosa sombra sobrancelha escova",
-   "g": "Beleza",
-   "loja": "AliExpress",
-   "por": 27.6,
-   "nota": 4.9,
-   "vendas": 2091,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sfe51cbe9fb8a4211bc6bc432dd1f0c78J.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4VybPed",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Beleza",
-   "ic": "💄",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005012528461303": {
-   "n": "Conjunto Profissional de Pincéis de Maquiagem de Dupla Ponta Inclui...",
-   "t": "Conjunto Profissional de Pincéis de Maquiagem de Dupla Ponta Inclui Pincel para Base, Pincel para Contorno, Pincel para Blush, Pincel para P",
-   "g": "Beleza",
-   "loja": "AliExpress",
-   "por": 32.8,
-   "nota": 4.8,
-   "vendas": 3100,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S8582802b43e14eb0a6e1894cca8083e56.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4sWLHSV",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Beleza",
-   "ic": "💄"
-  },
-  "ali:1005010712750572": {
-   "n": "Conjunto de pincéis de maquiagem básicos, 4 unidades, com caixa, base...",
-   "t": "Conjunto de pincéis de maquiagem básicos, 4 unidades, com caixa, base de ponta dupla, detalhes de blush em pó para pincéis de sombra, viagen",
-   "g": "Beleza",
-   "loja": "AliExpress",
-   "por": 18.22,
-   "nota": 4.8,
-   "vendas": 2322,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd0af44ff72574b0ea60ac505ffd95093D.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c2uYfLIH",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Beleza",
-   "ic": "💄"
-  },
-  "ali:1005012221720707": {
-   "n": "Joelheira de Compressão Elástica Respirável com Molas para Proteção...",
-   "t": "1 Peça Joelheira de Compressão Elástica Respirável com Molas para Proteção Esportiva em Academia, Basquete, Voleibol e Corrida",
-   "g": "Esportes",
-   "loja": "AliExpress",
-   "por": 15.51,
-   "nota": 4.9,
-   "vendas": 9832,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S56d59aba8ff644738f9f9a750c395edap.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c30VeZXB",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005012370635684": {
-   "n": "Joelheira Inteligente com Botão de Ajuste, Almofada de Gel para a...",
-   "t": "Joelheira Inteligente com Botão de Ajuste, Almofada de Gel para a Patela, Estabilizador Lateral, Suporte de Compressão, Alívio da Dor nas Ar",
-   "g": "Esportes",
-   "loja": "AliExpress",
-   "por": 42.2,
-   "nota": 4.9,
-   "vendas": 5469,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sdbb7bc09a3f74ee397462cb3aef8da8f8.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c432HGdP",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005007010165726": {
-   "n": "compressão joelho suporte manga elástica respirável joelheiras cinta...",
-   "t": "1 pçs compressão joelho suporte manga elástica respirável joelheiras cinta molas ginásio esportes protetor basquete vôlei corrida",
-   "g": "Esportes",
-   "loja": "AliExpress",
-   "por": 16.69,
-   "nota": 4.9,
-   "vendas": 5014,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Seb78b0ae915b45db9a865baa28e710e17.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c320f1h3",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010706675677": {
-   "n": "Joelheira Esportiva Fina Cruzada para Proteção do Menisco e Suporte...",
-   "t": "1 peça Joelheira Esportiva Fina Cruzada para Proteção do Menisco e Suporte de Joelho, para Corrida, Fitness, Tênis e Esportes, com Compressã",
-   "g": "Esportes",
-   "loja": "AliExpress",
-   "por": 40.79,
-   "nota": 4.9,
-   "vendas": 3547,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S83ed1a95d34a4eccba2619ecae78fbf8c.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c37paA1X",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Esportes",
-   "ic": "🏋️",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:19197738475": {
-   "n": "Mouse Sem Fio com Bluetooth Recarregável Wireless Led Rgb Ergonômico",
-   "t": "Mouse Sem Fio com Bluetooth Recarregável Wireless Led Rgb Ergonômico",
-   "g": "Tech",
-   "loja": "Shopee",
-   "por": 19.0,
-   "nota": 4.9,
-   "vendas": 246,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lynqo5zl2wx129",
-   "od": 0,
-   "link": "https://s.shopee.com.br/80Esj2vV2k",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Tech",
-   "ic": "💻",
-   "cmp_em": "2026-12-11T02:03+00:00",
-   "cmp_v": 7,
-   "cmp": [
-    {
-     "loja": "AliExpress",
-     "por": 21.69,
-     "nota": 4.9,
-     "vendas": 9475,
-     "t": "Bluetooth 2.4g usb mouse sem fio ergonômico silencioso mouse para jogos portátil recarregá",
-     "link": "https://s.click.aliexpress.com/e/_c4d9yY9x",
-     "sim": true
-    }
-   ]
-  },
-  "shp:22493729599": {
-   "n": "Mouse sem fio recarregável de 1600 DPI，com conexão 2.4GHz e...",
-   "t": "Mouse sem fio recarregável de 1600 DPI，com conexão 2.4GHz e Bluetooth，Para Notebooks, Desktops e Tablets",
-   "g": "Tech",
-   "loja": "Shopee",
-   "por": 28.0,
-   "nota": 4.8,
-   "vendas": 242,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6jpekvx3q6f41",
-   "od": 0,
-   "link": "https://s.shopee.com.br/1gKpBPJbtc",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Tech",
-   "ic": "💻"
-  },
-  "shp:58200836480": {
-   "n": "Teclado Sem Fio Bluetooth Portátil Keyboard Wireless Android/ios-ipad...",
-   "t": "Teclado Sem Fio Bluetooth Portátil Keyboard Wireless Android/ios-ipad Recarregável Compatível-HY-5030",
-   "g": "Tech",
-   "loja": "Shopee",
-   "por": 41.85,
-   "nota": 4.8,
-   "vendas": 239,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820m3-mrr0c6yefi860a",
-   "od": 0,
-   "link": "https://s.shopee.com.br/20xfa1ILDe",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Tech",
-   "ic": "💻"
-  },
-  "shp:23193815634": {
-   "n": "Inova Teclado e Mouse Sem Fio Kit 2.4g Wireless Bluetooth eclado e...",
-   "t": "Inova Teclado e Mouse Sem Fio Kit 2.4g Wireless Bluetooth eclado e Mouse KV-800 Moderno Destinado a PC e Notebook",
-   "g": "Tech",
-   "loja": "Shopee",
-   "por": 79.98,
-   "nota": 4.8,
-   "vendas": 207,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lg-mlcvdz3qmwhyff",
-   "od": 0,
-   "link": "https://s.shopee.com.br/1158OBM9FY",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Tech",
-   "ic": "💻"
-  },
-  "shp:24589588329": {
-   "n": "Sem Fio Bluetooth Recarregável Silencioso Multi Arco Toque Ratos...",
-   "t": "Sem Fio Bluetooth Recarregável Silencioso Multi Arco Toque Ratos Ultra-Fino Toque rato Mouse for IOS Windows",
-   "g": "Tech",
-   "loja": "Shopee",
-   "por": 62.9,
-   "nota": 4.7,
-   "vendas": 254,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-7rffj-m3yetf8hqqsnd3",
-   "od": 0,
-   "link": "https://s.shopee.com.br/907Pusrh0q",
-   "visto": "2026-12-09T19:00+00:00",
-   "cat": "Tech",
-   "ic": "💻"
   },
   "ali:1005007170741894": {
    "n": "Chuveiro com filtro de alta pressão, 3 modos de jato ajustável e...",
@@ -6313,7 +5844,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4BlcTsV",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005006678003766": {
    "n": "Multímetro Digital Inteligente Automático ANENG DM850 com 1999...",
@@ -6328,7 +5862,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3DDSnzf",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005010378966950": {
    "n": "Multímetro Digital T3 Atualizado 4000 Contagens True RMS Auto-Ranging...",
@@ -6343,7 +5880,10 @@
    "link": "https://s.click.aliexpress.com/e/_c2QX6n6D",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005007345162697": {
    "n": "Flanela pet dormir esteira cama do cão gato maca filhote de cachorro...",
@@ -6358,7 +5898,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3hBGaHb",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005007171370278": {
    "n": "Tapete de areia para gatos com presente, camada dupla, à prova...",
@@ -6373,7 +5916,20 @@
    "link": "https://s.click.aliexpress.com/e/_c3iLB3ih",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "Shopee",
+     "por": 16.99,
+     "nota": 4.7,
+     "vendas": 1307,
+     "t": "Tapete Higiênico Para Gato Coletor De Areia - Preto",
+     "link": "https://s.shopee.com.br/6fjYHDnlEL",
+     "sim": true
+    }
+   ]
   },
   "ali:1005012013758977": {
    "n": "Tapete de areia para gatos, camada dupla, antiderrapante, grande...",
@@ -6388,7 +5944,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4MPK1Xx",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005006727695407": {
    "n": "Tapete de areia para gatos, à prova d'água, camada dupla, caixa de...",
@@ -6403,7 +5962,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3EvFVzR",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22195195528": {
    "n": "Kit 2 Joelheiras Elásticas Compressão para Joelho Suporte Ajustável...",
@@ -6418,7 +5980,10 @@
    "link": "https://s.shopee.com.br/1qeGGfOAZx",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Esportes",
-   "ic": "🏋️"
+   "ic": "🏋️",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:43618290472": {
    "n": "Joelheira Compressão Ortopedica Articulada Patelar Reforçada",
@@ -6433,7 +5998,10 @@
    "link": "https://s.shopee.com.br/9fN7b3uLgC",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Esportes",
-   "ic": "🏋️"
+   "ic": "🏋️",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22398639462": {
    "n": "Joelheira Uplayer Para Volei Futsal Indoor",
@@ -6448,7 +6016,10 @@
    "link": "https://s.shopee.com.br/BW2HbUVxX",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Esportes",
-   "ic": "🏋️"
+   "ic": "🏋️",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22994639874": {
    "n": "Kit 2 Joelheiras De Compressão Estabilizadora Tensor Alívio De Dor No...",
@@ -6463,7 +6034,10 @@
    "link": "https://s.shopee.com.br/9V3hOkuz1D",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Esportes",
-   "ic": "🏋️"
+   "ic": "🏋️",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22994334910": {
    "n": "Kit Joelheira Manguito Dagg Para Volei Infantil Juvenil Esportes Anti...",
@@ -6478,7 +6052,10 @@
    "link": "https://s.shopee.com.br/3VmUFjHpCN",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Esportes",
-   "ic": "🏋️"
+   "ic": "🏋️",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22594198721": {
    "n": "Cortina 100% Blackout De PVC Para Porta 1,40 x 2,20 Para Sala Cozinha...",
@@ -6493,7 +6070,10 @@
    "link": "https://s.shopee.com.br/2qWnSVbcMV",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:18053940023": {
    "n": "Cortina Blackout PVC com Voil 100% Corta Luz | Elegante para Sala ou...",
@@ -6508,7 +6088,10 @@
    "link": "https://s.shopee.com.br/3qPKeLXoKj",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23197320021": {
    "n": "Cortina PVC Blackout Várias Medidas, 100% Luz Varão Quarto Sala...",
@@ -6523,7 +6106,10 @@
    "link": "https://s.shopee.com.br/4B2B2xWXet",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:7560221271": {
    "n": "Cortina Blackout em Tecido Alta qualidade 6,00 x 2,80 Varias Cores e...",
@@ -6538,7 +6124,20 @@
    "link": "https://s.shopee.com.br/5LE8R6S6IE",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 93.99,
+     "nota": 4.9,
+     "vendas": 122,
+     "t": "1 peça de cortina divisória de ambiente com isolamento térmico, cor cinza, 100% blackout, ",
+     "link": "https://s.click.aliexpress.com/e/_c3rKeRS1",
+     "sim": true
+    }
+   ]
   },
   "shp:14147083873": {
    "n": "Cortina Microfibra Com Voil 4,00x2,70 Semi Blackout Janela Quarta e...",
@@ -6553,7 +6152,10 @@
    "link": "https://s.shopee.com.br/3LT43QZiLe",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:19998102356": {
    "n": "Panela Elétrica Britânia 2L 5 Temperaturas 650W BPE02A",
@@ -6568,7 +6170,10 @@
    "link": "https://s.shopee.com.br/1qeGGfx1Z9",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Eletro",
-   "ic": "🍳"
+   "ic": "🍳",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22494054040": {
    "n": "Fogão Cooktop Fogareiro Elétrico Portátil 1 Bocas 1000W 5...",
@@ -6583,7 +6188,10 @@
    "link": "https://s.shopee.com.br/907QnqVk1b",
    "visto": "2026-12-10T08:20+00:00",
    "cat": "Eletro",
-   "ic": "🍳"
+   "ic": "🍳",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58203478389": {
    "n": "Fogão Cooktop Fogareiro Elétrico Portátil 1 Bocas 1000W 5 Temperaturas",
@@ -7325,6 +6933,456 @@
    "visto": "2026-12-11T02:03+00:00",
    "cat": "Beleza",
    "ic": "💄"
+  },
+  "ali:1005010002922957": {
+   "n": "lenda de zelda link zelda borracha de silicone polegar aperto para...",
+   "t": "2 pçs lenda de zelda link zelda borracha de silicone polegar aperto para nintend switch 2 pro ps5 xbox joycon controlador capa protetora",
+   "g": "Games",
+   "loja": "AliExpress",
+   "por": 15.69,
+   "nota": 5.0,
+   "vendas": 1183,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S0792ad0b732b486da4ad2c87d9f69c05u.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3IIBXlR",
+   "visto": "2026-12-11T18:14+00:00",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "ali:1005013255695706": {
+   "n": "4 unidades de protetores de silicone macio para o joystick analógico...",
+   "t": "4 unidades de protetores de silicone macio para o joystick analógico do Nintendo Switch 2 JoyCon, com design de desenho animado.",
+   "g": "Games",
+   "loja": "AliExpress",
+   "por": 19.44,
+   "nota": 5.0,
+   "vendas": 819,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S5d4e159d2bed48a98de82f079a377c0eu.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4WrMK1j",
+   "visto": "2026-12-11T18:14+00:00",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "ali:1005013064626882": {
+   "n": "Savage Raven da Skull & Co. JoyGrip Pro Suporte de Carregamento com...",
+   "t": "Savage Raven da Skull & Co. JoyGrip Pro Suporte de Carregamento com Botões Traseiros para Joy-Con, Suporte de Manuseio para Nintendo Switch ",
+   "g": "Games",
+   "loja": "AliExpress",
+   "por": 96.59,
+   "nota": 5.0,
+   "vendas": 768,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S9644697e53454ca183450259477c4366X.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3M51eRB",
+   "visto": "2026-12-11T18:14+00:00",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "ali:1005007477036075": {
+   "n": "GAMINJA 2 unidades: alça resistente ao desgaste para o comando...",
+   "t": "GAMINJA 2 unidades: alça resistente ao desgaste para o comando Nintendo Switch, alça ergonómica para melhor conforto na mão, para o comando ",
+   "g": "Games",
+   "loja": "AliExpress",
+   "por": 22.35,
+   "nota": 4.9,
+   "vendas": 2202,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sbe72ae3215974901a05629636163d7ffd.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4XtcTOD",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "ali:1005007010228666": {
+   "n": "Aiopeson marca de qualidade engrossar jaqueta de lã quente para...",
+   "t": "Aiopeson marca de qualidade engrossar jaqueta de lã quente para homens com zíper pescoço pulôver moletom masculino casca macia jaqueta mascu",
+   "g": "Moda",
+   "loja": "AliExpress",
+   "por": 122.59,
+   "nota": 4.9,
+   "vendas": 2499,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sc346488014ab4c79bc71e3a9a25d255ay.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3eyPW81",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Moda",
+   "ic": "👟"
+  },
+  "ali:1005013031521339": {
+   "n": "Casaco Feminino de Gola Alta em Cor Sólida para Outono/Inverno...",
+   "t": "Casaco Feminino de Gola Alta em Cor Sólida para Outono/Inverno, Estilo Y2K Hip-Hop Retro Harajuku, Moda Casual Versátil, Novas Blusas Femini",
+   "g": "Moda",
+   "loja": "AliExpress",
+   "por": 106.49,
+   "nota": 4.9,
+   "vendas": 2493,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sf2faa7c01e174ef2b5ae4da6bbf5248d4.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c2xokCDL",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Moda",
+   "ic": "👟"
+  },
+  "ali:1005006994657392": {
+   "n": "Hoodies Masculinos de Anime Japonês Attack on Titan, Moda Casual Hip...",
+   "t": "Hoodies Masculinos de Anime Japonês Attack on Titan, Moda Casual Hip Hop para Primavera e Outono, Suéteres de Moda para Esportes",
+   "g": "Moda",
+   "loja": "AliExpress",
+   "por": 53.19,
+   "nota": 4.9,
+   "vendas": 1510,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S0f046b4ab1c144f29e6f824281dd5999P.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4CrBrud",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Moda",
+   "ic": "👟"
+  },
+  "ali:1005006966287604": {
+   "n": "Jaqueta masculina de inverno com zíper, lã quente à prova de vento...",
+   "t": "Jaqueta masculina de inverno com zíper, lã quente à prova de vento, cardigã pesado, casual, esportivo, manga comprida, casaco com capuz",
+   "g": "Moda",
+   "loja": "AliExpress",
+   "por": 115.59,
+   "nota": 4.9,
+   "vendas": 1436,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S01244c000aa8404d83447d74f06fd739D.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3UTIrVr",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Moda",
+   "ic": "👟"
+  },
+  "ali:1005013148467527": {
+   "n": "1/6 peças 2025 Nova Série Nude Chá com Leite Gel de Unha Translúcido...",
+   "t": "1/6 peças 2025 Nova Série Nude Chá com Leite Gel de Unha Translúcido Brilhante Adequado para Design de Unhas DIY",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 15.89,
+   "nota": 4.9,
+   "vendas": 1954,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S739b3bee05f245df90364921e91d874c3.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4ehh6t7",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005012873152104": {
+   "n": "Kit de Unhas em Gel com 12 Texturas Sonhadoras, Gel de Acetato com...",
+   "t": "Kit de Unhas em Gel com 12 Texturas Sonhadoras, Gel de Acetato com Pérolas 3D, Gel Modelador de Textura Versátil, Kit de Arte de Unhas LED M",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 51.79,
+   "nota": 4.9,
+   "vendas": 1793,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S0449123cb341441183bffce97caedfdbL.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3FWI5Mz",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005012218247641": {
+   "n": "Kit de esmalte para unhas, canetas para arte em unhas, cores...",
+   "t": "Kit de esmalte para unhas, canetas para arte em unhas, cores vibrantes de longa duração, desenho de unhas, à prova d'água, seguro, fácil de ",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 81.2,
+   "nota": 4.9,
+   "vendas": 1262,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S125f4fcfcb9a48ecbc66178ed63fcbbfe.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3MXQUgv",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005013205512466": {
+   "n": "Kit Completo de Gel para Unhas 5 Peças: Primer, Desidratador, Base...",
+   "t": "Kit Completo de Gel para Unhas 5 Peças: Primer, Desidratador, Base, Top Coat, Óleo para Cutículas, UV LED, Removível, Longa Duração, Arte de",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 22.11,
+   "nota": 4.9,
+   "vendas": 1104,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sdca0df59e4b748d3b3eed3eb72bbc652h.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3SXNIKz",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005008248070662": {
+   "n": "Rockbros luz traseira de bicicleta inteligente, luzes traseiras de...",
+   "t": "Rockbros luz traseira de bicicleta inteligente, luzes traseiras de bicicleta ipx6 à prova d'água para passeios noturnos com tipo c recarregá",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 45.59,
+   "nota": 4.9,
+   "vendas": 13974,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sc364e22bc52c47a087a45c460a7f28a0l.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4Wmbk25",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005013266088858": {
+   "n": "Led luz dianteira da bicicleta tipo-c recarregável farol mtb...",
+   "t": "Led luz dianteira da bicicleta tipo-c recarregável farol mtb bicicleta de estrada fácil instalar acessórios de ciclismo",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 24.69,
+   "nota": 4.9,
+   "vendas": 12818,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa9dabef8ec364fe287e42fbc061d429bm.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3uDLlxj",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005008158917048": {
+   "n": "Rockbros luz traseira da bicicleta inteligente sensor de freio luz...",
+   "t": "Rockbros luz traseira da bicicleta inteligente sensor de freio luz traseira da bicicleta alumínio à prova dwaterproof água tipo-c mtb aviso ",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 50.99,
+   "nota": 4.9,
+   "vendas": 10484,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S83df1a4376584b0686f6fbe0d8a98655h.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c2JNqqXP",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005010706976212": {
+   "n": "Lanterna Frontal para Bicicleta TOSUOD 1500 Lumens 4800mAh...",
+   "t": "Lanterna Frontal para Bicicleta TOSUOD 1500 Lumens 4800mAh, Resistente a Respingos, Carregamento USB, Acessórios para Ciclismo",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 40.09,
+   "nota": 4.9,
+   "vendas": 9037,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S8636b96308b84e89b7e7a899ea4f6f00l.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c45oP47B",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "shp:23098777121": {
+   "n": "Kit 3 em 1 Chave Fenda Teste Voltagem + Chave Teste Digital de...",
+   "t": "Kit 3 em 1 Chave Fenda Teste Voltagem + Chave Teste Digital de Corrente + Caneta Detectora de Tensão",
+   "g": "Ferramentas",
+   "loja": "Shopee",
+   "por": 39.8,
+   "nota": 4.9,
+   "vendas": 251,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820la-mnfw98gvke8241",
+   "od": 0,
+   "link": "https://s.shopee.com.br/5LEAgk2a8b",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "shp:21398432706": {
+   "n": "Alicate Amperímetro Digital Foxlux Multímetro Corrente e Tensão 1000A",
+   "t": "Alicate Amperímetro Digital Foxlux Multímetro Corrente e Tensão 1000A",
+   "g": "Ferramentas",
+   "loja": "Shopee",
+   "por": 53.9,
+   "nota": 4.9,
+   "vendas": 206,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820lw-mqm6opqj87pf44",
+   "od": 0,
+   "link": "https://s.shopee.com.br/7VIfGiuKk4",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "shp:58208881666": {
+   "n": "Multímetro Digital Com Iluminação Bip Profissional...",
+   "t": "Multímetro Digital Com Iluminação Bip Profissional Portátil,Multimetro Digital Lcd Display, Para Teste Medição E Tensão",
+   "g": "Ferramentas",
+   "loja": "Shopee",
+   "por": 129.0,
+   "nota": 4.9,
+   "vendas": 202,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820lt-mscevu1bm7t288",
+   "od": 0,
+   "link": "https://s.shopee.com.br/6fjYHBxVQz",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "shp:58221931642": {
+   "n": "Mini Compressor de Ar Portatil Recarregavél Digital USB Calibrador...",
+   "t": "Mini Compressor de Ar Portatil Recarregavél Digital USB Calibrador Pneu Env io Imediato",
+   "g": "Carro",
+   "loja": "Shopee",
+   "por": 58.98,
+   "nota": 4.9,
+   "vendas": 1019,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825ag-muyy4amgk0lif9",
+   "od": 0,
+   "link": "https://s.shopee.com.br/6q2yTVETDI",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "shp:58215821009": {
+   "n": "Compressor de Ar Portátil Digital USB Recarregável – Calibrador de...",
+   "t": "Compressor de Ar Portátil Digital USB Recarregável – Calibrador de Pneus Compacto",
+   "g": "Carro",
+   "loja": "Shopee",
+   "por": 64.99,
+   "nota": 4.9,
+   "vendas": 928,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825aa-mrm7jqivopvl8c",
+   "od": 0,
+   "link": "https://s.shopee.com.br/6L6hsaGNE3",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "shp:23594190786": {
+   "n": "Mini Compressor de Ar Portatil Recarregavél Digital USB Calibrador...",
+   "t": "Mini Compressor de Ar Portatil Recarregavél Digital USB Calibrador Pneu Envio Imediato dibea",
+   "g": "Carro",
+   "loja": "Shopee",
+   "por": 63.99,
+   "nota": 4.9,
+   "vendas": 402,
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdb8aa9z8l6ab7",
+   "od": 0,
+   "link": "https://s.shopee.com.br/5qARHfIHF0",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "shp:58201208605": {
+   "n": "Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1...",
+   "t": "Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu",
+   "g": "Carro",
+   "loja": "Shopee",
+   "por": 169.89,
+   "nota": 4.9,
+   "vendas": 335,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-823qt-moqz4s9sfbin73",
+   "od": 0,
+   "link": "https://s.shopee.com.br/60TrTyHdtx",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "shp:21198988999": {
+   "n": "Mini Compressor de Ar Portatil Recarregavél Digital USB Calibrador...",
+   "t": "Mini Compressor de Ar Portatil Recarregavél Digital USB Calibrador Pneu Envio Imediato",
+   "g": "Carro",
+   "loja": "Shopee",
+   "por": 63.99,
+   "nota": 4.9,
+   "vendas": 291,
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0cifjd24x99ee",
+   "od": 0,
+   "link": "https://s.shopee.com.br/6AnHgHH0Yy",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "shp:58200362396": {
+   "n": "Teclado Mecanico TGT Sherman Compacto V2, Rainbow, ABNT2, Switch...",
+   "t": "Teclado Mecanico TGT Sherman Compacto V2, Rainbow, ABNT2, Switch Huano Azul, Branco, TGT-SHCPTW-RBW02",
+   "g": "Tech",
+   "loja": "Shopee",
+   "por": 102.9,
+   "nota": 5.0,
+   "vendas": 1352,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-821fg-mgpea0fu8gln65",
+   "od": 0,
+   "link": "https://s.shopee.com.br/7AfmcLSkhL",
+   "visto": "2026-12-11T18:14+00:00",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "shp:51212554668": {
+   "n": "Ataque SHARK X68HE Teclado Mecânico Magnético RGB 8K E-Sports De Eixo...",
+   "t": "Ataque SHARK X68HE Teclado Mecânico Magnético RGB 8K E-Sports De Eixo 0.01mm RT Precisão 128K Taxa De Verificação",
+   "g": "Tech",
+   "loja": "Shopee",
+   "por": 229.99,
+   "nota": 5.0,
+   "vendas": 238,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-824g1-mpk9b1fhfc3xbe",
+   "od": 0,
+   "link": "https://s.shopee.com.br/6L6hsaghdF",
+   "visto": "2026-12-11T18:14+00:00",
+   "cmp_em": "2026-12-11T18:14+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "shp:58254046357": {
+   "n": "Teclado Gamer Semi-Mecânico USB Iluminação LED RGB Rainbow...",
+   "t": "Teclado Gamer Semi-Mecânico USB Iluminação LED RGB Rainbow Anti-Ghosting Resistente a Agua ABNT2",
+   "g": "Tech",
+   "loja": "Shopee",
+   "por": 41.97,
+   "nota": 4.9,
+   "vendas": 967,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820lx-mp1n7p6463nq79",
+   "od": 0,
+   "link": "https://s.shopee.com.br/70MOfoeAHB",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "shp:22194360521": {
+   "n": "Teclado Mecanico TGT Sherman V3 C1, Rainbow, ABNT2, Switch Vermelho...",
+   "t": "Teclado Mecanico TGT Sherman V3 C1, Rainbow, ABNT2, Switch Vermelho, Preto, TGT-SHRC-RD01",
+   "g": "Tech",
+   "loja": "Shopee",
+   "por": 94.9,
+   "nota": 4.9,
+   "vendas": 644,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820ls-mqeqor4mxm2o65",
+   "od": 0,
+   "link": "https://s.shopee.com.br/7pvVfLazaO",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "shp:22997611303": {
+   "n": "Teclado Mecanico Gamer TGT Sherman Compacto, Rainbow, ABNT2, Switch...",
+   "t": "Teclado Mecanico Gamer TGT Sherman Compacto, Rainbow, ABNT2, Switch Azul, Preto, TGT-SHTKL-RBW01",
+   "g": "Tech",
+   "loja": "Shopee",
+   "por": 108.9,
+   "nota": 4.9,
+   "vendas": 483,
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb84nf9v9xu73e",
+   "od": 0,
+   "link": "https://s.shopee.com.br/6q2yTVencA",
+   "visto": "2026-12-11T18:14+00:00",
+   "cat": "Tech",
+   "ic": "💻"
   }
  },
  "teclado-mecanico": {
