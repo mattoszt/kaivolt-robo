@@ -83,7 +83,7 @@
   "2026-12-15": 77.5,
   "2026-12-16": 79.51,
   "2026-12-17": 78.56,
-  "2026-12-18": 79.51
+  "2026-12-18": 38.99
  },
  "carregador-20w": {
   "2026-09-26": 15.89,
@@ -341,7 +341,7 @@
   "2026-12-15": 125.9,
   "2026-12-16": 125.42,
   "2026-12-17": 126.59,
-  "2026-12-18": 68.79
+  "2026-12-18": 125.59
  },
  "mouse-gamer-rgb": {
   "2026-09-26": 25.99,
@@ -771,7 +771,7 @@
   "2026-12-15": 10.39,
   "2026-12-16": 10.45,
   "2026-12-17": 11.42,
-  "2026-12-18": 10.69
+  "2026-12-18": 11.34
  },
  "headset-gamer": {
   "2026-09-26": 104.39,
@@ -1214,7 +1214,7 @@
   "2026-12-15": 15.99,
   "2026-12-16": 17.32,
   "2026-12-17": 15.69,
-  "2026-12-18": 15.99
+  "2026-12-18": 17.1
  },
  "teclado-tablet": {
   "2026-09-26": 41.59,
@@ -1558,7 +1558,7 @@
   "2026-12-15": 125.44,
   "2026-12-16": 124.7,
   "2026-12-17": 98.69,
-  "2026-12-18": 66.88
+  "2026-12-18": 97.99
  },
  "cabo-lightning": {
   "2026-09-26": 8.21,
@@ -1644,7 +1644,7 @@
   "2026-12-15": 10.0,
   "2026-12-16": 10.0,
   "2026-12-17": 10.0,
-  "2026-12-18": 10.0
+  "2026-12-18": 11.72
  },
  "mouse-sem-fio": {
   "2026-09-26": 17.89,
@@ -5061,7 +5061,7 @@
    "2026-12-15": 11.59,
    "2026-12-16": 10.51,
    "2026-12-17": 11.48,
-   "2026-12-18": 10.79
+   "2026-12-18": 11.34
   },
   "caixa-som|Shopee|22194652188": {
    "2026-10-30": 46.99,
@@ -5946,7 +5946,7 @@
   }
  },
  "_meta": {
-  "ultimo_total": 21
+  "ultimo_total": 20
  },
  "_divulgacao": {
   "postados": {
@@ -6009,40 +6009,40 @@
   }
  },
  "_achados_meta": {
-  "n": 2451,
-  "ali_n": 5203,
+  "n": 2452,
+  "ali_n": 5208,
   "ali_q": {
    "Beleza": 353,
    "Esportes": 353,
    "Casa": 353,
    "Eletro": 353,
-   "Ferramentas": 352,
-   "Carro": 352,
-   "Pet": 352,
-   "Brinquedos": 352,
-   "Bebês": 352,
+   "Ferramentas": 353,
+   "Carro": 353,
+   "Pet": 353,
+   "Brinquedos": 353,
+   "Bebês": 353,
    "Celular": 352,
    "Tech": 352,
    "Áudio e TV": 352,
    "Games": 352,
    "Moda": 352
   },
-  "shopee_n": 7880,
+  "shopee_n": 7888,
   "shopee_q": {
-   "Celular": 563,
-   "Tech": 563,
-   "Áudio e TV": 563,
-   "Games": 563,
-   "Moda": 563,
-   "Beleza": 563,
+   "Celular": 564,
+   "Tech": 564,
+   "Áudio e TV": 564,
+   "Games": 564,
+   "Moda": 564,
+   "Beleza": 564,
    "Esportes": 563,
    "Casa": 563,
    "Eletro": 563,
    "Ferramentas": 563,
    "Carro": 563,
    "Pet": 563,
-   "Brinquedos": 562,
-   "Bebês": 562
+   "Brinquedos": 563,
+   "Bebês": 563
   }
  },
  "_achados": {
@@ -6441,78 +6441,6 @@
    "cmp": [],
    "cat": "Bebês",
    "ic": "🍼"
-  },
-  "shp:23393724872": {
-   "n": "Spa Dos Pés Relaxante/Presente Feminino/Amigo Secreto Natal...",
-   "t": "Spa Dos Pés Relaxante/Presente Feminino/Amigo Secreto Natal - Esfoliante+Pedra-Pomes+Kit Escalda+Bolinhas Massageadoras",
-   "g": "Beleza",
-   "loja": "Shopee",
-   "por": 25.0,
-   "nota": 4.9,
-   "vendas": 787,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lp-mqfka1at2jgg5c",
-   "od": 0,
-   "link": "https://s.shopee.com.br/2LaiTlFeQP",
-   "visto": "2026-12-17T15:07+00:00",
-   "cat": "Beleza",
-   "ic": "💄",
-   "cmp_em": "2026-12-18T02:47+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:23793681024": {
-   "n": "HYQ0127 Esponja Elétrica Massageadora Facial Rosa Azul Amarelo Preto...",
-   "t": "HYQ0127 Esponja Elétrica Massageadora Facial Rosa Azul Amarelo Preto Limpeza Varias Velocidades",
-   "g": "Beleza",
-   "loja": "Shopee",
-   "por": 17.99,
-   "nota": 4.9,
-   "vendas": 503,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5vta13m803p7a",
-   "od": 0,
-   "link": "https://s.shopee.com.br/20xs59Gv6N",
-   "visto": "2026-12-17T15:07+00:00",
-   "cat": "Beleza",
-   "ic": "💄",
-   "cmp_em": "2026-12-18T02:47+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:23029035552": {
-   "n": "Dispositivo de Massagem Elétrica Massageador Facial Vibração Afina...",
-   "t": "Dispositivo de Massagem Elétrica Massageador Facial Vibração Afina Rosto Bastão Mágico Anti-olheira",
-   "g": "Beleza",
-   "loja": "Shopee",
-   "por": 15.99,
-   "nota": 4.9,
-   "vendas": 463,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxrjq4ekvxcib4",
-   "od": 0,
-   "link": "https://s.shopee.com.br/9fNJDEnjY1",
-   "visto": "2026-12-17T15:07+00:00",
-   "cat": "Beleza",
-   "ic": "💄",
-   "cmp_em": "2026-12-18T02:47+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:58208459601": {
-   "n": "Kit Massageador Facial Roller Pedra Jade + Pedra Gua Sha Skincare...",
-   "t": "Kit Massageador Facial Roller Pedra Jade + Pedra Gua Sha Skincare Rosto Previne Rugas",
-   "g": "Beleza",
-   "loja": "Shopee",
-   "por": 18.55,
-   "nota": 4.9,
-   "vendas": 371,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-81zww-mmtan8bo52is79",
-   "od": 0,
-   "link": "https://s.shopee.com.br/AKd00SlCCD",
-   "visto": "2026-12-17T15:07+00:00",
-   "cat": "Beleza",
-   "ic": "💄",
-   "cmp_em": "2026-12-18T02:47+00:00",
-   "cmp_v": 7,
-   "cmp": []
   },
   "ali:1005013410679696": {
    "n": "Caixa de Armazenamento Impressa em 3D de 9mm com Gaveta Deslizante...",
@@ -7468,24 +7396,6 @@
    "cmp_v": 7,
    "cmp": []
   },
-  "shp:22992986660": {
-   "n": "Carregador Cabo e Fonte Turbo PD 20W Saída Tipo-C para Lightning...",
-   "t": "Carregador Cabo e Fonte Turbo PD 20W Saída Tipo-C para Lightning iPhone 1m Kaidi KD-108A",
-   "g": "Celular",
-   "loja": "Shopee",
-   "por": 29.8,
-   "nota": 4.9,
-   "vendas": 411,
-   "img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk65mb2juc5e44",
-   "od": 0,
-   "link": "https://s.shopee.com.br/3VmgR8QBbT",
-   "visto": "2026-12-17T23:40+00:00",
-   "cat": "Celular",
-   "ic": "📱",
-   "cmp_em": "2026-12-18T15:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
   "shp:46212693380": {
    "n": "Suporte Gamer GTA VI para Controle PS5 e Xbox | Organizador 3D",
    "t": "Suporte Gamer GTA VI para Controle PS5 e Xbox | Organizador 3D",
@@ -7551,24 +7461,6 @@
    "img": "https://cf.shopee.com.br/file/br-11134207-820lc-mtcoi34oufwgda",
    "od": 0,
    "link": "https://s.shopee.com.br/5frB17ZseS",
-   "visto": "2026-12-17T23:40+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-12-18T15:59+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:23698065627": {
-   "n": "Base Carregador Para 2 Controles PS5,Carregamento dupla,rápido e...",
-   "t": "Base Carregador Para 2 Controles PS5,Carregamento dupla,rápido e eficiente,ideal para jogadores",
-   "g": "Games",
-   "loja": "Shopee",
-   "por": 43.88,
-   "nota": 4.9,
-   "vendas": 698,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-7rfgh-m3dlgg1h55i323",
-   "od": 0,
-   "link": "https://s.shopee.com.br/6AnRc2XydX",
    "visto": "2026-12-17T23:40+00:00",
    "cat": "Games",
    "ic": "🎮",
@@ -8041,7 +7933,10 @@
    "link": "https://s.shopee.com.br/907dC5MtgO",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Eletro",
-   "ic": "🍳"
+   "ic": "🍳",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58256624145": {
    "n": "Mixer Elétrico Portátil Recarregável USB 3 Velocidades para Café...",
@@ -8056,7 +7951,10 @@
    "link": "https://s.shopee.com.br/1CoTXv9wT",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Eletro",
-   "ic": "🍳"
+   "ic": "🍳",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22693213497": {
    "n": "Nível Laser Trena Profissional Level Pro3 Estágios Nivelador",
@@ -8071,7 +7969,10 @@
    "link": "https://s.shopee.com.br/3LTGRfvfW8",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58210938884": {
    "n": "Nível Laser Trena Profissional Level Pro3 Estágios Nivelador jimyy",
@@ -8086,7 +7987,10 @@
    "link": "https://s.shopee.com.br/6fjiPniyl6",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:18197637337": {
    "n": "Nível Laser Profissional Trena Level Pro3 Estágios Nivelador",
@@ -8101,7 +8005,10 @@
    "link": "https://s.shopee.com.br/4VfDporE9T",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:52020088120": {
    "n": "Trena Laser Digital Com Tela Profissional Medidor Distancia",
@@ -8116,7 +8023,20 @@
    "link": "https://s.shopee.com.br/7KzPD1gRPI",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 134.99,
+     "nota": 4.9,
+     "vendas": 573,
+     "t": "Trena a Laser Digital FEIDSIDE 4 em 1, Telêmetro a Laser 60M, Fita Métrica de Aço 5M, Medi",
+     "link": "https://s.click.aliexpress.com/e/_c4C98noD",
+     "sim": true
+    }
+   ]
   },
   "shp:58217752729": {
    "n": "Nível Laser 3 em 1 com Trena Régua e Nível Bolha para Medição e...",
@@ -8131,7 +8051,10 @@
    "link": "https://s.shopee.com.br/5qAbQGm9Rr",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:56462015036": {
    "n": "Mini Aspirador De Pó Portatil Recarregavel Automotivo 3 Em 1 Cor...",
@@ -8191,7 +8114,10 @@
    "link": "https://s.shopee.com.br/115LfOdomI",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58254669790": {
    "n": "Guia Coleira de Malha Flexível com Colete Peitoral Ajustável para Cão...",
@@ -8206,7 +8132,10 @@
    "link": "https://s.shopee.com.br/1CoTYhco8",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58206605624": {
    "n": "Peitoral Para Cachorro + Guia Nylon Conjunto Ajustável Passeio",
@@ -8221,7 +8150,10 @@
    "link": "https://s.shopee.com.br/W954TfinH",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58220406682": {
    "n": "Coleira Peitoral para Cachorro com Guia e Mochila Removível Ajustável...",
@@ -8236,7 +8168,20 @@
    "link": "https://s.shopee.com.br/5Auud3NxKV",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 44.79,
+     "nota": 4.9,
+     "vendas": 552,
+     "t": "Coleira de Cachorro Mãos Livres com Cinto Ajustável para Caminhada, Corrida e Passeio, Alç",
+     "link": "https://s.click.aliexpress.com/e/_c4kknnct",
+     "sim": true
+    }
+   ]
   },
   "shp:11485271859": {
    "n": "Peitoral e Guia para Cachorro Coleira Caes E Gatos Colete Regulavel...",
@@ -8251,7 +8196,10 @@
    "link": "https://s.shopee.com.br/2LajFqYk4g",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23194642334": {
    "n": "Kit de Mamadeira Primeiros Passos 50/150/240ml Rosa - Lillo",
@@ -8374,7 +8322,10 @@
    "link": "https://s.shopee.com.br/qluCldkNN",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Celular",
-   "ic": "📱"
+   "ic": "📱",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58220592445": {
    "n": "Carregador Power Bank 20000mah Portátil Display Digital 66W...",
@@ -8389,7 +8340,20 @@
    "link": "https://s.shopee.com.br/W93o9f13P",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Celular",
-   "ic": "📱"
+   "ic": "📱",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 71.09,
+     "nota": 4.7,
+     "vendas": 3011,
+     "t": "Power Bank 20000mAh Carregador Portátil Rápido, Design Estético Favo De Mel Para Celular E",
+     "link": "https://s.click.aliexpress.com/e/_c3Lt9n2H",
+     "sim": true
+    }
+   ]
   },
   "shp:23398851761": {
    "n": "INOVA power bank 20000 mah turbo Carregador Portátil Universal...",
@@ -8404,7 +8368,10 @@
    "link": "https://s.shopee.com.br/AAJZJv4DRJ",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Celular",
-   "ic": "📱"
+   "ic": "📱",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58260622031": {
    "n": "Carregador Portátil Power Bank Turbo 20000mAh 22.5W Premium iPhone...",
@@ -8419,7 +8386,10 @@
    "link": "https://s.shopee.com.br/gSU0SeNiK",
    "visto": "2026-12-18T02:47+00:00",
    "cat": "Celular",
-   "ic": "📱"
+   "ic": "📱",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22298745618": {
    "n": "Water Cooler TGT Spartel V2, Rainbow, 240mm, Preto, TGT-SPLV240-BK01",
@@ -8557,7 +8527,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3xbjm9r",
    "visto": "2026-12-18T09:40+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005012865947009": {
    "n": "Furadeira Elétrica a Bateria de Lítio 12V Hippcron, Ferramenta de...",
@@ -8572,7 +8545,20 @@
    "link": "https://s.click.aliexpress.com/e/_c4088RQl",
    "visto": "2026-12-18T09:40+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "Shopee",
+     "por": 129.9,
+     "nota": 4.8,
+     "vendas": 1244,
+     "t": "KINETX Chave De Impacto Parafusadeira Furadeira Elétrica 3200RPM Profissional Bivolt com 2",
+     "link": "https://s.shopee.com.br/9V3vCB6icM",
+     "sim": true
+    }
+   ]
   },
   "ali:1005010806415447": {
    "n": "Dewalt DCF860 Chave de fenda elétrica sem escova sem fio Função de...",
@@ -8587,7 +8573,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4DilCDB",
    "visto": "2026-12-18T09:40+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005011692444661": {
    "n": "Scanner de diagnóstico OBD2 profissional Deexi V519, leitor de...",
@@ -8602,7 +8591,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4MjFIcd",
    "visto": "2026-12-18T09:40+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005007539824940": {
    "n": "Scanner Automotivo ANCEL VD500 OBD2: Ferramenta de Diagnóstico...",
@@ -8617,7 +8609,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4WiK5bn",
    "visto": "2026-12-18T09:40+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005010285614049": {
    "n": "KONNWEI KW906 ELM327 V1.5 Scanner OBD2 Bluetooth 5.2 PIC18F25K80...",
@@ -8632,7 +8627,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4TaI22v",
    "visto": "2026-12-18T09:40+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005009806950109": {
    "n": "Vgate VLinker BM+ OBD2 Bluetooth 4.0 Ferramenta de Diagnóstico para...",
@@ -8647,7 +8645,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4K3NeGH",
    "visto": "2026-12-18T09:40+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005010044020388": {
    "n": "Brinquedo Interativo Engraçado para Gatos: Lançador de Mini Disco...",
@@ -8885,21 +8886,6 @@
    "img": "https://cf.shopee.com.br/file/br-11134207-820lk-mr2hih9mgnb8d6",
    "od": 0,
    "link": "https://s.shopee.com.br/8fUnFow3Dz",
-   "visto": "2026-12-18T09:40+00:00",
-   "cat": "Beleza",
-   "ic": "💄"
-  },
-  "shp:20946885118": {
-   "n": "Modelador De Cachos E Chapinha 2 Em 1 Mini Alisador Profissional...",
-   "t": "Modelador De Cachos E Chapinha 2 Em 1 Mini Alisador Profissional Bivolt",
-   "g": "Beleza",
-   "loja": "Shopee",
-   "por": 25.88,
-   "nota": 4.7,
-   "vendas": 3909,
-   "img": "https://cf.shopee.com.br/file/334c9a6d0320f20e974223a00f3717a1",
-   "od": 0,
-   "link": "https://s.shopee.com.br/6L6sTX4vxF",
    "visto": "2026-12-18T09:40+00:00",
    "cat": "Beleza",
    "ic": "💄"
@@ -9689,6 +9675,549 @@
    "visto": "2026-12-18T20:33+00:00",
    "cat": "Casa",
    "ic": "🏠"
+  },
+  "ali:1005012617120829": {
+   "n": "Conjunto de 200 ímãs de neodímio potentes para impressão 3D, 4x2...",
+   "t": "Conjunto de 200 ímãs de neodímio potentes para impressão 3D, 4x2, 5x2, 6x2, 8x2 mm, kit de ferramentas para impressão 3D, multiuso para gela",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 55.16,
+   "nota": 4.9,
+   "vendas": 5729,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/A352a5f4c14e240fba34159ff1e9b6b49U.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3U4T1rr",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005009460493649": {
+   "n": "Conjunto de 11 peças de kit de drenagem de freio a disco hidráulico...",
+   "t": "Conjunto de 11 peças de kit de drenagem de freio a disco hidráulico de bicicleta, ferramenta adequada para shimano, sram, magura series, fer",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 17.59,
+   "nota": 4.9,
+   "vendas": 5270,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sc791f02b67a542f997a1c4789d54d90ee.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3rGymdX",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005008932515175": {
+   "n": "Conjunto de chave de fenda de precisão 27 em 1, pontas magnéticas...",
+   "t": "Conjunto de chave de fenda de precisão 27 em 1, pontas magnéticas, estilo caneta, kit de ferramentas de reparo manual para óculos, relógio, ",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 22.9,
+   "nota": 4.9,
+   "vendas": 5016,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa9a445dbfcf345cd9831a408c1590963B.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3eRNZjn",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005006860713757": {
+   "n": "conjunto de arquivo de agulha de diamante 3x140mm mini kit de arquivo...",
+   "t": "10 pçs conjunto de arquivo de agulha de diamante 3x140mm mini kit de arquivo de agulha para pedra vidro metal escultura artesanato ferrament",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 15.99,
+   "nota": 4.9,
+   "vendas": 4828,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sc1293319f66345eab1fc1a93aa0239e5u.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3OIkayd",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005009054880430": {
+   "n": "Suporte Magnético para Celular YZ para Tesla Modelo 3/Y/YT Highland...",
+   "t": "Suporte Magnético para Celular YZ para Tesla Modelo 3/Y/YT Highland Juniper 2026, Suporte de Ventilação para Carro com Rotação de 360 Graus",
+   "g": "Carro",
+   "loja": "AliExpress",
+   "por": 102.09,
+   "nota": 4.9,
+   "vendas": 20554,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S5cfa7fe685ce46f5a27a921854b3f852s.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3tV3H4p",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "ali:1005007344783753": {
+   "n": "Topk suporte magnético do telefone do carro ventilação de ar suporte...",
+   "t": "Topk suporte magnético do telefone do carro ventilação de ar suporte do telefone do carro para magsafe iphone 15 14 13 promax xiaomi samsung",
+   "g": "Carro",
+   "loja": "AliExpress",
+   "por": 33.09,
+   "nota": 4.9,
+   "vendas": 11065,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S7d6bd83eb1c74dd18fc432c0275c00caC.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3SWngP7",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "ali:1005007170925571": {
+   "n": "Topk para suporte de telefone para carro magsafe, magnetismo...",
+   "t": "Topk para suporte de telefone para carro magsafe, magnetismo poderoso, qualidade premium, operação com uma mão, gancho de metal, montagem ma",
+   "g": "Carro",
+   "loja": "AliExpress",
+   "por": 34.69,
+   "nota": 4.9,
+   "vendas": 10976,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S90a79351b44f4364bfcda4310b4b317f9.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c32L2TPX",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "ali:1005008660159812": {
+   "n": "360 ° Suporte Magnético Rotativo para Celular de Carro com Vácuo...",
+   "t": "360 °   Suporte Magnético Rotativo para Celular de Carro com Vácuo, Novo Modelo, Suporte de Navegação Automotiva Multiuso para Painel e Vidr",
+   "g": "Carro",
+   "loja": "AliExpress",
+   "por": 16.89,
+   "nota": 4.9,
+   "vendas": 10005,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sef59b12595b149d3811a0463db451741g.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4ERdNU1",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "ali:1005007171652073": {
+   "n": "Carro de Controle Remoto Oike 4WD Off Road 4x4, Buggy de Alta...",
+   "t": "Carro de Controle Remoto Oike 4WD Off Road 4x4, Buggy de Alta Velocidade, Caminhão Super Brushless 50 ou 80KM/H, Brinquedo de Corrida com Dr",
+   "g": "Brinquedos",
+   "loja": "AliExpress",
+   "por": 452.88,
+   "nota": 4.9,
+   "vendas": 1498,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S3fea1b1898354b7fbd033207e00694e0C.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c43HwlcD",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "ali:1005010572803448": {
+   "n": "Lagarto Gecko Escalador de Paredes RC, Barata com Luzes de Olhos...",
+   "t": "Lagarto Gecko Escalador de Paredes RC, Barata com Luzes de Olhos Vermelhos, Controle Remoto Elétrico 2.4GHz, Carro Animal, Brinquedo de Hall",
+   "g": "Brinquedos",
+   "loja": "AliExpress",
+   "por": 104.31,
+   "nota": 4.9,
+   "vendas": 1347,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Se42f5ce04cd7484f953ac1135888b333O.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c367hUDf",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "ali:1005008406524002": {
+   "n": "Carro de acrobacias com controle remoto 2.4G, com luzes e função de...",
+   "t": "Carro de acrobacias com controle remoto 2.4G, com luzes e função de pulverização, carro de acrobacias dupla face, brinquedo de acrobacias RC",
+   "g": "Brinquedos",
+   "loja": "AliExpress",
+   "por": 100.41,
+   "nota": 4.9,
+   "vendas": 1202,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S6df67c549bf44a9db9d3cea61aaf7100V.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3Sqcx6z",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "ali:1005013031565336": {
+   "n": "AX30 1:30 Mini RC Rock Crawler 4WD RTR Caminhão de Escalada Off-Road...",
+   "t": "AX30 1:30 Mini RC Rock Crawler 4WD RTR Caminhão de Escalada Off-Road Totalmente Proporcional com Controle Remoto",
+   "g": "Brinquedos",
+   "loja": "AliExpress",
+   "por": 348.48,
+   "nota": 4.9,
+   "vendas": 1185,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sc6b880fdaed4439d93d9761ee39031b7q.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4WSWFpL",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "ali:1005007010271723": {
+   "n": "Almofada de Pelúcia Fofa 3D em Formato de Foca Zangada e Leão...",
+   "t": "Almofada de Pelúcia Fofa 3D em Formato de Foca Zangada e Leão Marinho, Brinquedo de Pelúcia Inovador, Almofada de Dormir para Bebês, Present",
+   "g": "Bebês",
+   "loja": "AliExpress",
+   "por": 26.59,
+   "nota": 4.9,
+   "vendas": 11314,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Scabf9151f8e04682a88504b7674bdc70C.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3uu4tWN",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Bebês",
+   "ic": "🍼"
+  },
+  "ali:1005007168965112": {
+   "n": "macio girafa animal sinos chocalhos de pelúcia infantil da criança...",
+   "t": "1 pçs macio girafa animal sinos chocalhos de pelúcia infantil da criança carro cama pendurado brinquedo do bebê educação precoce desenvolvim",
+   "g": "Bebês",
+   "loja": "AliExpress",
+   "por": 27.19,
+   "nota": 4.9,
+   "vendas": 11054,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S5ad16765bdac4a458ccab82de1e349820.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3dFgTdb",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Bebês",
+   "ic": "🍼"
+  },
+  "ali:1005007635866993": {
+   "n": "Tapete inflável para brincar na água do bebê, almofada inflável em...",
+   "t": "Tapete inflável para brincar na água do bebê, almofada inflável em pvc para crianças pequenas, educação precoce, brinquedos de atividades de",
+   "g": "Bebês",
+   "loja": "AliExpress",
+   "por": 28.81,
+   "nota": 4.9,
+   "vendas": 9321,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S7275363d08a543bc863d0538f202a9d8b.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3p8fZYt",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Bebês",
+   "ic": "🍼"
+  },
+  "ali:1005006994722188": {
+   "n": "Brinquedo de Banho para Bebê, Patinho e Pinguim Fofos, Brinquedo...",
+   "t": "Brinquedo de Banho para Bebê, Patinho e Pinguim Fofos, Brinquedo Sensorial com Spray de Água, Presente para Crianças e Bebês",
+   "g": "Bebês",
+   "loja": "AliExpress",
+   "por": 18.79,
+   "nota": 4.9,
+   "vendas": 9186,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Seb57d3313cf94a3ebb65093489d649a87.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3UvhpPB",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Bebês",
+   "ic": "🍼"
+  },
+  "shp:23094065977": {
+   "n": "Capa De Couro Para iPhone 14/15/16/17/18 Pro Max Com Magnética De...",
+   "t": "Capa De Couro Para iPhone 14/15/16/17/18 Pro Max Com Magnética De Carregamento Sem Fio Telefone",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 37.99,
+   "nota": 4.9,
+   "vendas": 1540,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820md-mng36sw0d0jo2c",
+   "od": 0,
+   "link": "https://s.shopee.com.br/2VuArGLJIj",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:23398235762": {
+   "n": "H'maston YD-43 Power Bank Carregador Magnetico sem fio por indução...",
+   "t": "H'maston YD-43 Power Bank Carregador Magnetico sem fio por indução Carregamento Rápido de 10000mAH",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 98.99,
+   "nota": 4.9,
+   "vendas": 372,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-7rd5l-m6qho6sj9imz00",
+   "od": 0,
+   "link": "https://s.shopee.com.br/2qX1FsK2ct",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:22794156375": {
+   "n": "BASIKE Suporte De Carregadores 3 Em 1 Sem Fio Para iPhone Mini...",
+   "t": "BASIKE Suporte De Carregadores 3 Em 1 Sem Fio Para iPhone Mini Magnético Carregamento Estação",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 155.72,
+   "nota": 4.9,
+   "vendas": 211,
+   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfz2y1eatrt310",
+   "od": 0,
+   "link": "https://s.shopee.com.br/4B2OqKExvH",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:22094438875": {
+   "n": "Carregador Magnético Sem Fio iPhone Magsafe 15W Carregamento Rápido",
+   "t": "Carregador Magnético Sem Fio iPhone Magsafe 15W Carregamento Rápido",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 27.37,
+   "nota": 4.8,
+   "vendas": 941,
+   "img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj8fb5d0udja75",
+   "od": 0,
+   "link": "https://s.shopee.com.br/2gDb3ZKfxq",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:42634971686": {
+   "n": "Carregador Magnético 15W MagSafe para iPhone 12 13 14 15 16 17 Pro...",
+   "t": "Carregador Magnético 15W MagSafe para iPhone 12 13 14 15 16 17 Pro Max Sem Fio Indução Cabo Tipo C USB-C Carga Rápida",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 24.9,
+   "nota": 4.8,
+   "vendas": 448,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820lq-mtzlrh2r9q8285",
+   "od": 0,
+   "link": "https://s.shopee.com.br/3Vmi36HVH5",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:27073377651": {
+   "n": "Ataque SHARK X11 PAW3311 Mouse Sem Fio Tri-Mode 2.4 Ghz/Com/Bluetooth...",
+   "t": "Ataque SHARK X11 PAW3311 Mouse Sem Fio Tri-Mode 2.4 Ghz/Com/Bluetooth Touch Base De Carregamento Magnética Para Jogos Ul",
+   "g": "Tech",
+   "loja": "Shopee",
+   "por": 133.99,
+   "nota": 4.9,
+   "vendas": 465,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-821g9-mgisk41a172l29",
+   "od": 0,
+   "link": "https://s.shopee.com.br/2Lakexdc24",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "shp:19899564465": {
+   "n": "Tablet 10.1” HD + Teclado Bluetooth Capa 2 em 1 WiFi Android Tela...",
+   "t": "Tablet 10.1” HD + Teclado Bluetooth Capa 2 em 1 WiFi Android Tela Grande Alta Performance",
+   "g": "Tech",
+   "loja": "Shopee",
+   "por": 530.99,
+   "nota": 4.9,
+   "vendas": 262,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-8262p-ml1ax0qplmv983",
+   "od": 0,
+   "link": "https://s.shopee.com.br/30qRSBb4g8",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "shp:58252286814": {
+   "n": "Mouse Sem Fio Recarregável Dual Band Receptor Nano 2.4ghz/Bluetooth...",
+   "t": "Mouse Sem Fio Recarregável Dual Band Receptor Nano 2.4ghz/Bluetooth Silencioso Escritório Estudo",
+   "g": "Tech",
+   "loja": "Shopee",
+   "por": 29.99,
+   "nota": 4.9,
+   "vendas": 253,
+   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mii40ac8vugzd6",
+   "od": 0,
+   "link": "https://s.shopee.com.br/qlwsCjK4x",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "shp:20597995918": {
+   "n": "Tablet 10.1” HD + Teclado Bluetooth Capa 2 em 1 WiFi Android Tela...",
+   "t": "Tablet 10.1” HD + Teclado Bluetooth Capa 2 em 1 WiFi Android Tela Grande Alta Performance",
+   "g": "Tech",
+   "loja": "Shopee",
+   "por": 530.99,
+   "nota": 4.9,
+   "vendas": 204,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825zx-ml1aut8pw4joef",
+   "od": 0,
+   "link": "https://s.shopee.com.br/1BOnGoi3Oz",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "shp:19897991191": {
+   "n": "Tablet 10.1” HD + Teclado Bluetooth Capa 2 em 1 WiFi Android Tela...",
+   "t": "Tablet 10.1” HD + Teclado Bluetooth Capa 2 em 1 WiFi Android Tela Grande Alta Performance",
+   "g": "Tech",
+   "loja": "Shopee",
+   "por": 530.99,
+   "nota": 4.8,
+   "vendas": 2387,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-82605-ml1b0utpf7d31a",
+   "od": 0,
+   "link": "https://s.shopee.com.br/5Auw2ASpHN",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "shp:58272044143": {
+   "n": "Official Nintendo Switch 2 Carrying Case - The Legend of Zelda 40th...",
+   "t": "Official Nintendo Switch 2 Carrying Case - The Legend of Zelda 40th Anniversary Edition with Screen Protector and Ninten",
+   "g": "Games",
+   "loja": "Shopee",
+   "por": 380.0,
+   "nota": 5.0,
+   "vendas": 318,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825a8-mv03rpdvtclg65",
+   "od": 0,
+   "link": "https://s.shopee.com.br/40iye1oSCs",
+   "visto": "2026-12-18T23:56+00:00",
+   "cmp_em": "2026-12-18T23:56+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "shp:57410081742": {
+   "n": "Gamesir T4 Nova Lite Controlador Sem Fio Bluetooth Com Efeito Hall...",
+   "t": "Gamesir T4 Nova Lite Controlador Sem Fio Bluetooth Com Efeito Hall Para Nintendo Switch PC Steam Android iOS",
+   "g": "Games",
+   "loja": "Shopee",
+   "por": 92.99,
+   "nota": 4.9,
+   "vendas": 918,
+   "img": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lx3zjydgvy9x6a",
+   "od": 0,
+   "link": "https://s.shopee.com.br/4fyfRFluqw",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "shp:47270099423": {
+   "n": "Jogo The Legend of Zelda: Ocarina of Time, Nintendo Switch 2",
+   "t": "Jogo The Legend of Zelda: Ocarina of Time, Nintendo Switch 2",
+   "g": "Games",
+   "loja": "Shopee",
+   "por": 499.99,
+   "nota": 4.9,
+   "vendas": 691,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820m5-muuq7z2b2n0g09",
+   "od": 0,
+   "link": "https://s.shopee.com.br/50bVprkeAy",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "shp:58254351289": {
+   "n": "Controle Gamer Mancer RCW99 PRO, Hall Effect, Nintendo Switch, PC...",
+   "t": "Controle Gamer Mancer RCW99 PRO, Hall Effect, Nintendo Switch, PC, PS3, Android, MCR-RCW99P-W01",
+   "g": "Games",
+   "loja": "Shopee",
+   "por": 129.99,
+   "nota": 4.9,
+   "vendas": 547,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-82624-mk3teb8ivf2ea8",
+   "od": 0,
+   "link": "https://s.shopee.com.br/1gL3rjxKwe",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "shp:54807278996": {
+   "n": "Controle Gamer Wireless RGB Compatível Nintendo Switch, PC e Android...",
+   "t": "Controle Gamer Wireless RGB Compatível Nintendo Switch, PC e Android – Bluetooth Recarregável",
+   "g": "Games",
+   "loja": "Shopee",
+   "por": 119.81,
+   "nota": 4.9,
+   "vendas": 402,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820ma-mt3sux00lon9ce",
+   "od": 0,
+   "link": "https://s.shopee.com.br/BWG4z32zH",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "shp:57707476985": {
+   "n": "Barbeador elétrico Aparador elétrico Aparador multifuncional para...",
+   "t": "Barbeador elétrico Aparador elétrico Aparador multifuncional para cabelo UNIFY",
+   "g": "Beleza",
+   "loja": "Shopee",
+   "por": 46.06,
+   "nota": 4.9,
+   "vendas": 581,
+   "img": "https://cf.shopee.com.br/file/sg-11134202-825zr-mm0dyzusbymba2",
+   "od": 0,
+   "link": "https://s.shopee.com.br/8KrxnzpYYO",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "shp:58267787564": {
+   "n": "Máquina De Cortar Cabelo Profissional Smart Lcd Barbeador Elétrico...",
+   "t": "Máquina De Cortar Cabelo Profissional Smart Lcd Barbeador Elétrico Transparente Sem Fio Para Homens",
+   "g": "Beleza",
+   "loja": "Shopee",
+   "por": 25.89,
+   "nota": 4.9,
+   "vendas": 335,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-8259o-msweupns2a6878",
+   "od": 0,
+   "link": "https://s.shopee.com.br/AAJbzMiZpr",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "shp:58259832566": {
+   "n": "Barbeador Elétrico 4 Em 1 Para Mulheres Remoção De Pelos Corporais...",
+   "t": "Barbeador Elétrico 4 Em 1 Para Mulheres Remoção De Pelos Corporais feminino/aparador de pelos do nariz e sobrancelhas",
+   "g": "Beleza",
+   "loja": "Shopee",
+   "por": 35.55,
+   "nota": 4.8,
+   "vendas": 4650,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820lw-mujrqqgsfhtt5f",
+   "od": 0,
+   "link": "https://s.shopee.com.br/gSWRyTJp9",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "shp:58221897555": {
+   "n": "Máquina de Cortar Cabelo e Barba Masculina, Barbeador Elétrico e...",
+   "t": "Máquina de Cortar Cabelo e Barba Masculina, Barbeador Elétrico e Aparador Profissional-MARCA BOA",
+   "g": "Beleza",
+   "loja": "Shopee",
+   "por": 19.99,
+   "nota": 4.8,
+   "vendas": 2736,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-8259s-muxnk9q130ueb2",
+   "od": 0,
+   "link": "https://s.shopee.com.br/6fjjovvtvy",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "shp:23299238538": {
+   "n": "Novo Aparador Barbeador Removedor Multi-funcional 4 Em 1 De Axila...",
+   "t": "Novo Aparador Barbeador Removedor Multi-funcional 4 Em 1 De Axila Pêlos Sobrancelha Elétrico TMQ",
+   "g": "Beleza",
+   "loja": "Shopee",
+   "por": 36.03,
+   "nota": 4.8,
+   "vendas": 2340,
+   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi7c54uafgn5ea",
+   "od": 0,
+   "link": "https://s.shopee.com.br/8poEOuneXT",
+   "visto": "2026-12-18T23:56+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
   }
  },
  "teclado-mecanico": {
