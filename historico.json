@@ -85,7 +85,7 @@
   "2026-12-17": 78.56,
   "2026-12-18": 38.99,
   "2026-12-19": 84.55,
-  "2026-12-20": 84.55
+  "2026-12-20": 38.99
  },
  "carregador-20w": {
   "2026-09-26": 15.89,
@@ -261,7 +261,7 @@
   "2026-12-17": 11.31,
   "2026-12-18": 11.69,
   "2026-12-19": 13.38,
-  "2026-12-20": 13.38
+  "2026-12-20": 11.69
  },
  "fone-tws-anc": {
   "2026-09-26": 71.49,
@@ -349,7 +349,7 @@
   "2026-12-17": 126.59,
   "2026-12-18": 125.59,
   "2026-12-19": 120.59,
-  "2026-12-20": 120.59
+  "2026-12-20": 68.79
  },
  "mouse-gamer-rgb": {
   "2026-09-26": 25.99,
@@ -613,7 +613,7 @@
   "2026-12-17": 74.92,
   "2026-12-18": 74.92,
   "2026-12-19": 74.92,
-  "2026-12-20": 33.96
+  "2026-12-20": 74.92
  },
  "carregador-gan-65w": {
   "2026-09-26": 41.29,
@@ -701,7 +701,7 @@
   "2026-12-17": 70.5,
   "2026-12-18": 69.99,
   "2026-12-19": 67.19,
-  "2026-12-20": 67.19
+  "2026-12-20": 65.0
  },
  "suporte-veicular": {
   "2026-09-26": 10.32,
@@ -877,7 +877,7 @@
   "2026-12-17": 43.99,
   "2026-12-18": 108.79,
   "2026-12-19": 108.79,
-  "2026-12-20": 108.79
+  "2026-12-20": 43.99
  },
  "hub-usbc": {
   "2026-09-26": 31.44,
@@ -1066,7 +1066,7 @@
   "2026-12-17": 41.49,
   "2026-12-18": 41.19,
   "2026-12-19": 31.24,
-  "2026-12-20": 31.24
+  "2026-12-20": 41.19
  },
  "caneta-stylus": {
   "2026-09-26": 31.69,
@@ -1418,7 +1418,7 @@
   "2026-12-17": 20.37,
   "2026-12-18": 26.99,
   "2026-12-19": 26.99,
-  "2026-12-20": 20.37
+  "2026-12-20": 26.99
  },
  "caixa-som": {
   "2026-09-26": 41.11,
@@ -1682,7 +1682,7 @@
   "2026-12-17": 10.0,
   "2026-12-18": 11.72,
   "2026-12-19": 13.35,
-  "2026-12-20": 10.0
+  "2026-12-20": 13.35
  },
  "mouse-sem-fio": {
   "2026-09-26": 17.89,
@@ -5028,7 +5028,8 @@
    "2026-12-15": 11.89,
    "2026-12-16": 11.89,
    "2026-12-18": 11.79,
-   "2026-12-19": 11.69
+   "2026-12-19": 11.69,
+   "2026-12-20": 11.69
   },
   "carregador-20w|AliExpress|1005007540029137": {
    "2026-11-10": 16.38,
@@ -5974,7 +5975,8 @@
    "2026-12-11": 24.99,
    "2026-12-12": 24.99,
    "2026-12-13": 24.99,
-   "2026-12-14": 24.99
+   "2026-12-14": 24.99,
+   "2026-12-20": 24.99
   },
   "carregador-gan-65w|AliExpress|1005012014615745": {
    "2026-12-09": 64.69
@@ -6040,7 +6042,7 @@
   }
  },
  "_meta": {
-  "ultimo_total": 20
+  "ultimo_total": 21
  },
  "_divulgacao": {
   "postados": {
@@ -6103,12 +6105,12 @@
   }
  },
  "_achados_meta": {
-  "n": 2461,
-  "ali_n": 5253,
+  "n": 2462,
+  "ali_n": 5258,
   "ali_q": {
-   "Beleza": 356,
-   "Esportes": 356,
-   "Casa": 356,
+   "Beleza": 357,
+   "Esportes": 357,
+   "Casa": 357,
    "Eletro": 356,
    "Ferramentas": 356,
    "Carro": 356,
@@ -6118,25 +6120,25 @@
    "Celular": 356,
    "Tech": 356,
    "Áudio e TV": 356,
-   "Games": 355,
-   "Moda": 355
+   "Games": 356,
+   "Moda": 356
   },
-  "shopee_n": 7960,
+  "shopee_n": 7968,
   "shopee_q": {
-   "Celular": 569,
-   "Tech": 569,
+   "Celular": 570,
+   "Tech": 570,
    "Áudio e TV": 569,
    "Games": 569,
    "Moda": 569,
    "Beleza": 569,
    "Esportes": 569,
    "Casa": 569,
-   "Eletro": 568,
-   "Ferramentas": 568,
-   "Carro": 568,
-   "Pet": 568,
-   "Brinquedos": 568,
-   "Bebês": 568
+   "Eletro": 569,
+   "Ferramentas": 569,
+   "Carro": 569,
+   "Pet": 569,
+   "Brinquedos": 569,
+   "Bebês": 569
   }
  },
  "_achados": {
@@ -6197,24 +6199,6 @@
    "img": "https://ae-pic-a1.aliexpress-media.com/kf/S4e3d4720ca1740b1a6a61d48186abcffZ.jpg",
    "od": 0,
    "link": "https://s.click.aliexpress.com/e/_c35R4wVB",
-   "visto": "2026-12-19T11:02+00:00",
-   "cat": "Beleza",
-   "ic": "💄",
-   "cmp_em": "2026-12-20T08:14+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010114647109": {
-   "n": "Secador e Alisador de Cabelo Profissional 2 em 1 para Uso em Cabelos...",
-   "t": "Secador e Alisador de Cabelo Profissional 2 em 1 para Uso em Cabelos Molhados e Secos, Proporcionando Resultados de Estilização Rápidos e Du",
-   "g": "Beleza",
-   "loja": "AliExpress",
-   "por": 277.99,
-   "nota": 4.9,
-   "vendas": 1084,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S0f6f2cb922e84458b4d44cf8da157e5fc.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3R60rot",
    "visto": "2026-12-19T11:02+00:00",
    "cat": "Beleza",
    "ic": "💄",
@@ -6349,52 +6333,6 @@
    "cmp_em": "2026-12-20T08:14+00:00",
    "cmp_v": 7,
    "cmp": []
-  },
-  "ali:1005008077575515": {
-   "n": "Conjunto de caixas organizadoras de cabos em plástico durável para...",
-   "t": "Conjunto de caixas organizadoras de cabos em plástico durável para uso diário no escritório, artigos diversos, organização de cabos de carre",
-   "g": "Casa",
-   "loja": "AliExpress",
-   "por": 38.79,
-   "nota": 4.9,
-   "vendas": 8892,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S67b5abff625448409d00412e8ae970333.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3OcgZ9F",
-   "visto": "2026-12-19T11:02+00:00",
-   "cat": "Casa",
-   "ic": "🏠",
-   "cmp_em": "2026-12-20T08:14+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005013266206721": {
-   "n": "Caixa de Armazenamento de Alimentos, Recipientes Herméticos para...",
-   "t": "Caixa de Armazenamento de Alimentos, Recipientes Herméticos para Macarrão, Caixa Organizadora à Prova de Vazamentos, Caixa para Manter Fresc",
-   "g": "Casa",
-   "loja": "AliExpress",
-   "por": 25.09,
-   "nota": 4.9,
-   "vendas": 6230,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1a58466d2ed469c9b418b4a99fea8f3u.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3qI9P1T",
-   "visto": "2026-12-19T11:02+00:00",
-   "cat": "Casa",
-   "ic": "🏠",
-   "cmp_em": "2026-12-20T08:14+00:00",
-   "cmp_v": 7,
-   "cmp": [
-    {
-     "loja": "Shopee",
-     "por": 32.9,
-     "nota": 4.8,
-     "vendas": 1082,
-     "t": "Caixa Térmica Preta 7L Com Alça Ideal Para Bebida , Alimentos e Etc - TOY 26017",
-     "link": "https://s.shopee.com.br/2gDdCkBXMc",
-     "sim": true
-    }
-   ]
   },
   "ali:1005009874284192": {
    "n": "Mini Liquidificador Portátil USB Pessoal, Copo de Viagem, Copos...",
@@ -7495,7 +7433,10 @@
    "link": "https://s.shopee.com.br/5qAe9XwmVw",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Beleza",
-   "ic": "💄"
+   "ic": "💄",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22493344923": {
    "n": "Necessaire Feminina Personalizada com Inicial Box com Alça Porta...",
@@ -7510,7 +7451,10 @@
    "link": "https://s.shopee.com.br/5VXnkvy3Bu",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Beleza",
-   "ic": "💄"
+   "ic": "💄",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58218792633": {
    "n": "Necessaire Organizador Cosmético Maquiagem Feminino Para Viagem Em...",
@@ -7525,7 +7469,10 @@
    "link": "https://s.shopee.com.br/1qeVOCC0dY",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Beleza",
-   "ic": "💄"
+   "ic": "💄",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:21797990606": {
    "n": "1 unid Necessaire box personalizada com inicial organizador de...",
@@ -7540,7 +7487,10 @@
    "link": "https://s.shopee.com.br/5frDxExPqv",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Beleza",
-   "ic": "💄"
+   "ic": "💄",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58064800976": {
    "n": "Kit 3 Necessaires Impermeáveis Organizadoras para Viagem e Maquiagem...",
@@ -7555,7 +7505,10 @@
    "link": "https://s.shopee.com.br/30qSmL7ZGf",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Beleza",
-   "ic": "💄"
+   "ic": "💄",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:41280907551": {
    "n": "Fita de LED Mangueira Neon 5 Metros IP65 Flexível Com ou Sem Fonte |...",
@@ -7570,7 +7523,10 @@
    "link": "https://s.shopee.com.br/8fUpWl7zf2",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58218247547": {
    "n": "Fita LED Autocolante 2m 120 LEDs com Instalação Fácil",
@@ -7585,7 +7541,10 @@
    "link": "https://s.shopee.com.br/40izyBPl8S",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22997277763": {
    "n": "Fita de LED Mangueira Neon 5 Metros IP65 Flexível Com ou Sem Fonte |...",
@@ -7600,7 +7559,10 @@
    "link": "https://s.shopee.com.br/2VuCBQVTB1",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58267147587": {
    "n": "1 a 10 Metros Mangueira Fita de LED 2835 IP65 Com Conector 110V ou...",
@@ -7615,7 +7577,10 @@
    "link": "https://s.shopee.com.br/1qeVOCY0Wp",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23398114514": {
    "n": "Fita LED Neon Mangueira 5 Metros 12V IP65 Flexível Unicolor Alto...",
@@ -7630,7 +7595,10 @@
    "link": "https://s.shopee.com.br/1LiEnHZuXg",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22017733321": {
    "n": "Pistola De Cola Quente Pequena Bivolt + 10 Bastões De Cola Quente Fino",
@@ -7645,7 +7613,20 @@
    "link": "https://s.shopee.com.br/50bXA1dcVM",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 15.49,
+     "nota": 4.9,
+     "vendas": 3016,
+     "t": "Pistola de cola quente 20w, faça você mesmo, mini pistolas industriais domésticas, tempera",
+     "link": "https://s.click.aliexpress.com/e/_c3Dq0U7L",
+     "sim": true
+    }
+   ]
   },
   "shp:18725087530": {
    "n": "Pistola De Cola Quente Bivolt 10w + 10, 20 ou 30 Bastões De Cola...",
@@ -7660,7 +7641,10 @@
    "link": "https://s.shopee.com.br/5AuxMKczAP",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:57916425959": {
    "n": "Kit Pistola de Cola Quente Pequena 10w Bivolt + 12 Bastões de Cola...",
@@ -7675,7 +7659,10 @@
    "link": "https://s.shopee.com.br/2BHLmooPG7",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23793836028": {
    "n": "Pistola de cola quente (VÁRIAS CORES) 127-220v",
@@ -7690,7 +7677,20 @@
    "link": "https://s.shopee.com.br/115OOfsqci",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 15.49,
+     "nota": 4.9,
+     "vendas": 3016,
+     "t": "Pistola de cola quente 20w, faça você mesmo, mini pistolas industriais domésticas, tempera",
+     "link": "https://s.click.aliexpress.com/e/_c3wmLCQZ",
+     "sim": true
+    }
+   ]
   },
   "shp:18198204734": {
    "n": "Pistola De Cola Quente Bivolt 10w + 5 Bastões De Cola Revolver...",
@@ -7705,7 +7705,10 @@
    "link": "https://s.shopee.com.br/2VuCBQn8a9",
    "visto": "2026-12-19T19:52+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005007345118761": {
    "n": "Garrafa de água transparente esportiva 780ml portátil ginásio viagem...",
@@ -7720,7 +7723,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4sbIW1R",
    "visto": "2026-12-19T23:04+00:00",
    "cat": "Esportes",
-   "ic": "🏋️"
+   "ic": "🏋️",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005009229050928": {
    "n": "Rockbros 620ml garrafa de água ciclismo água fria isolada garrafa...",
@@ -7735,7 +7741,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3jEpfe9",
    "visto": "2026-12-19T23:04+00:00",
    "cat": "Esportes",
-   "ic": "🏋️"
+   "ic": "🏋️",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005012918236668": {
    "n": "Garrafa de Água Esportiva Ultra-Leve 550ML/650ML PP5, Caneca Portátil...",
@@ -7750,7 +7759,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4DCiJmd",
    "visto": "2026-12-19T23:04+00:00",
    "cat": "Esportes",
-   "ic": "🏋️"
+   "ic": "🏋️",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005008660477019": {
    "n": "Garrafa de água esportiva de 800 ml, sem BPA, com design degradê e à...",
@@ -7765,7 +7777,20 @@
    "link": "https://s.click.aliexpress.com/e/_c2RQGNcD",
    "visto": "2026-12-19T23:04+00:00",
    "cat": "Esportes",
-   "ic": "🏋️"
+   "ic": "🏋️",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "Shopee",
+     "por": 28.99,
+     "nota": 4.8,
+     "vendas": 357,
+     "t": "Garrafa esportiva térmica de aço inoxidável 350ml/600ml/800ml/1000ml/1200ml •Novo copo exc",
+     "link": "https://s.shopee.com.br/1W1gl9Egbg",
+     "sim": true
+    }
+   ]
   },
   "ali:1005013266094825": {
    "n": "Sacos de Armazenamento a Vácuo com Design Sem Bomba, Tamanho Extra...",
@@ -7780,7 +7805,10 @@
    "link": "https://s.click.aliexpress.com/e/_c43jyOfF",
    "visto": "2026-12-19T23:04+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005007171121406": {
    "n": "1 unidade de saco grande de armazenamento a vácuo de plástico, sem...",
@@ -7795,7 +7823,10 @@
    "link": "https://s.click.aliexpress.com/e/_c37GvLFX",
    "visto": "2026-12-19T23:04+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005010089239157": {
    "n": "Bomba de Vácuo Portátil Mini com Carregamento USB, Seladora Elétrica...",
@@ -7810,7 +7841,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3Mq1LiH",
    "visto": "2026-12-19T23:04+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005011692689619": {
    "n": "Bomba de vácuo elétrica recarregável por USB, com baixo nível de...",
@@ -9893,6 +9927,402 @@
    "visto": "2026-12-20T18:54+00:00",
    "cat": "Moda",
    "ic": "👟"
+  },
+  "ali:1005011675086944": {
+   "n": "Controle de Jogos Móvel GameSir X5 Lite para Android e iPhone 16/15...",
+   "t": "Controle de Jogos Móvel GameSir X5 Lite para Android e iPhone 16/15, Joystick com Efeito Hall, Gamepad Portátil",
+   "g": "Games",
+   "loja": "AliExpress",
+   "por": 165.59,
+   "nota": 4.9,
+   "vendas": 2695,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Scb185a263fab478ca3473f03b79a787ew.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3C7EJ69",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "ali:1005008500550817": {
+   "n": "GameSir Controlador de interruptor sem fio Nova Lite Bluetooth...",
+   "t": "GameSir Controlador de interruptor sem fio Nova Lite Bluetooth Gamepad com efeito Hall para Nintendo Switch iPhone Android Phone PC",
+   "g": "Games",
+   "loja": "AliExpress",
+   "por": 115.59,
+   "nota": 4.9,
+   "vendas": 2604,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd757e2cda3e34fecbd8ff78d5400b358Y.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3LtIAoz",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "ali:1005008476978470": {
+   "n": "GameSir Controlador de interruptor sem fio Nova Lite Bluetooth...",
+   "t": "GameSir Controlador de interruptor sem fio Nova Lite Bluetooth Gamepad com efeito Hall para Nintendo Switch iPhone Android Phone PC",
+   "g": "Games",
+   "loja": "AliExpress",
+   "por": 121.51,
+   "nota": 4.9,
+   "vendas": 2604,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd757e2cda3e34fecbd8ff78d5400b358Y.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4o7xzGh",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "ali:1005008476870976": {
+   "n": "Controle GameSir Nova Lite Switch com Efeito Hall para Nintendo...",
+   "t": "Controle GameSir Nova Lite Switch com Efeito Hall para Nintendo Switch, iPhone, Celulares Android, PC Windows e Steam",
+   "g": "Games",
+   "loja": "AliExpress",
+   "por": 136.59,
+   "nota": 4.9,
+   "vendas": 2444,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd757e2cda3e34fecbd8ff78d5400b358Y.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3Dv8MMl",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Games",
+   "ic": "🎮"
+  },
+  "ali:1005006898243935": {
+   "n": "Olhos personalizados foto casal pulseira laser gravado olhos foto...",
+   "t": "Olhos personalizados foto casal pulseira laser gravado olhos foto pulseiras presentes de aço inoxidável para namorado família pai",
+   "g": "Moda",
+   "loja": "AliExpress",
+   "por": 34.19,
+   "nota": 5.0,
+   "vendas": 1713,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sf2c8c8c1cdd640199f674abf440242d6a.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c301l3rn",
+   "visto": "2026-12-20T22:27+00:00",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Moda",
+   "ic": "👟"
+  },
+  "ali:1005013745744928": {
+   "n": "Pingentes de peixe esmaltados coloridos e sortidos, banhados a ouro...",
+   "t": "Pingentes de peixe esmaltados coloridos e sortidos, banhados a ouro, com tema de animais marinhos, para colar, pulseira, brinco e materiais ",
+   "g": "Moda",
+   "loja": "AliExpress",
+   "por": 29.39,
+   "nota": 5.0,
+   "vendas": 1438,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sc87c705b5bce42b9969278f6c2a7b1177.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c2wPm8Kt",
+   "visto": "2026-12-20T22:27+00:00",
+   "cmp_em": "2026-12-20T22:27+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Moda",
+   "ic": "👟"
+  },
+  "ali:1005007938218158": {
+   "n": "Opk 8110 senhoras relógio clássico simples marca relógio de quartzo...",
+   "t": "Opk 8110 senhoras relógio clássico simples marca relógio de quartzo pulseira de aço inoxidável relógio para mulher à prova dwaterproof água ",
+   "g": "Moda",
+   "loja": "AliExpress",
+   "por": 51.69,
+   "nota": 4.9,
+   "vendas": 2103,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S12fe8f6dfb784c6f937e26bdf20f9548p.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3WPNcs9",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Moda",
+   "ic": "👟"
+  },
+  "ali:1005009874248423": {
+   "n": "Poedagar topo de luxo homem relógio à prova dwaterproof água luminosa...",
+   "t": "Poedagar topo de luxo homem relógio à prova dwaterproof água luminosa data relógio masculino aço inoxidável esporte moda relógios quartzo ma",
+   "g": "Moda",
+   "loja": "AliExpress",
+   "por": 57.99,
+   "nota": 4.9,
+   "vendas": 1844,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S76f2b6c8106f4e14b43cdef77f8b22e7b.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3xjg8HR",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Moda",
+   "ic": "👟"
+  },
+  "ali:1005008406303608": {
+   "n": "Conjunto de 13 pincéis de maquiagem, cerdas densas, cabo de liga de...",
+   "t": "Conjunto de 13 pincéis de maquiagem, cerdas densas, cabo de liga de alumínio, adequado para todos os tipos de pele",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 27.09,
+   "nota": 4.9,
+   "vendas": 12627,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb458d1a529a64abcbf1e7a5e6f12977a2.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4TjTwav",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005013393526107": {
+   "n": "Kit Completo de 13 Pincéis de Maquiagem Macios com Pincéis para Pó...",
+   "t": "Kit Completo de 13 Pincéis de Maquiagem Macios com Pincéis para Pó, Blush, Base e Sombra",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 22.06,
+   "nota": 4.9,
+   "vendas": 4653,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S8371771983f34975a9c8dd01b9a301b7y.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4rRQpml",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005005138454906": {
+   "n": "Pincéis De Maquiagem De Ampulheta, Pó, Fundação, Corretivo, Blush...",
+   "t": "Pincéis De Maquiagem De Ampulheta, Pó, Fundação, Corretivo, Blush, Bronzer, Sombra De Olho, Sobrancelha, Delineador, Escova De Escultura",
+   "g": "Beleza",
+   "loja": "AliExpress",
+   "por": 29.87,
+   "nota": 4.8,
+   "vendas": 5129,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb20e669e147940529e863bb4d4e84959B.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3YQLZQV",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Beleza",
+   "ic": "💄"
+  },
+  "ali:1005007822569257": {
+   "n": "Rockbros luvas de ciclismo primavera verão tela sensível ao toque...",
+   "t": "Rockbros luvas de ciclismo primavera verão tela sensível ao toque antiderrapante respirável mtb bicicleta de estrada correndo fitness ginási",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 52.69,
+   "nota": 4.9,
+   "vendas": 1319,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Saa31cecef81f45b59ca8c75d07b3674fL.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3fYU7lb",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005013040386925": {
+   "n": "1 Par de Luvas de Academia em Couro Bovino Antiderrapantes com Grips...",
+   "t": "1 Par de Luvas de Academia em Couro Bovino Antiderrapantes com Grips, Cinto de Levantamento de Peso, Almofadas para Levantamento de Peso Mor",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 15.89,
+   "nota": 4.9,
+   "vendas": 1209,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S382a4a41d534491993df00b7f84eb9c8R.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4F56CSt",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005006966201817": {
+   "n": "Moreok luvas de ginástica para treino, homens e mulheres, almofadas...",
+   "t": "Moreok luvas de ginástica para treino, homens e mulheres, almofadas sbr de 3mm, luvas de fitness para exercícios de levantamento de peso de ",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 32.39,
+   "nota": 4.9,
+   "vendas": 1128,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S9e28e02a48f54be198b2d41b10a78e80o.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4MvwbOd",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005012010897955": {
+   "n": "Ganchos de Levantamento de Peso com Faixas de Punho e Suporte de...",
+   "t": "Ganchos de Levantamento de Peso com Faixas de Punho e Suporte de Punho para Barra, Faixa de Punho para Academia e Fitness, Ganchos de Levant",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 24.99,
+   "nota": 4.9,
+   "vendas": 932,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S427dc03e101f4159ac15f3d53fb83896N.png",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3dOR3Cp",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005008830778035": {
+   "n": "Chuveiro Portátil ABS com 5 Jatos, Alta Pressão, Grande Fluxo, Cabeça...",
+   "t": "Chuveiro Portátil ABS com 5 Jatos, Alta Pressão, Grande Fluxo, Cabeça de Chuveiro Filtrada com Botão de Parada, Bico Universal para Banheiro",
+   "g": "Casa",
+   "loja": "AliExpress",
+   "por": 15.44,
+   "nota": 4.9,
+   "vendas": 11226,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S87639e3a10ba4c96927489eb94e94512s.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4UC0gjx",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Casa",
+   "ic": "🏠"
+  },
+  "ali:1005007096808809": {
+   "n": "Chuveiro de alta pressão com ajuste de pressão, 5 modos, economia de...",
+   "t": "Chuveiro de alta pressão com ajuste de pressão, 5 modos, economia de água, bico de pulverização com paragem de um toque e mangueira – acessó",
+   "g": "Casa",
+   "loja": "AliExpress",
+   "por": 17.52,
+   "nota": 4.9,
+   "vendas": 7453,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S1808b832e71a4b39b6f4a74484d75e3cP.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3Ze13BP",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Casa",
+   "ic": "🏠"
+  },
+  "ali:1005007857002952": {
+   "n": "Sus 304 aço inoxidável banheiro cabeça de chuveiro portátil alta...",
+   "t": "Sus 304 aço inoxidável banheiro cabeça de chuveiro portátil alta pressão poupança água pulverizador bico supercharged chuvas chuveiro",
+   "g": "Casa",
+   "loja": "AliExpress",
+   "por": 29.79,
+   "nota": 4.9,
+   "vendas": 4455,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S9289c14aa7214a8a939bb2ce89da3d39z.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c44UJsNX",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Casa",
+   "ic": "🏠"
+  },
+  "ali:1005006782845698": {
+   "n": "Chuveiro Quadrado com 300 Furos, Alta Pressão, Efeito Chuva, Bico...",
+   "t": "Chuveiro Quadrado com 300 Furos, Alta Pressão, Efeito Chuva, Bico Cromado, Economia de Água para Banheiro",
+   "g": "Casa",
+   "loja": "AliExpress",
+   "por": 16.21,
+   "nota": 4.9,
+   "vendas": 3760,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb261b60cd6104fcfb4c20813e2b4eee4m.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c35DK2bj",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Casa",
+   "ic": "🏠"
+  },
+  "shp:58258111287": {
+   "n": "Pistola Elétrica Lançadora De Água Com Silenciador Led",
+   "t": "Pistola Elétrica Lançadora De Água Com Silenciador Led",
+   "g": "Brinquedos",
+   "loja": "Shopee",
+   "por": 69.99,
+   "nota": 4.9,
+   "vendas": 1865,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-81zuj-mmjjkkr5ob9k7a",
+   "od": 0,
+   "link": "https://s.shopee.com.br/8VBR5yOaMg",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "shp:58219144832": {
+   "n": "Pistola de Água Elétrica Automática LED Praia Pìscina 250ml",
+   "t": "Pistola de Água Elétrica Automática LED Praia Pìscina 250ml",
+   "g": "Brinquedos",
+   "loja": "Shopee",
+   "por": 34.9,
+   "nota": 4.9,
+   "vendas": 1823,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820l6-mtnw6o9j4mwx61",
+   "od": 0,
+   "link": "https://s.shopee.com.br/BWJAeuJGm",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "shp:23999663652": {
+   "n": "Brinquedo Pistola lança água – arminha Tubarão e Sapo divertido para...",
+   "t": "Brinquedo Pistola lança  água  – arminha Tubarão e Sapo divertido para crianças infantil",
+   "g": "Brinquedos",
+   "loja": "Shopee",
+   "por": 25.99,
+   "nota": 4.9,
+   "vendas": 689,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820l7-mv7phhywhz41e0",
+   "od": 0,
+   "link": "https://s.shopee.com.br/AKd5HLHbdr",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "shp:47165233867": {
+   "n": "Lança Água Pistola Arma Brinquedo Infantil Praia Piscina Férias Verão...",
+   "t": "Lança Água Pistola Arma Brinquedo Infantil Praia Piscina Férias Verão Diversão Presente Crianças",
+   "g": "Brinquedos",
+   "loja": "Shopee",
+   "por": 28.9,
+   "nota": 4.9,
+   "vendas": 599,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820lk-mrbxd2iztmv971",
+   "od": 0,
+   "link": "https://s.shopee.com.br/907hgtMgLj",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "shp:22595393533": {
+   "n": "Brinquedo Pistola de Água Elétrica Automática Recarregável Infantil...",
+   "t": "Brinquedo Pistola de Água Elétrica Automática Recarregável Infantil com LED Mira Longo Alcance 8 Metros",
+   "g": "Brinquedos",
+   "loja": "Shopee",
+   "por": 59.99,
+   "nota": 4.8,
+   "vendas": 909,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820m9-muo2ng62xx4z38",
+   "od": 0,
+   "link": "https://s.shopee.com.br/1qeX9inxt0",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "shp:18499853587": {
+   "n": "Carregador Sem Fio 5000/10000mAh iPhone",
+   "t": "Carregador Sem Fio 5000/10000mAh iPhone",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 31.86,
+   "nota": 4.7,
+   "vendas": 6846,
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavkx3k4v9n308",
+   "od": 0,
+   "link": "https://s.shopee.com.br/3qPbXOxT5I",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Celular",
+   "ic": "📱"
+  },
+  "shp:58266979191": {
+   "n": "Carregador Portátil 3000MAH/5000MAH/10000mah Sem fio Para iPhone...",
+   "t": "Carregador Portátil 3000MAH/5000MAH/10000mah Sem fio Para iPhone Indução Magsafe Bateria Carga-Zonix",
+   "g": "Celular",
+   "loja": "Shopee",
+   "por": 31.99,
+   "nota": 4.7,
+   "vendas": 926,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825au-mscsxcz65dz94b",
+   "od": 0,
+   "link": "https://s.shopee.com.br/3LTKwTzN6F",
+   "visto": "2026-12-20T22:27+00:00",
+   "cat": "Celular",
+   "ic": "📱"
   }
  },
  "teclado-mecanico": {
