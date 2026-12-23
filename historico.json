@@ -179,7 +179,7 @@
   "2026-12-20": 16.79,
   "2026-12-21": 16.8,
   "2026-12-22": 16.79,
-  "2026-12-23": 16.79
+  "2026-12-23": 16.69
  },
  "cabo-usbc-100w": {
   "2026-09-26": 11.89,
@@ -270,7 +270,7 @@
   "2026-12-20": 11.69,
   "2026-12-21": 11.69,
   "2026-12-22": 11.99,
-  "2026-12-23": 11.99
+  "2026-12-23": 11.89
  },
  "fone-tws-anc": {
   "2026-09-26": 71.49,
@@ -452,7 +452,7 @@
   "2026-12-20": 27.99,
   "2026-12-21": 27.89,
   "2026-12-22": 27.8,
-  "2026-12-23": 27.8
+  "2026-12-23": 27.69
  },
  "powerbank-20000": {
   "2026-09-26": 46.79,
@@ -725,7 +725,7 @@
   "2026-12-20": 65.0,
   "2026-12-21": 65.0,
   "2026-12-22": 65.0,
-  "2026-12-23": 69.81
+  "2026-12-23": 69.49
  },
  "suporte-veicular": {
   "2026-09-26": 10.32,
@@ -816,7 +816,7 @@
   "2026-12-20": 11.34,
   "2026-12-21": 11.34,
   "2026-12-22": 15.12,
-  "2026-12-23": 11.99
+  "2026-12-23": 11.26
  },
  "headset-gamer": {
   "2026-09-26": 104.39,
@@ -1102,7 +1102,7 @@
   "2026-12-20": 41.19,
   "2026-12-21": 41.19,
   "2026-12-22": 41.09,
-  "2026-12-23": 31.24
+  "2026-12-23": 52.51
  },
  "caneta-stylus": {
   "2026-09-26": 31.69,
@@ -1648,7 +1648,7 @@
   "2026-12-20": 66.88,
   "2026-12-21": 123.22,
   "2026-12-22": 97.89,
-  "2026-12-23": 59.99
+  "2026-12-23": 97.49
  },
  "cabo-lightning": {
   "2026-09-26": 8.21,
@@ -2413,7 +2413,7 @@
    "2026-12-20": 105.08,
    "2026-12-21": 105.08,
    "2026-12-22": 105.08,
-   "2026-12-23": 105.08
+   "2026-12-23": 105.87
   },
   "mouse-sem-fio|AliExpress|1005010653523244": {
    "2026-09-27": 17.89,
@@ -5154,7 +5154,6 @@
    "2026-12-23": 52.79
   },
   "suporte-veicular|AliExpress|1005013255399957": {
-   "2026-10-29": 12.99,
    "2026-10-30": 13.18,
    "2026-10-31": 13.19,
    "2026-11-01": 13.19,
@@ -5188,7 +5187,8 @@
    "2026-12-18": 11.34,
    "2026-12-19": 11.34,
    "2026-12-20": 11.34,
-   "2026-12-21": 11.34
+   "2026-12-21": 11.34,
+   "2026-12-23": 11.26
   },
   "caixa-som|Shopee|22194652188": {
    "2026-10-30": 46.99,
@@ -6175,7 +6175,7 @@
   }
  },
  "_meta": {
-  "ultimo_total": 21
+  "ultimo_total": 20
  },
  "_divulgacao": {
   "postados": {
@@ -6238,8 +6238,8 @@
   }
  },
  "_achados_meta": {
-  "n": 2471,
-  "ali_n": 5303,
+  "n": 2472,
+  "ali_n": 5308,
   "ali_q": {
    "Beleza": 360,
    "Esportes": 360,
@@ -6247,29 +6247,29 @@
    "Eletro": 360,
    "Ferramentas": 360,
    "Carro": 360,
-   "Pet": 359,
-   "Brinquedos": 359,
-   "Bebês": 359,
-   "Celular": 359,
-   "Tech": 359,
+   "Pet": 360,
+   "Brinquedos": 360,
+   "Bebês": 360,
+   "Celular": 360,
+   "Tech": 360,
    "Áudio e TV": 359,
    "Games": 359,
    "Moda": 359
   },
-  "shopee_n": 8040,
+  "shopee_n": 8048,
   "shopee_q": {
    "Celular": 575,
    "Tech": 575,
    "Áudio e TV": 575,
    "Games": 575,
-   "Moda": 574,
-   "Beleza": 574,
-   "Esportes": 574,
-   "Casa": 574,
-   "Eletro": 574,
-   "Ferramentas": 574,
-   "Carro": 574,
-   "Pet": 574,
+   "Moda": 575,
+   "Beleza": 575,
+   "Esportes": 575,
+   "Casa": 575,
+   "Eletro": 575,
+   "Ferramentas": 575,
+   "Carro": 575,
+   "Pet": 575,
    "Brinquedos": 574,
    "Bebês": 574
   }
@@ -6293,21 +6293,6 @@
    "cmp_v": 7,
    "cmp": []
   },
-  "shp:58220898736": {
-   "n": "2026 Smartwatch T800 Ultra Série 8 Relógio Inteligente Bluetooth Call...",
-   "t": "2026 Smartwatch T800 Ultra Série 8 Relógio Inteligente Bluetooth Call Notificações Chamadas Calculadora IP67,IOS e Andro",
-   "g": "Tech",
-   "loja": "Shopee",
-   "por": 37.0,
-   "nota": 4.8,
-   "vendas": 1660,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820la-muj0tip02a6947",
-   "od": 0,
-   "link": "https://s.shopee.com.br/8poI7kEngU",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Tech",
-   "ic": "💻"
-  },
   "shp:15467781629": {
    "n": "Cabo Carregador Tipo C para Controle do PS5 Xbox Series X|S Longo 3...",
    "t": "Cabo Carregador Tipo C para Controle do PS5 Xbox Series X|S Longo 3 metros Nylon",
@@ -6323,667 +6308,6 @@
    "cat": "Games",
    "ic": "🎮",
    "cmp_em": "2026-12-22T20:53+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010487340493": {
-   "n": "50/70w mini casa pistola de cola quente acessórios de jóias...",
-   "t": "50/70w mini casa pistola de cola quente acessórios de jóias artesanais diy ferramenta de decoração de natal com pistola de cola vara 7mm",
-   "g": "Ferramentas",
-   "loja": "AliExpress",
-   "por": 20.22,
-   "nota": 4.9,
-   "vendas": 792,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S13e8afb7953e4501839a56caf983c3000.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4cg9xNx",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005011653942512": {
-   "n": "Pistola de cola quente sem fio de 100 W para bateria DeWalt 20 V (SEM...",
-   "t": "Pistola de cola quente sem fio de 100 W para bateria DeWalt 20 V (SEM bateria) Pistola de cola de energia sem fio em tamanho real com 12 var",
-   "g": "Ferramentas",
-   "loja": "AliExpress",
-   "por": 155.99,
-   "nota": 4.9,
-   "vendas": 736,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S6881eda1c2514f5d8d0493b4167906f1F.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4OcexNb",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010439315545": {
-   "n": "Pistola de cola de vidro de alta qualidade manual universal 360 °...",
-   "t": "Pistola de cola de vidro de alta qualidade manual universal 360 °   Pistola de cola rotativa, economia de trabalho, ferramenta de vedação do",
-   "g": "Ferramentas",
-   "loja": "AliExpress",
-   "por": 103.19,
-   "nota": 4.9,
-   "vendas": 718,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sfcd8767beadd43e2b33d43a5ebab5788X.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c43jvkpf",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006996548854": {
-   "n": "Bastões de Cola Quente 7/11mm *150mm 10un, Bastões de Cola Mini para...",
-   "t": "Bastões de Cola Quente 7/11mm *150mm 10un, Bastões de Cola Mini para Pistola de Cola, para Artesanato DIY, Reparos Gerais e Decoração de Cas",
-   "g": "Ferramentas",
-   "loja": "AliExpress",
-   "por": 18.04,
-   "nota": 4.9,
-   "vendas": 646,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd46f6781afef494fab6ab33ba3c8efcbD.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3R7J0Yz",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Ferramentas",
-   "ic": "🔧",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005008097996120": {
-   "n": "ETENWOLF ZEPHYR S3 – Compressor de ar portátil para pneus, com ciclo...",
-   "t": "ETENWOLF ZEPHYR S3 – Compressor de ar portátil para pneus, com ciclo de trabalho de 100%, capacidade de 160 PSI, bateria de 7800 mAh, ideal ",
-   "g": "Carro",
-   "loja": "AliExpress",
-   "por": 388.71,
-   "nota": 4.9,
-   "vendas": 18242,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc9e8f80273f41c59de7f90fe54e6913Z.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4KjhenT",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Carro",
-   "ic": "🚗",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006904547542": {
-   "n": "Bomba elétrica para inflar pneus de carro, com fio/sem fio, 150psi...",
-   "t": "Bomba elétrica para inflar pneus de carro, com fio/sem fio, 150psi, para motocicleta, barco, bolas de pneus automotivos",
-   "g": "Carro",
-   "loja": "AliExpress",
-   "por": 101.89,
-   "nota": 4.9,
-   "vendas": 18008,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S29c79cccca2d4841b201864c2fa976d0c.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3qh5cqv",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Carro",
-   "ic": "🚗",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005007010433260": {
-   "n": "Leboo compressor de ar sem fio para carro, bomba elétrica para inflar...",
-   "t": "Leboo compressor de ar sem fio para carro, bomba elétrica para inflar pneus, motocicleta, bicicleta, pneu automático com display digital",
-   "g": "Carro",
-   "loja": "AliExpress",
-   "por": 100.2,
-   "nota": 4.9,
-   "vendas": 17407,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S63e8683b46e74118bf36865f1663494eP.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3KesXgZ",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Carro",
-   "ic": "🚗",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006861110106": {
-   "n": "Yiju bomba de ar sem fio 150psi portátil inflador de pneus elétrico...",
-   "t": "Yiju bomba de ar sem fio 150psi portátil inflador de pneus elétrico para carro bicicleta motocicleta mini compressor de ar pneu injetor de a",
-   "g": "Carro",
-   "loja": "AliExpress",
-   "por": 109.71,
-   "nota": 4.9,
-   "vendas": 12449,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sfb52b2904b90423fa30f7b5f1bad35aaX.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4eqHQ89",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Carro",
-   "ic": "🚗",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005012263160091": {
-   "n": "Novo Brinquedo para Cães com Dispensador de Petiscos, Brinquedo...",
-   "t": "Novo Brinquedo para Cães com Dispensador de Petiscos, Brinquedo Durável para Lamber e Mastigar, Alivia o Tédio, 1 Unidade",
-   "g": "Pet",
-   "loja": "AliExpress",
-   "por": 17.59,
-   "nota": 4.9,
-   "vendas": 1907,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S2f3c4d89791d42bf987fb268a38643218.png",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3XRQOj3",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Pet",
-   "ic": "🐾",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": [
-    {
-     "loja": "Shopee",
-     "por": 16.9,
-     "nota": 4.9,
-     "vendas": 1483,
-     "t": "Brinquedo Mordedor Interativo Para Cães Com Bola Interna Dispensador de Petiscos Anti Tédi",
-     "link": "https://s.shopee.com.br/2VuHL4XWal",
-     "sim": true
-    }
-   ]
-  },
-  "ali:1005010811964381": {
-   "n": "Brinquedo Automático para Gatos Bola Interativa com Sensor de...",
-   "t": "Brinquedo Automático para Gatos Bola Interativa com Sensor de Movimento e Cauda Falsa Design Seguro que Não Machuca",
-   "g": "Pet",
-   "loja": "AliExpress",
-   "por": 22.99,
-   "nota": 4.9,
-   "vendas": 1727,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb94f4f3f50ce4d35b893f3fd3ccd7a2ep.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c36BwW1n",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Pet",
-   "ic": "🐾",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005010285447583": {
-   "n": "Brinquedo de Pelúcia para Animais de Estimação, Resistente a...",
-   "t": "Brinquedo de Pelúcia para Animais de Estimação, Resistente a Mordidas, Interativo, com Som, para Limpeza dos Dentes de Cães e Gatos, Suprime",
-   "g": "Pet",
-   "loja": "AliExpress",
-   "por": 20.4,
-   "nota": 4.9,
-   "vendas": 1673,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S50232042b1274020990c21eeecc34bf8r.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3hg5Hfr",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Pet",
-   "ic": "🐾",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": [
-    {
-     "loja": "Shopee",
-     "por": 14.97,
-     "nota": 4.6,
-     "vendas": 281,
-     "t": "Brinquedo De Gato De Pássaro De Pelúcia Realista Com Som De Chilrp Simulação Interativa Pe",
-     "link": "https://s.shopee.com.br/9ARBHKPkD0",
-     "sim": true
-    }
-   ]
-  },
-  "ali:1005007010042100": {
-   "n": "Brinquedos para Cães em Forma de Polvo, Brinquedo Macio e Sem...",
-   "t": "Brinquedos para Cães em Forma de Polvo, Brinquedo Macio e Sem Enchimento, Brinquedos Educativos para Filhotes, Brinquedos para Mastigar, Sup",
-   "g": "Pet",
-   "loja": "AliExpress",
-   "por": 17.41,
-   "nota": 4.9,
-   "vendas": 1433,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb6f97dadc63e4895abd0513ee197aa21O.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c35N0mmv",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Pet",
-   "ic": "🐾",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005012011047566": {
-   "n": "HTMCK3.0 Doppler Fetal Portátil de Bolso, Monitor de Batimentos...",
-   "t": "HTMCK3.0 Doppler Fetal Portátil de Bolso, Monitor de Batimentos Cardíacos do Bebê para Detecção de Gravidez com Saída de Som",
-   "g": "Bebês",
-   "loja": "AliExpress",
-   "por": 54.99,
-   "nota": 4.9,
-   "vendas": 1160,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sf93c222b80a945a59968b3faddab8d0fT.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c4l9cSfF",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Bebês",
-   "ic": "🍼",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005007038370287": {
-   "n": "Monitor de Espelho para Carro 1080P com Câmera, Espelho para Carro...",
-   "t": "Monitor de Espelho para Carro 1080P com Câmera, Espelho para Carro com Tela IPS de 4.3'' e Função de Visão Noturna para Bebês, Crianças e An",
-   "g": "Bebês",
-   "loja": "AliExpress",
-   "por": 183.99,
-   "nota": 4.9,
-   "vendas": 1134,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7e86c4c59284deb9c8f514ca2460446N.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3BK0R3f",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Bebês",
-   "ic": "🍼",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005007009947707": {
-   "n": "Espelho retrovisor convexo universal antirreflexo de amplo ângulo...",
-   "t": "Espelho retrovisor convexo universal antirreflexo de amplo ângulo para interior de carro, monitor de segurança para assento de bebê/criança,",
-   "g": "Bebês",
-   "loja": "AliExpress",
-   "por": 29.6,
-   "nota": 4.9,
-   "vendas": 1119,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S91d72035073941c6bf5eb2ad657595acZ.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c3KshvtL",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Bebês",
-   "ic": "🍼",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "ali:1005006904492699": {
-   "n": "Câmera de segurança interna HD de 5MP com Wi-Fi, ideal para...",
-   "t": "Câmera de segurança interna HD de 5MP com Wi-Fi, ideal para monitoramento de bebês e animais de estimação, com detecção de movimento, compat",
-   "g": "Bebês",
-   "loja": "AliExpress",
-   "por": 102.71,
-   "nota": 4.9,
-   "vendas": 1107,
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb283627116c5439db01faaf5cf5f1298n.jpg",
-   "od": 0,
-   "link": "https://s.click.aliexpress.com/e/_c32dhCfx",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Bebês",
-   "ic": "🍼",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:47802618294": {
-   "n": "PowerBank Baseus FC51 Bipow2 Pro 10000mAh/20000mAh 22.5W com Cabo...",
-   "t": "PowerBank Baseus FC51 Bipow2 Pro 10000mAh/20000mAh 22.5W com Cabo Integrado e Display Digital EnerFill",
-   "g": "Celular",
-   "loja": "Shopee",
-   "por": 199.9,
-   "nota": 5.0,
-   "vendas": 326,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lq-mo3x6myifi8190",
-   "od": 0,
-   "link": "https://s.shopee.com.br/6fjoeXKyWo",
-   "visto": "2026-12-22T00:39+00:00",
-   "cmp_em": "2026-12-22T00:39+00:00",
-   "cmp_v": 7,
-   "cmp": [],
-   "cat": "Celular",
-   "ic": "📱"
-  },
-  "shp:54013400846": {
-   "n": "Carregador Portátil Power Bank Bateria 20000mAh 22,5W Turbo Display...",
-   "t": "Carregador Portátil Power Bank Bateria 20000mAh 22,5W Turbo Display Tela LED Tipo C Lightning Iphone",
-   "g": "Celular",
-   "loja": "Shopee",
-   "por": 99.9,
-   "nota": 4.9,
-   "vendas": 1502,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lv-mq99fzl5n4lf44",
-   "od": 0,
-   "link": "https://s.shopee.com.br/7KzVRlIRB0",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Celular",
-   "ic": "📱",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:23095028158": {
-   "n": "Carregador Power Bank 20000mah Portátil Display Digital 66W...",
-   "t": "Carregador Power Bank 20000mah Portátil Display Digital 66W Carregamento Super Rápido Com 4 Cabos VIVA",
-   "g": "Celular",
-   "loja": "Shopee",
-   "por": 95.99,
-   "nota": 4.9,
-   "vendas": 1262,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-823og-mp963ybbh2xb08",
-   "od": 0,
-   "link": "https://s.shopee.com.br/4LLtsFTrGa",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Celular",
-   "ic": "📱",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": [
-    {
-     "loja": "AliExpress",
-     "por": 71.09,
-     "nota": 4.7,
-     "vendas": 2839,
-     "t": "Power Bank 20000mAh Carregador Portátil Rápido, Design Estético Favo De Mel Para Celular E",
-     "link": "https://s.click.aliexpress.com/e/_c3ofkJRM",
-     "sim": true
-    }
-   ]
-  },
-  "shp:22393210090": {
-   "n": "Carregador Portátil Turbo Power Bank 20000mah 22.5W Carregamento...",
-   "t": "Carregador Portátil Turbo Power Bank 20000mah 22.5W Carregamento Rápido Com Tela Lcd 100% Original",
-   "g": "Celular",
-   "loja": "Shopee",
-   "por": 68.99,
-   "nota": 4.9,
-   "vendas": 944,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-8258l-mv4hdhzz0cuffc",
-   "od": 0,
-   "link": "https://s.shopee.com.br/7VIve4Hnq3",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Celular",
-   "ic": "📱",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": [
-    {
-     "loja": "AliExpress",
-     "por": 78.84,
-     "nota": 4.9,
-     "vendas": 988,
-     "t": "Carregador Portátil 20000mAh Turbo com Tela LCD Carregamento Rápido para Viagem, Camping, ",
-     "link": "https://s.click.aliexpress.com/e/_c3uUWRh0",
-     "sim": true
-    }
-   ]
-  },
-  "shp:58265110791": {
-   "n": "H'MASTON YD80 Power Bank 30000mAh Carregador Portátil Para Celular...",
-   "t": "H'MASTON YD80 Power Bank 30000mAh Carregador Portátil Para Celular Bateria Portatil Power Bank 20000 Mah Turbo",
-   "g": "Celular",
-   "loja": "Shopee",
-   "por": 139.99,
-   "nota": 4.9,
-   "vendas": 692,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lp-msdlzrxzemf9ba",
-   "od": 0,
-   "link": "https://s.shopee.com.br/30qWHnYvyS",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Celular",
-   "ic": "📱",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:20699360922": {
-   "n": "BETTDOW Relógio inteligente Tela cheia Rastreador de fitness sensível...",
-   "t": "BETTDOW Relógio inteligente  Tela cheia Rastreador de fitness sensível ao toque IP68 À prova d'água Suporta dados GPS do",
-   "g": "Tech",
-   "loja": "Shopee",
-   "por": 129.0,
-   "nota": 4.9,
-   "vendas": 451,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lt-msnhvmn7yqyu11",
-   "od": 0,
-   "link": "https://s.shopee.com.br/907jQpTD5k",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Tech",
-   "ic": "💻",
-   "cmp_em": "2026-12-23T01:26+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:44110609035": {
-   "n": "2026 Mais Recente Smartwatch S10 Pro Relógio Série 10 2.08 Polegadas...",
-   "t": "2026 Mais Recente Smartwatch S10 Pro Relógio Série 10 2.08 Polegadas Sem Fio Bluetooth Esportes ALKF",
-   "g": "Tech",
-   "loja": "Shopee",
-   "por": 48.99,
-   "nota": 4.8,
-   "vendas": 934,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-7rdxr-mcq1zoeuxmz7be",
-   "od": 0,
-   "link": "https://s.shopee.com.br/2BHPIGtDxL",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Tech",
-   "ic": "💻"
-  },
-  "shp:58252533641": {
-   "n": "ZL02 Relógio Inteligente Smartwatch Relogio Relógio Smartwatch...",
-   "t": "ZL02 Relógio Inteligente Smartwatch Relogio Relógio Smartwatch Feminino à Prova d'Água Frete Grátis",
-   "g": "Tech",
-   "loja": "Shopee",
-   "por": 123.9,
-   "nota": 4.8,
-   "vendas": 587,
-   "img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjezcx59qtc355",
-   "od": 0,
-   "link": "https://s.shopee.com.br/2LapUZsacK",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Tech",
-   "ic": "💻"
-  },
-  "shp:21799026815": {
-   "n": "T900 Ultra Smartwatch S9 Ultra Relógio Inteligente 49mm Estoque em...",
-   "t": "T900 Ultra Smartwatch S9 Ultra Relógio Inteligente 49mm Estoque em São Paulo disponível para pronta entrega",
-   "g": "Tech",
-   "loja": "Shopee",
-   "por": 59.0,
-   "nota": 4.8,
-   "vendas": 547,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lmx6i14ebce4dc",
-   "od": 0,
-   "link": "https://s.shopee.com.br/8fUrvRFR1T",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Tech",
-   "ic": "💻"
-  },
-  "shp:58263483075": {
-   "n": "Controle Sem Fio Manete Gamepad Joystick Compativel Ps4 Pc Gamer...",
-   "t": "Controle Sem Fio Manete Gamepad Joystick Compativel Ps4 Pc Gamer Notebook Tv Smart Celular Bluetooth",
-   "g": "Games",
-   "loja": "Shopee",
-   "por": 53.9,
-   "nota": 4.9,
-   "vendas": 1182,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lo-mtjlawpjkfsw90",
-   "od": 0,
-   "link": "https://s.shopee.com.br/7Ag5FSwfY4",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-12-23T07:54+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:58255730438": {
-   "n": "Carregador Controle Ps4 Suporte Dock Vertical Playstation 4 (0137)",
-   "t": "Carregador Controle Ps4 Suporte Dock Vertical Playstation 4 (0137)",
-   "g": "Games",
-   "loja": "Shopee",
-   "por": 27.5,
-   "nota": 4.9,
-   "vendas": 860,
-   "img": "https://cf.shopee.com.br/file/br-11134207-81zu0-ml3rr7vi0wsj01",
-   "od": 0,
-   "link": "https://s.shopee.com.br/8fUt2DqxVD",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-12-23T07:54+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:44317393199": {
-   "n": "Controle Premium Sem Fio Temático Camuflagem para PS4 com Funções...",
-   "t": "Controle Premium Sem Fio Temático Camuflagem para PS4 com Funções Especiais",
-   "g": "Games",
-   "loja": "Shopee",
-   "por": 53.84,
-   "nota": 4.9,
-   "vendas": 606,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-824gr-me82gegfvitieb",
-   "od": 0,
-   "link": "https://s.shopee.com.br/80FCEztUr9",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-12-23T07:54+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:58207271754": {
-   "n": "Controle Sem Fio com Design Camuflado para PS4 Cabo de Carregamento e...",
-   "t": "Controle Sem Fio com Design Camuflado para PS4 Cabo de Carregamento e Performance Superior",
-   "g": "Games",
-   "loja": "Shopee",
-   "por": 53.84,
-   "nota": 4.9,
-   "vendas": 517,
-   "img": "https://cf.shopee.com.br/file/br-11134201-820m2-mqym2upxmakn47",
-   "od": 0,
-   "link": "https://s.shopee.com.br/7KzVRlw2D5",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-12-23T07:54+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:22898036095": {
-   "n": "Suporte de Carregamento do Controle PS4, Carregador Duplo USB com...",
-   "t": "Suporte de Carregamento do Controle PS4, Carregador Duplo USB com Indicador LED para Ps 4 / PS4 S 0137",
-   "g": "Games",
-   "loja": "Shopee",
-   "por": 27.5,
-   "nota": 4.9,
-   "vendas": 349,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2qrw3ep1lhve9",
-   "od": 0,
-   "link": "https://s.shopee.com.br/5frHSi2Nav",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Games",
-   "ic": "🎮",
-   "cmp_em": "2026-12-23T07:54+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:53707116674": {
-   "n": "4 Peças/2 Peças Cinto Lateral Elástico Sem Fivela , Ajustável...",
-   "t": "4 Peças/2 Peças  Cinto Lateral Elástico Sem Fivela , Ajustável Feminino E Masculino Para Calcinha Jeans",
-   "g": "Moda",
-   "loja": "Shopee",
-   "por": 17.47,
-   "nota": 4.9,
-   "vendas": 1367,
-   "img": "https://cf.shopee.com.br/file/sg-11134201-82602-mlq94nh89ddu41",
-   "od": 0,
-   "link": "https://s.shopee.com.br/50bafUMRnx",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-12-23T07:54+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:23794206460": {
-   "n": "Cinto Social Infantil Masculino de Couro Sintético Cinto Para...",
-   "t": "Cinto Social Infantil Masculino de Couro Sintético Cinto Para Crianças Com Regulagem 80cm/85cm",
-   "g": "Moda",
-   "loja": "Shopee",
-   "por": 16.64,
-   "nota": 4.9,
-   "vendas": 1265,
-   "img": "https://cf.shopee.com.br/file/br-11134207-81ztz-ml5chhw3hatifc",
-   "od": 0,
-   "link": "https://s.shopee.com.br/115Ru8bfv3",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-12-23T07:54+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:22895174405": {
-   "n": "Cinto Elástico Trançado Masculino, Versátil, Ideal para Look Casual e...",
-   "t": "Cinto Elástico Trançado Masculino, Versátil, Ideal para Look Casual e Passeios, Cinto",
-   "g": "Moda",
-   "loja": "Shopee",
-   "por": 23.69,
-   "nota": 4.9,
-   "vendas": 1232,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lm-mtm2oq1exmv4f1",
-   "od": 0,
-   "link": "https://s.shopee.com.br/3g6D52RWVp",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-12-23T07:54+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:20697640036": {
-   "n": "Moda Cinto Largo Masculino Nylon Fivela de Plástico Entrega rápida",
-   "t": "Moda Cinto Largo Masculino Nylon Fivela de Plástico Entrega rápida",
-   "g": "Moda",
-   "loja": "Shopee",
-   "por": 20.0,
-   "nota": 4.9,
-   "vendas": 1123,
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsncbzg44nj88a",
-   "od": 0,
-   "link": "https://s.shopee.com.br/4fykGsNiTv",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-12-23T07:54+00:00",
-   "cmp_v": 7,
-   "cmp": []
-  },
-  "shp:58218792811": {
-   "n": "Cinto masculino sem fivela automática, ajuste livre, estilo business...",
-   "t": "Cinto masculino sem fivela automática, ajuste livre, estilo business casual",
-   "g": "Moda",
-   "loja": "Shopee",
-   "por": 29.9,
-   "nota": 4.9,
-   "vendas": 1072,
-   "img": "https://cf.shopee.com.br/file/br-11134207-820le-mtpgtitpprepf1",
-   "od": 0,
-   "link": "https://s.shopee.com.br/7fcLqOCIOj",
-   "visto": "2026-12-22T00:39+00:00",
-   "cat": "Moda",
-   "ic": "👟",
-   "cmp_em": "2026-12-23T07:54+00:00",
    "cmp_v": 7,
    "cmp": []
   },
@@ -7123,7 +6447,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3E07mX7",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Áudio e TV",
-   "ic": "🎧"
+   "ic": "🎧",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58269844111": {
    "n": "Lixeira Automática Sensor de Movimento Compacta Oval 5 e 7 Litros À...",
@@ -7138,7 +6465,10 @@
    "link": "https://s.shopee.com.br/3LTN6y1r07",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:11834876472": {
    "n": "Lixeira Porta Sabão e Detergente Cozinha Kit Pia Conjunto Alumínio...",
@@ -7153,7 +6483,10 @@
    "link": "https://s.shopee.com.br/2Lapv85f1l",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23195181530": {
    "n": "LIXEIRA DE PIA TIPO RATTAN 5 LITROS E PORTA DETERGENTE ESPONJA E...",
@@ -7168,7 +6501,10 @@
    "link": "https://s.shopee.com.br/1BOsWzA6OO",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23494941975": {
    "n": "Kit Pia – Lixeira | Porta Detergente | Porta Esponja Decorado |...",
@@ -7183,7 +6519,10 @@
    "link": "https://s.shopee.com.br/3qPdhszwzA",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:21999212907": {
    "n": "Kit Cozinha Completa Escorredor De Louça + Lixeira de Pia 5 litros +...",
@@ -7198,7 +6537,10 @@
    "link": "https://s.shopee.com.br/BWLL9DuQI",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Casa",
-   "ic": "🏠"
+   "ic": "🏠",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22693991346": {
    "n": "Chaleira Elétrica Electrolux 1,7L Experience com Desligamento...",
@@ -7231,7 +6573,10 @@
    "link": "https://s.shopee.com.br/70MfTi5577",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Eletro",
-   "ic": "🍳"
+   "ic": "🍳",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:41401021401": {
    "n": "Chaleira Elétrica Jarra 1.8L Café Chá Inox 110v Vermelha",
@@ -7246,7 +6591,10 @@
    "link": "https://s.shopee.com.br/7KzVsK3oR9",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Eletro",
-   "ic": "🍳"
+   "ic": "🍳",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58264300840": {
    "n": "Chaleira Elétrica Térmica Modern 1.5 L preta e branca 110V/220v...",
@@ -7261,7 +6609,10 @@
    "link": "https://s.shopee.com.br/AAJhFWt1gw",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Eletro",
-   "ic": "🍳"
+   "ic": "🍳",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58205924750": {
    "n": "Chaleira Elétrica Térmica 110 e 220v",
@@ -7276,7 +6627,10 @@
    "link": "https://s.shopee.com.br/5VXrgxAn9y",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Eletro",
-   "ic": "🍳"
+   "ic": "🍳",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22393223376": {
    "n": "Suporte Veicular Carro Para Celular 360 ° Giratório Universal...",
@@ -7291,7 +6645,20 @@
    "link": "https://s.shopee.com.br/80FCfYEt0l",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 21.37,
+     "nota": 4.9,
+     "vendas": 1138,
+     "t": "Suporte magnético para celular veicular 2025: Novo tipo de ventosa com adsorção a vácuo pa",
+     "link": "https://s.click.aliexpress.com/e/_c3JT6EwQ",
+     "sim": true
+    }
+   ]
   },
   "shp:22893103309": {
    "n": "Suporte Veicular Para Celular e Tablet Dobrável e Extensível Suporte...",
@@ -7306,7 +6673,20 @@
    "link": "https://s.shopee.com.br/60U8HsMV4B",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 21.37,
+     "nota": 4.9,
+     "vendas": 1138,
+     "t": "Suporte magnético para celular veicular 2025: Novo tipo de ventosa com adsorção a vácuo pa",
+     "link": "https://s.click.aliexpress.com/e/_c3fGVtZY",
+     "sim": true
+    }
+   ]
   },
   "shp:20999447436": {
    "n": "H'maston CJ-51 Suporte Veicular Magnético Para Carro Celular...",
@@ -7321,7 +6701,10 @@
    "link": "https://s.shopee.com.br/9pgqqv7uHw",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:53714012657": {
    "n": "Suporte Para Celular Carro Veicular Ventosa 360°rotação",
@@ -7336,7 +6719,20 @@
    "link": "https://s.shopee.com.br/8fUtSmCLex",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 17.23,
+     "nota": 4.9,
+     "vendas": 9445,
+     "t": "360 °   Suporte Magnético Rotativo para Celular de Carro com Vácuo, Novo Modelo, Suporte d",
+     "link": "https://s.click.aliexpress.com/e/_c31Lx0CE",
+     "sim": true
+    }
+   ]
   },
   "shp:22793528443": {
    "n": "H'maston CJ-02 Suporte Celular GPS Veicular Carro Universal Automóvel...",
@@ -7351,7 +6747,10 @@
    "link": "https://s.shopee.com.br/6L6ygULEOD",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23095522266": {
    "n": "Gabby's Dollhouse Boneca Sereia Pandy Gato Brinquedos Atacado De Gabby",
@@ -7384,7 +6783,20 @@
    "link": "https://s.shopee.com.br/80FCfYW4Zf",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 13.1,
+     "nota": 4.9,
+     "vendas": 1396,
+     "t": "Brinquedo de pelúcia em forma de bola para cães, com barulho ao ser pressionado e fitas co",
+     "link": "https://s.click.aliexpress.com/e/_c3WsVCl4",
+     "sim": true
+    }
+   ]
   },
   "shp:58204753280": {
    "n": "Arranhador com Brinquedo Interativo Divertido Com Penas Para Gato Pet",
@@ -7399,7 +6811,10 @@
    "link": "https://s.shopee.com.br/5LERUegDyt",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23535003648": {
    "n": "Brinquedo para Gato Arranhador com Pena e Rampa Poste Sisal",
@@ -7414,7 +6829,20 @@
    "link": "https://s.shopee.com.br/70MfTiZsbJ",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 37.51,
+     "nota": 4.9,
+     "vendas": 296,
+     "t": "Brinquedo Bola Arranhadora para Gatos, Bola de Corda de Sisal para Gatinhos, Brinquedos pa",
+     "link": "https://s.click.aliexpress.com/e/_c45Jnyci",
+     "sim": true
+    }
+   ]
   },
   "shp:58267285007": {
    "n": "Carrinho De Controle Remoto Drift 4x4 Alta Velocidade 20km/h Bateria...",
@@ -7447,7 +6875,10 @@
    "link": "https://s.shopee.com.br/80FCfYo10L",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Brinquedos",
-   "ic": "🧸"
+   "ic": "🧸",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22493539198": {
    "n": "Brinquedo Carrinho de Controle Remoto Rosa Recarregável Esportivo...",
@@ -7462,7 +6893,10 @@
    "link": "https://s.shopee.com.br/5frHtGwtkB",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Brinquedos",
-   "ic": "🧸"
+   "ic": "🧸",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58210722767": {
    "n": "Carrinho Controle Remoto Off Road 20km/h 2.4G Recarregável com...",
@@ -7477,7 +6911,20 @@
    "link": "https://s.shopee.com.br/7pvmTFoeLW",
    "visto": "2026-12-22T07:06+00:00",
    "cat": "Brinquedos",
-   "ic": "🧸"
+   "ic": "🧸",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "AliExpress",
+     "por": 86.19,
+     "nota": 4.7,
+     "vendas": 379,
+     "t": "Carrinho de Controle Remoto 2.4G em Liga Metálica 1:64 com Empilhadeira e Reboque, Escavad",
+     "link": "https://s.click.aliexpress.com/e/_c2uavhE6",
+     "sim": true
+    }
+   ]
   },
   "shp:23693741131": {
    "n": "Carrinho Recarregável De Controle Remoto Ferrari Rosa Menina Carro...",
@@ -9311,6 +8758,270 @@
    "visto": "2026-12-23T07:54+00:00",
    "cat": "Áudio e TV",
    "ic": "🎧"
+  },
+  "ali:1005008487568882": {
+   "n": "Pokemon eevee umbreon sylveon espeon vaporeon brinquedos de pelúcia...",
+   "t": "Pokemon eevee umbreon sylveon espeon vaporeon brinquedos de pelúcia chaveiro gengar duskull haunter flareon pelúcia boneca presentes criança",
+   "g": "Brinquedos",
+   "loja": "AliExpress",
+   "por": 21.23,
+   "nota": 4.9,
+   "vendas": 1234,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd84f8a303c5141abb795875933934537W.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4S2ZC4S",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "ali:1005010376394510": {
+   "n": "Simulação dinossauro brinquedo para menino modelos jurássicos...",
+   "t": "Simulação dinossauro brinquedo para menino modelos jurássicos crianças figuras de ação pvc tiranossauro mundo animais parque crianças 3 anos",
+   "g": "Brinquedos",
+   "loja": "AliExpress",
+   "por": 103.19,
+   "nota": 4.9,
+   "vendas": 1204,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S20c0f966ecd943bc947bcd7dd05b6764J.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c2QJ9LWE",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "ali:1005012211217620": {
+   "n": "Pelúcia Pokémon Série Z-A Soft Hug: Mega Espurr, Meowstic, Pikachu...",
+   "t": "Pelúcia Pokémon Série Z-A Soft Hug: Mega Espurr, Meowstic, Pikachu, Squirtle, Bulbasaur, Charmander - Presente Super Macio",
+   "g": "Brinquedos",
+   "loja": "AliExpress",
+   "por": 119.76,
+   "nota": 4.9,
+   "vendas": 1195,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sdd8c0b71ce954dc88c0b94162cb0ed7ft.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4oXb9J4",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "ali:1005012010931865": {
+   "n": "Brinquedo de Blocos de Montar Fóssil de Dinossauro Pterossauro KNEW...",
+   "t": "Brinquedo de Blocos de Montar Fóssil de Dinossauro Pterossauro KNEW BUILT - Presente para Colecionadores, Brinquedo Educacional STEM e Decor",
+   "g": "Brinquedos",
+   "loja": "AliExpress",
+   "por": 51.79,
+   "nota": 4.9,
+   "vendas": 1097,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S37e1d82b9655499ba7bf31544d261907y.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4Wwp7NY",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Brinquedos",
+   "ic": "🧸"
+  },
+  "ali:1005006863790745": {
+   "n": "Livros macios para bebês, sensação de toque 3d, livro de pano de alto...",
+   "t": "Livros macios para bebês, sensação de toque 3d, livro de pano de alto contraste, brinquedos sensoriais para aprendizagem precoce, presentes ",
+   "g": "Bebês",
+   "loja": "AliExpress",
+   "por": 22.9,
+   "nota": 4.9,
+   "vendas": 3924,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S4ee1ecb3cd394b91b923ba14866f7918z.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4MkRRKS",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Bebês",
+   "ic": "🍼"
+  },
+  "ali:1005008144835557": {
+   "n": "chocalho do bebê brinquedos bonito animais de pelúcia chocalho de...",
+   "t": "4 pçs chocalho do bebê brinquedos bonito animais de pelúcia chocalho de pulso pé localizador meias 0 ~ 24 meses para infantil menino menina ",
+   "g": "Bebês",
+   "loja": "AliExpress",
+   "por": 23.99,
+   "nota": 4.9,
+   "vendas": 3884,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd658651b42114120bbd53a748f216557d.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3VjoIEO",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Bebês",
+   "ic": "🍼"
+  },
+  "ali:1005010348962410": {
+   "n": "Conjunto de meias com chocalho de pulso para bebês e localizador de...",
+   "t": "Conjunto de meias com chocalho de pulso para bebês e localizador de pés, brinquedos perfeitos para bebês de 0 a 12 meses, meninos e meninas ",
+   "g": "Bebês",
+   "loja": "AliExpress",
+   "por": 41.19,
+   "nota": 4.9,
+   "vendas": 3810,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S5f944fe9e57d4ba689d600b9cc92254dt.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c2x1qpbG",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Bebês",
+   "ic": "🍼"
+  },
+  "ali:1005007701258608": {
+   "n": "Chocalhos macios para bebês com bola de sino, brinquedo sensorial...",
+   "t": "Chocalhos macios para bebês com bola de sino, brinquedo sensorial educacional para educação precoce, cor aleatória)",
+   "g": "Bebês",
+   "loja": "AliExpress",
+   "por": 22.11,
+   "nota": 4.9,
+   "vendas": 3704,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sfd0d92daf8024a2fa764315370a5d649A.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4Bm2HKS",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Bebês",
+   "ic": "🍼"
+  },
+  "ali:1005008274420900": {
+   "n": "EPOMAKER X AULA F75 MAX Compact 75% ANSI Layout Teclado mecânico sem...",
+   "t": "EPOMAKER X AULA F75 MAX Compact 75% ANSI Layout Teclado mecânico sem fio com fio/Bluetooth/2,4 GHz com tela TFT e botão",
+   "g": "Tech",
+   "loja": "AliExpress",
+   "por": 416.15,
+   "nota": 5.0,
+   "vendas": 829,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa642b5eec556483bb0ec64f878073af2v.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3TFSzfM",
+   "visto": "2026-12-23T15:50+00:00",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "ali:1005010682249959": {
+   "n": "Teclado Gamer AULA S75Pro 75% com Luz RGB e Tela TFT, Teclado...",
+   "t": "Teclado Gamer AULA S75Pro 75% com Luz RGB e Tela TFT, Teclado Mecânico Hot-Swappable para Jogos e Escritório",
+   "g": "Tech",
+   "loja": "AliExpress",
+   "por": 499.74,
+   "nota": 5.0,
+   "vendas": 829,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Ab1e8ebc5dc6a4e2f8a0bf56a7d7df7e6Y.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3InBFlY",
+   "visto": "2026-12-23T15:50+00:00",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "ali:1005008932541088": {
+   "n": "Teclado mecânico macro bluetooth 3key rgb programação personalizada...",
+   "t": "Teclado mecânico macro bluetooth 3key rgb programação personalizada hotswap interruptor vermelho teclado de jogos photoshop",
+   "g": "Tech",
+   "loja": "AliExpress",
+   "por": 93.89,
+   "nota": 4.9,
+   "vendas": 863,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa622a4831381480e93b3a3ceac64b2fcE.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c30NYy4K",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "ali:1005007345010514": {
+   "n": "Caixa de armazenamento de interruptor cantainer casa para teclado...",
+   "t": "Caixa de armazenamento de interruptor cantainer casa para teclado mecânico cereja ttc gateron kalih caixa eg everglide outemu",
+   "g": "Tech",
+   "loja": "AliExpress",
+   "por": 91.1,
+   "nota": 4.9,
+   "vendas": 839,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S0a1daf664a614bcaa04d31d238642439h.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3JOwMAA",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Tech",
+   "ic": "💻"
+  },
+  "shp:22198073832": {
+   "n": "Kit 3 Quadros Futebol Personalizado com Nome Infantil Camisa Chuteira...",
+   "t": "Kit 3 Quadros Futebol Personalizado com Nome Infantil Camisa Chuteira Bola Quarto Decoração Menino",
+   "g": "Esportes",
+   "loja": "Shopee",
+   "por": 29.9,
+   "nota": 5.0,
+   "vendas": 419,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820l8-mlusu16gkflzbe",
+   "od": 0,
+   "link": "https://s.shopee.com.br/80FEqRXKC9",
+   "visto": "2026-12-23T15:50+00:00",
+   "cmp_em": "2026-12-23T15:50+00:00",
+   "cmp_v": 7,
+   "cmp": [],
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "shp:22493090585": {
+   "n": "Bola De Futebol Herói N°5 Society Couro Sintético",
+   "t": "Bola De Futebol Herói N°5 Society Couro Sintético",
+   "g": "Esportes",
+   "loja": "Shopee",
+   "por": 24.9,
+   "nota": 4.9,
+   "vendas": 1153,
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lw7hopcrdr5hf0",
+   "od": 0,
+   "link": "https://s.shopee.com.br/8VBVRMVQBG",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "shp:58260041161": {
+   "n": "bola futebol, copa do mundo, bola verde e amarela, bola do brasil",
+   "t": "bola futebol, copa do mundo, bola verde e amarela, bola do brasil",
+   "g": "Esportes",
+   "loja": "Shopee",
+   "por": 31.99,
+   "nota": 4.9,
+   "vendas": 777,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-820ly-mntaren9uvid79",
+   "od": 0,
+   "link": "https://s.shopee.com.br/6L70rNdfaB",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "shp:58265314689": {
+   "n": "KIT BOLA + BOMBA de Futebol Campo Nº 5 Costurada PVC Cores Variadas...",
+   "t": "KIT BOLA + BOMBA de Futebol Campo Nº 5 Costurada PVC Cores Variadas Para/ Treino E Jogo Oficial",
+   "g": "Esportes",
+   "loja": "Shopee",
+   "por": 17.97,
+   "nota": 4.9,
+   "vendas": 484,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825ak-mralnyr64agx2f",
+   "od": 0,
+   "link": "https://s.shopee.com.br/8fUvdfUmqL",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "shp:23898517888": {
+   "n": "Kit Bola de Futebol Couro Sintético Campo Costurada + Bomba de Ar...",
+   "t": "Kit Bola de Futebol Couro Sintético Campo Costurada + Bomba de Ar Manual Portátil",
+   "g": "Esportes",
+   "loja": "Shopee",
+   "por": 22.99,
+   "nota": 4.8,
+   "vendas": 2192,
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc264jt81prb86",
+   "od": 0,
+   "link": "https://s.shopee.com.br/8Ks5F3W3WF",
+   "visto": "2026-12-23T15:50+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
   }
  },
  "teclado-mecanico": {
