@@ -79,7 +79,6 @@
    }
   },
   "slots": {
-   "2026-11-01-12": 1,
    "2026-11-01-20": 1,
    "2026-11-02-12": 1,
    "2026-11-02-20": 1,
@@ -98,9 +97,25 @@
    "2026-12-05-20": 1,
    "2026-12-06-20": 1,
    "2026-12-18-20": 1,
-   "2026-12-23-20": 1
+   "2026-12-23-20": 1,
+   "2026-12-24-20": 1
   },
   "fila_zap": [
+   {
+    "d": "24/12 21:04",
+    "n": "Suporte de peito ajustável para celular e câmera GoPro no peito para...",
+    "txt": "*Suporte de peito ajustável para celular e câmera GoPro no peito para...*\n\n💰 *R$ 66,66* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +7,8 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4CoWDL8\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "24/12 20:44",
+    "n": "UGREEN HUB USB C 10Gbps 4K60Hz HDMI USB3.2 PD100W Divisor USB para Laptop...",
+    "txt": "*UGREEN HUB USB C 10Gbps 4K60Hz HDMI USB3.2 PD100W Divisor USB para Laptop...*\n\n💰 *R$ 126,24* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +3,2 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3VniTK2\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "24/12 20:24",
+    "n": "Nova Corda de Pular de Alta Velocidade com Cabo de Alumínio para...",
+    "txt": "*Nova Corda de Pular de Alta Velocidade com Cabo de Alumínio para...*\n\n💰 *R$ 97,39* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 5,0 · +667 vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3MpukAW\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
    {
     "d": "24/12 16:18",
     "n": "MCHOSE V9 Pro 2 Headset Gamer Sem Fio para E-sports, 4 Modos de Áudio...",
@@ -235,21 +250,6 @@
     "d": "20/12 22:08",
     "n": "Luz Solar LED STAARICC para Exterior com Sensor de Movimento, Indução...",
     "txt": "*Luz Solar LED STAARICC para Exterior com Sensor de Movimento, Indução...*\n\n💰 *R$ 26,69* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +28,1 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3Dfk1WN\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "20/12 19:07",
-    "n": "Qcy t13 anc cancelamento de ruído ativo sem fio fones de ouvido bluetooth...",
-    "txt": "*Qcy t13 anc cancelamento de ruído ativo sem fio fones de ouvido bluetooth...*\n\n💰 *R$ 111,99* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 5,0 · +5,2 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4MQh9xP\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "20/12 18:47",
-    "n": "Organizador de Mesa de 3 Camadas com Gavetas para Armazenamento de...",
-    "txt": "*Organizador de Mesa de 3 Camadas com Gavetas para Armazenamento de...*\n\n💰 *R$ 21,69* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +17,1 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4rOtGvP\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "20/12 18:27",
-    "n": "Kit Trio Sombra Sobrancelha Ruby Rose HB9354 Alta Pigmentação, Primer...",
-    "txt": "*Kit Trio Sombra Sobrancelha Ruby Rose HB9354 Alta Pigmentação, Primer...*\n\n💰 *R$ 24,88* na Shopee\n⭐ 4,9 · +1,8 mil vendidos na loja\n\n👉 https://s.shopee.com.br/4VfIGTXdNP\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
    }
   ],
   "garimpo": {
@@ -1296,7 +1296,7 @@
    "shp:23093509247": "2026-10-08",
    "1005007010551154": "2026-11-17",
    "shp:23498723011": "2026-10-09",
-   "1005007462882759": "2026-11-17",
+   "1005007462882759": "2026-12-24",
    "shp:23994387054": "2026-10-09",
    "1005007170480652": "2026-10-09",
    "shp:23636706337": "2026-10-09",
@@ -2059,15 +2059,17 @@
    "shp:58219290573": "2026-12-23",
    "1005009695992185": "2026-12-23",
    "1005013255577592": "2026-12-24",
-   "1005012962466182": "2026-12-24"
+   "1005012962466182": "2026-12-24",
+   "1005011659811211": "2026-12-24",
+   "1005009351054196": "2026-12-25"
   },
-  "kw": 1008,
-  "ultimo": "2026-12-24 16:18",
+  "kw": 1011,
+  "ultimo": "2026-12-24 21:04",
   "dia": {
    "d": "2026-12-24",
-   "n": 6
+   "n": 9
   },
-  "ml_n": 692,
+  "ml_n": 695,
   "ml_extras": [
    {
     "d": "09/10 12:41",
@@ -2077,15 +2079,15 @@
   ],
   "vez_ml": false,
   "vez": 2,
-  "shopee_n": 1067,
+  "shopee_n": 1071,
   "shopee_q": {
    "Celular": 77,
    "Tech": 77,
    "Áudio e TV": 77,
-   "Games": 76,
-   "Moda": 76,
-   "Beleza": 76,
-   "Esportes": 76,
+   "Games": 77,
+   "Moda": 77,
+   "Beleza": 77,
+   "Esportes": 77,
    "Casa": 76,
    "Eletro": 76,
    "Ferramentas": 76,
