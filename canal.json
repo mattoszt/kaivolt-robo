@@ -79,7 +79,6 @@
    }
   },
   "slots": {
-   "2026-11-01-20": 1,
    "2026-11-02-12": 1,
    "2026-11-02-20": 1,
    "2026-11-03-12": 1,
@@ -98,9 +97,25 @@
    "2026-12-06-20": 1,
    "2026-12-18-20": 1,
    "2026-12-23-20": 1,
-   "2026-12-24-20": 1
+   "2026-12-24-20": 1,
+   "2026-12-25-20": 1
   },
   "fila_zap": [
+   {
+    "d": "25/12 21:31",
+    "n": "Suporte Dobrável Suporte Portátil Portátil Suporte Suporte Base de Suporte...",
+    "txt": "*Suporte Dobrável Suporte Portátil Portátil Suporte Suporte Base de Suporte...*\n\n💰 *R$ 38,39* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 5,0 · +2,4 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3llNJUA\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "25/12 21:11",
+    "n": "Ferramenta de Nível a Laser Multifuncional, Kit de Nível a Laser Padrão...",
+    "txt": "*Ferramenta de Nível a Laser Multifuncional, Kit de Nível a Laser Padrão...*\n\n💰 *R$ 48,99* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +750 vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3BDob8W\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "25/12 20:51",
+    "n": "Baseus caneta stylus de 3a geração para ipad pro, caneta de carregamento...",
+    "txt": "*Baseus caneta stylus de 3a geração para ipad pro, caneta de carregamento...*\n\n💰 *R$ 87,69* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +1,1 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4DBTzgO\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
    {
     "d": "25/12 17:23",
     "n": "Conjunto de Chaves de Fenda Elétricas Mini Worx 4V WX242 WX240, Chaves de...",
@@ -235,21 +250,6 @@
     "d": "22/12 13:37",
     "n": "Corpo transparente máquina de cortar cabelo elétrica aparador profissional...",
     "txt": "*Corpo transparente máquina de cortar cabelo elétrica aparador profissional...*\n\n💰 *R$ 38,60* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +23,2 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4To7SYS\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "21/12 22:57",
-    "n": "INOVA Caixa de Som Bluetooth 30W Potente IPX6 RGB TWS Bateria 3000mAh 8h...",
-    "txt": "*INOVA Caixa de Som Bluetooth 30W Potente IPX6 RGB TWS Bateria 3000mAh 8h...*\n\n💰 *R$ 176,99* na Shopee\n⭐ 4,9 · +1,8 mil vendidos na loja\n\n👉 https://s.shopee.com.br/9fNQJOphOT\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "21/12 22:37",
-    "n": "Conjunto de pincéis de maquiagem macio macio profissional cosméticos...",
-    "txt": "*Conjunto de pincéis de maquiagem macio macio profissional cosméticos...*\n\n💰 *R$ 15,09* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +36,3 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4VfJZKV\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "21/12 22:17",
-    "n": "Cabo USB Para Tipo C 60W Carregamento Rápido 1,5m Com Suporte Dobrável De...",
-    "txt": "*Cabo USB Para Tipo C 60W Carregamento Rápido 1,5m Com Suporte Dobrável De...*\n\n💰 *R$ 19,99* na Shopee\n⭐ 4,9 · +1,2 mil vendidos na loja\n\n👉 https://s.shopee.com.br/8Ks2gDNVMH\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
    }
   ],
   "garimpo": {
@@ -270,7 +270,7 @@
    "1005009960184940": "2026-09-27",
    "1005006904690516": "2026-12-25",
    "1005010759665070": "2026-09-27",
-   "1005010089260005": "2026-09-27",
+   "1005010089260005": "2026-12-25",
    "1005002593012680": "2026-11-19",
    "1005008932937285": "2026-11-20",
    "1005007010409279": "2026-09-27",
@@ -1314,7 +1314,7 @@
    "shp:18499853587": "2026-12-03",
    "ml:MLB-4309537926": "2026-10-09",
    "ml:MLB6449332350": "2026-10-09",
-   "1005006727776201": "2026-10-09",
+   "1005006727776201": "2026-12-26",
    "shp:58256593299": "2026-10-09",
    "1005007857255208": "2026-11-19",
    "shp:23898332843": "2026-10-09",
@@ -2063,15 +2063,16 @@
    "1005011659811211": "2026-12-24",
    "1005009351054196": "2026-12-25",
    "shp:20999203046": "2026-12-25",
-   "1005012370705538": "2026-12-25"
+   "1005012370705538": "2026-12-25",
+   "1005006996338693": "2026-12-26"
   },
-  "kw": 1015,
-  "ultimo": "2026-12-25 17:23",
+  "kw": 1018,
+  "ultimo": "2026-12-25 21:31",
   "dia": {
    "d": "2026-12-25",
-   "n": 6
+   "n": 9
   },
-  "ml_n": 699,
+  "ml_n": 702,
   "ml_extras": [
    {
     "d": "09/10 12:41",
@@ -2081,7 +2082,7 @@
   ],
   "vez_ml": false,
   "vez": 2,
-  "shopee_n": 1075,
+  "shopee_n": 1078,
   "shopee_q": {
    "Celular": 77,
    "Tech": 77,
@@ -2094,9 +2095,9 @@
    "Eletro": 77,
    "Ferramentas": 77,
    "Carro": 77,
-   "Pet": 76,
-   "Brinquedos": 76,
-   "Bebês": 76
+   "Pet": 77,
+   "Brinquedos": 77,
+   "Bebês": 77
   }
  }
 }
