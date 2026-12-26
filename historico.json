@@ -89,7 +89,7 @@
   "2026-12-23": 92.59,
   "2026-12-24": 92.59,
   "2026-12-25": 38.99,
-  "2026-12-26": 75.23
+  "2026-12-26": 38.99
  },
  "carregador-20w": {
   "2026-09-28": 15.9,
@@ -1009,7 +1009,7 @@
   "2026-12-23": 46.42,
   "2026-12-24": 46.42,
   "2026-12-25": 36.99,
-  "2026-12-26": 46.42
+  "2026-12-26": 36.99
  },
  "ssd-512": {
   "2026-09-26": 80.69,
@@ -1390,7 +1390,7 @@
   "2026-12-23": 49.9,
   "2026-12-24": 41.99,
   "2026-12-25": 49.9,
-  "2026-12-26": 49.9
+  "2026-12-26": 41.99
  },
  "fone-tws": {
   "2026-09-28": 29.19,
@@ -1574,7 +1574,7 @@
   "2026-12-23": 44.79,
   "2026-12-24": 44.79,
   "2026-12-25": 50.19,
-  "2026-12-26": 50.19
+  "2026-12-26": 44.79
  },
  "headphone-bt": {
   "2026-09-28": 112.69,
@@ -1758,7 +1758,7 @@
   "2026-12-23": 10.0,
   "2026-12-24": 13.31,
   "2026-12-25": 10.0,
-  "2026-12-26": 10.0
+  "2026-12-26": 13.31
  },
  "mouse-sem-fio": {
   "2026-09-28": 17.89,
@@ -1850,7 +1850,7 @@
   "2026-12-23": 19.19,
   "2026-12-24": 19.29,
   "2026-12-25": 17.99,
-  "2026-12-26": 19.28
+  "2026-12-26": 17.99
  },
  "_anuncios": {
   "powerbank-10000|AliExpress|1005012621183397": {
@@ -5590,7 +5590,6 @@
    "2026-11-19": 24.89
   },
   "caixa-som|AliExpress|1005012842313995": {
-   "2026-11-21": 44.79,
    "2026-11-22": 44.79,
    "2026-11-23": 44.79,
    "2026-11-24": 44.79,
@@ -5624,7 +5623,8 @@
    "2026-12-22": 44.79,
    "2026-12-23": 44.79,
    "2026-12-24": 44.79,
-   "2026-12-25": 44.79
+   "2026-12-25": 44.79,
+   "2026-12-26": 44.79
   },
   "mouse-sem-fio|AliExpress|1005010089242065": {
    "2026-11-11": 15.27,
@@ -6275,10 +6275,13 @@
   "fone-tws|AliExpress|1005008248026975": {
    "2026-12-25": 25.39,
    "2026-12-26": 25.39
+  },
+  "headphone-bt|AliExpress|1005009495386384": {
+   "2026-12-26": 139.48
   }
  },
  "_meta": {
-  "ultimo_total": 21
+  "ultimo_total": 20
  },
  "_divulgacao": {
   "postados": {
@@ -6341,15 +6344,15 @@
   }
  },
  "_achados_meta": {
-  "n": 2484,
-  "ali_n": 5368,
+  "n": 2485,
+  "ali_n": 5373,
   "ali_q": {
    "Beleza": 365,
-   "Esportes": 364,
-   "Casa": 364,
-   "Eletro": 364,
-   "Ferramentas": 364,
-   "Carro": 364,
+   "Esportes": 365,
+   "Casa": 365,
+   "Eletro": 365,
+   "Ferramentas": 365,
+   "Carro": 365,
    "Pet": 364,
    "Brinquedos": 364,
    "Bebês": 364,
@@ -6359,22 +6362,22 @@
    "Games": 364,
    "Moda": 364
   },
-  "shopee_n": 8144,
+  "shopee_n": 8152,
   "shopee_q": {
-   "Celular": 582,
-   "Tech": 582,
-   "Áudio e TV": 582,
-   "Games": 582,
+   "Celular": 583,
+   "Tech": 583,
+   "Áudio e TV": 583,
+   "Games": 583,
    "Moda": 582,
    "Beleza": 582,
    "Esportes": 582,
    "Casa": 582,
    "Eletro": 582,
    "Ferramentas": 582,
-   "Carro": 581,
-   "Pet": 581,
-   "Brinquedos": 581,
-   "Bebês": 581
+   "Carro": 582,
+   "Pet": 582,
+   "Brinquedos": 582,
+   "Bebês": 582
   }
  },
  "_achados": {
@@ -6812,7 +6815,10 @@
    "link": "https://s.shopee.com.br/1gLE2aWj9l",
    "visto": "2026-12-25T09:02+00:00",
    "cat": "Beleza",
-   "ic": "💄"
+   "ic": "💄",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23594223237": {
    "n": "Kit Antioleosidade Skin Care – Limpeza, Controle da Oleosidade e...",
@@ -6827,7 +6833,10 @@
    "link": "https://s.shopee.com.br/2LaupoUBnx",
    "visto": "2026-12-25T09:02+00:00",
    "cat": "Beleza",
-   "ic": "💄"
+   "ic": "💄",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:23098514641": {
    "n": "Cafeteira Elétrica Electrolux 30 Xícaras Experience Programável com...",
@@ -6896,7 +6905,10 @@
    "link": "https://s.shopee.com.br/AAJmADINby",
    "visto": "2026-12-25T09:02+00:00",
    "cat": "Eletro",
-   "ic": "🍳"
+   "ic": "🍳",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:22193722062": {
    "n": "Tapete Higiênico para Caixa de Areia de Gatos Anti Sujeira Coletor...",
@@ -6947,7 +6959,10 @@
    "link": "https://s.shopee.com.br/2VuL283AJY",
    "visto": "2026-12-25T09:02+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:50302033236": {
    "n": "Tapete Higiênico Para Cães Super Tapetão 80X60cm / 60X60cm Com 30 uni",
@@ -6962,7 +6977,10 @@
    "link": "https://s.shopee.com.br/AKdCMWZLPo",
    "visto": "2026-12-25T09:02+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:18498201587": {
    "n": "Tapete Higiênico Caramelo Para Cães - Combate Mau Cheiro",
@@ -6977,7 +6995,10 @@
    "link": "https://s.shopee.com.br/1W1nqI6yLK",
    "visto": "2026-12-25T09:02+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005011624481307": {
    "n": "Instrumento de Nivelamento a Laser Multifuncional de Alta Precisão...",
@@ -6992,7 +7013,10 @@
    "link": "https://s.click.aliexpress.com/e/_c31cKtP8",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005012649949947": {
    "n": "Nível a Laser MG2 com Feixe Verde para Medição em Construção",
@@ -7007,7 +7031,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3xdIi7g",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005013324487964": {
    "n": "Medidor de ângulo digital a laser com 4 lados e forte fixação...",
@@ -7022,7 +7049,20 @@
    "link": "https://s.click.aliexpress.com/e/_c3PF5PNu",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "Shopee",
+     "por": 75.99,
+     "nota": 4.8,
+     "vendas": 407,
+     "t": "Nível Digital Medidor de Ângulo 360° Inclinômetro com Laser Recarregável USB Ferramenta Pr",
+     "link": "https://s.shopee.com.br/9pgy4erbg1",
+     "sim": true
+    }
+   ]
   },
   "ali:1005012742980861": {
    "n": "Medidor de Distância a Laser FEIDSIDE 120M, Recarregável Tipo-C, Alta...",
@@ -7037,7 +7077,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4pVr5fG",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Ferramentas",
-   "ic": "🔧"
+   "ic": "🔧",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005010089061081": {
    "n": "Scanner de Diagnóstico OBD2 V410, Leitor de Códigos de Carro...",
@@ -7052,7 +7095,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4kUCtgO",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005008932511797": {
    "n": "Scanner OBD2 para Carros, Ferramenta de Diagnóstico, Leitor de...",
@@ -7067,7 +7113,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3PSpuHG",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005008144734940": {
    "n": "Scanner de Diagnóstico OBD2 V600, Leitor de Códigos de Carro...",
@@ -7082,7 +7131,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3zrQkX0",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005011587321180": {
    "n": "Scanner de Diagnóstico OBD2 V510 | Testador de Bateria, Leitor de...",
@@ -7097,7 +7149,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4bA7hqS",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Carro",
-   "ic": "🚗"
+   "ic": "🚗",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005007345281536": {
    "n": "Pet Grooming Luvas De Limpeza, Cão, Banho De Gato, Luva De Shampoo...",
@@ -7112,7 +7167,20 @@
    "link": "https://s.click.aliexpress.com/e/_c3olPAFY",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Pet",
-   "ic": "🐾"
+   "ic": "🐾",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "Shopee",
+     "por": 12.0,
+     "nota": 4.9,
+     "vendas": 416,
+     "t": "Luvas Descartáveis Para Higienização De Pets Limpeza Banho a Seco Gato Cachorro",
+     "link": "https://s.shopee.com.br/4qII7UAJ3z",
+     "sim": true
+    }
+   ]
   },
   "ali:1005012326938772": {
    "n": "Figuras de Carros, Caminhão Mack, Lightning McQueen, Modelo em Escala...",
@@ -7127,7 +7195,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3XrYJ7k",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Brinquedos",
-   "ic": "🧸"
+   "ic": "🧸",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005012155463127": {
    "n": "Carros de Brinquedo de Radiator Springs: Personagens de Anime Mater...",
@@ -7142,7 +7213,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3SZurZC",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Brinquedos",
-   "ic": "🧸"
+   "ic": "🧸",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005007476627737": {
    "n": "Crianças elétrica mágica flexível pista brinquedo carro de engenharia...",
@@ -7157,7 +7231,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4OEM0Hk",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Brinquedos",
-   "ic": "🧸"
+   "ic": "🧸",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005006860766374": {
    "n": "Modelo de carro ferroviário de corrida brinquedos educativos crianças...",
@@ -7172,7 +7249,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4my5KjC",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Brinquedos",
-   "ic": "🧸"
+   "ic": "🧸",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005008660081909": {
    "n": "2025 brinquedo de banho do bebê jogar água em forma de pato/flor leão...",
@@ -7187,7 +7267,10 @@
    "link": "https://s.click.aliexpress.com/e/_c4rWtCfY",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Bebês",
-   "ic": "🍼"
+   "ic": "🍼",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005010439217952": {
    "n": "Toalhas de bebê com capuz de musselina, 100% algodão, toalhas de...",
@@ -7202,7 +7285,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3SIdXIw",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Bebês",
-   "ic": "🍼"
+   "ic": "🍼",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "ali:1005006966208929": {
    "n": "Brinquedos de Banho para Bebês, Organizador de Brinquedos em Malha...",
@@ -7217,7 +7303,20 @@
    "link": "https://s.click.aliexpress.com/e/_c3UmA8C2",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Bebês",
-   "ic": "🍼"
+   "ic": "🍼",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": [
+    {
+     "loja": "Shopee",
+     "por": 12.45,
+     "nota": 4.9,
+     "vendas": 1216,
+     "t": "Kit Bichinhos Para Banheira Banho Brinquedos Interativos Flutua Na Água Patinho Peixinho",
+     "link": "https://s.shopee.com.br/60UFVdwBEr",
+     "sim": true
+    }
+   ]
   },
   "ali:1005007344714817": {
    "n": "1/2/3 Peças Escova e Pente de Lã para Bebê Recém-Nascido, Escova de...",
@@ -7232,7 +7331,10 @@
    "link": "https://s.click.aliexpress.com/e/_c3hIXmQO",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Bebês",
-   "ic": "🍼"
+   "ic": "🍼",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:58250466914": {
    "n": "Microfone Lapela Hollyland Lark A1 Combo Preto P/ iPhone e Android...",
@@ -7265,7 +7367,10 @@
    "link": "https://s.shopee.com.br/7AgB5xcpZk",
    "visto": "2026-12-25T16:37+00:00",
    "cat": "Áudio e TV",
-   "ic": "🎧"
+   "ic": "🎧",
+   "cmp_em": "2026-12-26T19:45+00:00",
+   "cmp_v": 7,
+   "cmp": []
   },
   "shp:10681646569": {
    "n": "Kit Youtuber Com Tripe 2.10m Iluminador Ring Light Celular Ring Light...",
@@ -9771,6 +9876,261 @@
    "visto": "2026-12-26T15:20+00:00",
    "cat": "Ferramentas",
    "ic": "🔧"
+  },
+  "ali:1005007791660262": {
+   "n": "Rockbros suporte do telefone da bicicleta liga de alumínio suporte...",
+   "t": "Rockbros suporte do telefone da bicicleta liga de alumínio suporte ajustável rotação 360 montagem do telefone da bicicleta da motocicleta ac",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 42.49,
+   "nota": 4.9,
+   "vendas": 4293,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S4f922c605deb4c30b833e7fafef4d8293.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c40Jao6G",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005013265860801": {
+   "n": "Bolsa para quadro dianteiro de bicicleta, bolsa de armazenamento para...",
+   "t": "Bolsa para quadro dianteiro de bicicleta, bolsa de armazenamento para tubo superior de bicicleta, capa com suporte para telemóvel com ecrã t",
+   "g": "Esportes",
+   "loja": "AliExpress",
+   "por": 26.79,
+   "nota": 4.9,
+   "vendas": 2559,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sc3f1089a609b4e09b5f8292223e5ebbbd.jpeg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c2QRUz0y",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Esportes",
+   "ic": "🏋️"
+  },
+  "ali:1005010439381372": {
+   "n": "Para tesla novo modelo y YL juniper modelo 3 highland 2025-2020 2026...",
+   "t": "Para tesla novo modelo y YL juniper modelo 3 highland 2025-2020 2026 carro escondido sob tela caixa de armazenamento controle central organi",
+   "g": "Casa",
+   "loja": "AliExpress",
+   "por": 145.59,
+   "nota": 4.9,
+   "vendas": 3911,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sf8a024f59c724f52b7095caa98c44039Q.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4VE4Ff2",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Casa",
+   "ic": "🏠"
+  },
+  "ali:1005010759380943": {
+   "n": "Conporta mais de 800 cartões de negociação caixa de armazenamento...",
+   "t": "Conporta mais de 800 cartões de negociação caixa de armazenamento para cartões mtg pkm plástico grande transparente compartimento organizado",
+   "g": "Casa",
+   "loja": "AliExpress",
+   "por": 43.49,
+   "nota": 4.9,
+   "vendas": 3135,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S66ae39df170048e9a314d60bf7daca11R.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3e9V9U8",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Casa",
+   "ic": "🏠"
+  },
+  "ali:1005007010264876": {
+   "n": "Kit de ferro de solda de 80W com temperatura ajustável, tela LCD...",
+   "t": "Kit de ferro de solda de 80W com temperatura ajustável, tela LCD, ferramentas de soldagem, aquecedor de cerâmica, pontas de solda, pinças e ",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 27.61,
+   "nota": 4.9,
+   "vendas": 14483,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S9c6fe123b172446d9e52ae6de259b37fm.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3gtNB84",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005012655590534": {
+   "n": "Ferro de solda portátil sem fio 501, com visor digital, temperatura...",
+   "t": "Ferro de solda portátil sem fio 501, com visor digital, temperatura ajustável, carregamento por USB-C, kit de ferramentas de solda com caixa",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 115.59,
+   "nota": 4.9,
+   "vendas": 4029,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S40a09195bbe74eb2b881587585364f3ci.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c4cDim5i",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005007170816779": {
+   "n": "Kits de Ferro de Solda Elétrico 2026 (SKU:10-IN-1)(16-IN-1)(20-IN-1)...",
+   "t": "Kits de Ferro de Solda Elétrico 2026 (SKU:10-IN-1)(16-IN-1)(20-IN-1) 60W com Temperatura Ajustável e Pontas Substituíveis",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 23.59,
+   "nota": 4.9,
+   "vendas": 3693,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S5691d119ab1c45c3a305427cd33f5abeD.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c45Eo0lK",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005009571623409": {
+   "n": "Ferro de solda inteligente ALIENTEK T90 PD 140W temperatura ajustável...",
+   "t": "Ferro de solda inteligente ALIENTEK T90 PD 140W temperatura ajustável DC 28V 80-450 ℃   Kit de estação de solda de soldagem C245 C210 T65 Fe",
+   "g": "Ferramentas",
+   "loja": "AliExpress",
+   "por": 268.58,
+   "nota": 4.9,
+   "vendas": 2607,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S8f023d9e60994f70b35b26cabc30297cq.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c40Dflmo",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Ferramentas",
+   "ic": "🔧"
+  },
+  "ali:1005009649230196": {
+   "n": "Ikape mini aspirador de pó para grãos de café moedor bateria barista...",
+   "t": "Ikape mini aspirador de pó para grãos de café moedor bateria barista acessórios aspirador de pó sem fio para carro portátil",
+   "g": "Carro",
+   "loja": "AliExpress",
+   "por": 139.59,
+   "nota": 4.9,
+   "vendas": 1559,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S3c90bfa8b6274cf086eb488200c5e28da.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3wbaudE",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "ali:1005010323880088": {
+   "n": "Aspirador de pó portátil sem fio para carro, 95000pa, forte sucção...",
+   "t": "Aspirador de pó portátil sem fio para carro, 95000pa, forte sucção, mini limpador portátil, soprador de alta potência para carro e casa",
+   "g": "Carro",
+   "loja": "AliExpress",
+   "por": 94.99,
+   "nota": 4.9,
+   "vendas": 1392,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S107e672bdaa54ca99116df51c42a9bc7U.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c2R3oBSs",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "ali:1005010585527424": {
+   "n": "Aspirador de pó para carro CENRR de alta sucção 210000 PA Aspirador...",
+   "t": "Aspirador de pó para carro CENRR de alta sucção 210000 PA Aspirador de pó sem fio Máquina de limpeza de alta pressão",
+   "g": "Carro",
+   "loja": "AliExpress",
+   "por": 135.59,
+   "nota": 4.9,
+   "vendas": 1374,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S88002fa343974f38b8799b80d98edabdS.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3J14CHw",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "ali:1005007170234886": {
+   "n": "Aspirador de Pó Portátil Sem Fio Recarregável para Carro, Sucção...",
+   "t": "Aspirador de Pó Portátil Sem Fio Recarregável para Carro, Sucção Forte, Uso Duplo Úmido e Seco, Mini Aspirador Portátil para Automóveis e Us",
+   "g": "Carro",
+   "loja": "AliExpress",
+   "por": 79.49,
+   "nota": 4.9,
+   "vendas": 1332,
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S6aaab44403924dfe974e9056d3cdcbebs.jpg",
+   "od": 0,
+   "link": "https://s.click.aliexpress.com/e/_c3jXeRNO",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "shp:19698331679": {
+   "n": "Suporte Celular Carro Veicular Trava Anti Queda 360º GPS Ventosa...",
+   "t": "Suporte Celular Carro Veicular Trava Anti Queda 360º GPS Ventosa Painel Anti Queda",
+   "g": "Carro",
+   "loja": "Shopee",
+   "por": 28.49,
+   "nota": 4.9,
+   "vendas": 4771,
+   "img": "https://cf.shopee.com.br/file/br-11134207-820m5-mrlbk4l9uex157",
+   "od": 0,
+   "link": "https://s.shopee.com.br/AUwerrXSgE",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "shp:23993565028": {
+   "n": "Suporte Celular Carro Veicular Trava Automática anti queda",
+   "t": "Suporte Celular Carro Veicular Trava Automática anti queda",
+   "g": "Carro",
+   "loja": "Shopee",
+   "por": 24.98,
+   "nota": 4.9,
+   "vendas": 2727,
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3m7hftjtxp779",
+   "od": 0,
+   "link": "https://s.shopee.com.br/6L75uCnK8J",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "shp:21898099575": {
+   "n": "Suporte Veicular Carro Para Celular 360 ° Giratório Universal...",
+   "t": "Suporte Veicular Carro Para Celular 360 ° Giratório Universal Multifuncional Ventilacao Ar JE-12",
+   "g": "Carro",
+   "loja": "Shopee",
+   "por": 17.99,
+   "nota": 4.9,
+   "vendas": 2136,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-7reo2-m82d3ghzzngx0d",
+   "od": 0,
+   "link": "https://s.shopee.com.br/5frP6yprUF",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "shp:19098752815": {
+   "n": "Suporte Veicular Carro Para Celular 360 ° Giratório Universal...",
+   "t": "Suporte Veicular Carro Para Celular 360 ° Giratório Universal Multifuncional Ventilacao Ar",
+   "g": "Carro",
+   "loja": "Shopee",
+   "por": 17.79,
+   "nota": 4.9,
+   "vendas": 2024,
+   "img": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljg30etzu9ibac",
+   "od": 0,
+   "link": "https://s.shopee.com.br/6VQW6VmgnK",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
+  },
+  "shp:58259501932": {
+   "n": "Suporte de Celular Carro 360º Giratório Universal Multifuncional...",
+   "t": "Suporte de Celular Carro 360º Giratório Universal Multifuncional Ventilacao Ar Condicionado Veicular",
+   "g": "Carro",
+   "loja": "Shopee",
+   "por": 18.99,
+   "nota": 4.9,
+   "vendas": 1759,
+   "img": "https://cf.shopee.com.br/file/sg-11134201-820lz-mnftce5xxzpea5",
+   "od": 0,
+   "link": "https://s.shopee.com.br/20y6kF3ovp",
+   "visto": "2026-12-26T19:45+00:00",
+   "cat": "Carro",
+   "ic": "🚗"
   }
  },
  "teclado-mecanico": {
