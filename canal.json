@@ -79,7 +79,6 @@
    }
   },
   "slots": {
-   "2026-11-02-12": 1,
    "2026-11-02-20": 1,
    "2026-11-03-12": 1,
    "2026-11-04-20": 1,
@@ -98,9 +97,20 @@
    "2026-12-18-20": 1,
    "2026-12-23-20": 1,
    "2026-12-24-20": 1,
-   "2026-12-25-20": 1
+   "2026-12-25-20": 1,
+   "2026-12-30-12": 1
   },
   "fila_zap": [
+   {
+    "d": "30/12 13:19",
+    "n": "Ralador de vegetais multifuncional, picador manual de 4 lados, aço...",
+    "txt": "*Ralador de vegetais multifuncional, picador manual de 4 lados, aço...*\n\n💰 *R$ 19,02* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +1 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3YDY2m4\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "30/12 12:58",
+    "n": "Descascador de Maçãs Manual Multifuncional com Lâminas de Aço Inoxidável...",
+    "txt": "*Descascador de Maçãs Manual Multifuncional com Lâminas de Aço Inoxidável...*\n\n💰 *R$ 52,69* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +2,9 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4SbPyzS\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
    {
     "d": "29/12 22:04",
     "n": "Carregador UGREEN GaN 35W, carregador USB com tecnologia PD3.0 e QC3.0...",
@@ -240,16 +250,6 @@
     "d": "26/12 10:10",
     "n": "Base para suporte de laptop, adequada para laptops e tablets, feita de...",
     "txt": "*Base para suporte de laptop, adequada para laptops e tablets, feita de...*\n\n💰 *R$ 25,80* na Shopee\n⭐ 4,9 · +2,4 mil vendidos na loja\n\n👉 https://s.shopee.com.br/3qPkC5ArBS\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "26/12 09:50",
-    "n": "CENRR 998000 PA aspirador de pó de carro poderoso portátil aspirador de pó...",
-    "txt": "*CENRR 998000 PA aspirador de pó de carro poderoso portátil aspirador de pó...*\n\n💰 *R$ 209,46* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +7,3 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4NLtAtU\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "25/12 21:31",
-    "n": "Suporte Dobrável Suporte Portátil Portátil Suporte Suporte Base de Suporte...",
-    "txt": "*Suporte Dobrável Suporte Portátil Portátil Suporte Suporte Base de Suporte...*\n\n💰 *R$ 38,39* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 5,0 · +2,4 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3llNJUA\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
    }
   ],
   "garimpo": {
@@ -2076,15 +2076,17 @@
    "shp:22094517850": "2026-12-28",
    "1005006995294624": "2026-12-29",
    "1005013265964770": "2026-12-29",
-   "1005010806352708": "2026-12-30"
+   "1005010806352708": "2026-12-30",
+   "1005010285362912": "2026-12-30",
+   "1005009806935156": "2026-12-30"
   },
-  "kw": 1041,
-  "ultimo": "2026-12-29 22:04",
+  "kw": 1046,
+  "ultimo": "2026-12-30 13:19",
   "dia": {
    "d": "2026-12-30",
-   "n": 0
+   "n": 2
   },
-  "ml_n": 725,
+  "ml_n": 728,
   "ml_extras": [
    {
     "d": "09/10 12:41",
@@ -2094,7 +2096,7 @@
   ],
   "vez_ml": false,
   "vez": 2,
-  "shopee_n": 1101,
+  "shopee_n": 1104,
   "shopee_q": {
    "Celular": 79,
    "Tech": 79,
@@ -2105,9 +2107,9 @@
    "Esportes": 79,
    "Casa": 79,
    "Eletro": 79,
-   "Ferramentas": 78,
-   "Carro": 78,
-   "Pet": 78,
+   "Ferramentas": 79,
+   "Carro": 79,
+   "Pet": 79,
    "Brinquedos": 78,
    "Bebês": 78
   }
