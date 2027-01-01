@@ -79,7 +79,6 @@
    }
   },
   "slots": {
-   "2026-11-02-20": 1,
    "2026-11-03-12": 1,
    "2026-11-04-20": 1,
    "2026-11-06-20": 1,
@@ -98,9 +97,25 @@
    "2026-12-23-20": 1,
    "2026-12-24-20": 1,
    "2026-12-25-20": 1,
-   "2026-12-30-12": 1
+   "2026-12-30-12": 1,
+   "2027-01-01-20": 1
   },
   "fila_zap": [
+   {
+    "d": "01/01 20:19",
+    "n": "Rato de jogos sem fios ATTACK SHARK X8 PLUS, 55 g, sensor PAW3395PRO...",
+    "txt": "*Rato de jogos sem fios ATTACK SHARK X8 PLUS, 55 g, sensor PAW3395PRO...*\n\n💰 *R$ 239,48* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 5,0 · +1 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c45gpHik\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "01/01 19:59",
+    "n": "1 unidade de broca cilíndrica pequena de 5,35 mm com topo liso, 2 vias...",
+    "txt": "*1 unidade de broca cilíndrica pequena de 5,35 mm com topo liso, 2 vias...*\n\n💰 *R$ 33,19* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 5,0 · +2,2 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c2RPVxJm\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
+   {
+    "d": "01/01 19:39",
+    "n": "Portátil ao ar livre sem fio bluetooth alto-falante soundbar rádio fm...",
+    "txt": "*Portátil ao ar livre sem fio bluetooth alto-falante soundbar rádio fm...*\n\n💰 *R$ 92,29* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +664 vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3HKFr8s\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
+   },
    {
     "d": "01/01 14:14",
     "n": "Máquina de Barba Recarregável Blackstone, Aparador Elétrico Rotativo para...",
@@ -235,21 +250,6 @@
     "d": "27/12 17:53",
     "n": "Kit 3 Chupetas de Silicone Pepeta Orto Fase 2 Menina 0125",
     "txt": "*Kit 3 Chupetas de Silicone Pepeta Orto Fase 2 Menina 0125*\n\n💰 *R$ 26,99* na Shopee\n⭐ 5,0 · +1,1 mil vendidos na loja\n\n👉 https://s.shopee.com.br/4LM3C3pNQP\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "27/12 17:33",
-    "n": "Porta-cartões de metal e alumínio multifuncional com bloqueio RFID...",
-    "txt": "*Porta-cartões de metal e alumínio multifuncional com bloqueio RFID...*\n\n💰 *R$ 23,81* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +6,3 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3H4b7eY\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "27/12 13:40",
-    "n": "Suporte para Celular de Carro com Carregador Sem Fio 15W, Montagem...",
-    "txt": "*Suporte para Celular de Carro com Carregador Sem Fio 15W, Montagem...*\n\n💰 *R$ 26,79* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +6,9 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c3DLkG2c\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
-   },
-   {
-    "d": "27/12 13:20",
-    "n": "5.0 inteligente bluetooth áudio óculos de sol ciclismo condução óculos...",
-    "txt": "*5.0 inteligente bluetooth áudio óculos de sol ciclismo condução óculos...*\n\n💰 *R$ 28,69* no AliExpress\nInternacional · chega em 1 a 4 semanas\n⭐ 4,9 · +8,5 mil vendidos na loja\n\n👉 https://s.click.aliexpress.com/e/_c4pk6gJA\nMais ofertas comparadas: kaivolt.com.br\n\n_Preço pode mudar a qualquer momento._"
    }
   ],
   "garimpo": {
@@ -1995,7 +1995,7 @@
    "1005007171011455": "2026-11-29",
    "1005010043983554": "2026-11-29",
    "shp:18277247167": "2026-11-30",
-   "1005013192744788": "2026-11-30",
+   "1005013192744788": "2027-01-01",
    "1005012308430804": "2026-11-30",
    "1005013266218211": "2026-11-30",
    "1005009718980847": "2026-12-03",
@@ -2084,15 +2084,17 @@
    "1005007170859058": "2026-12-31",
    "1005012640153580": "2027-01-01",
    "1005012918204814": "2027-01-01",
-   "1005006995360230": "2027-01-01"
+   "1005006995360230": "2027-01-01",
+   "1005006677917937": "2027-01-01",
+   "1005011653864661": "2027-01-01"
   },
-  "kw": 1062,
-  "ultimo": "2027-01-01 14:14",
+  "kw": 1065,
+  "ultimo": "2027-01-01 20:19",
   "dia": {
    "d": "2027-01-01",
-   "n": 3
+   "n": 6
   },
-  "ml_n": 736,
+  "ml_n": 739,
   "ml_extras": [
    {
     "d": "09/10 12:41",
@@ -2102,7 +2104,7 @@
   ],
   "vez_ml": false,
   "vez": 2,
-  "shopee_n": 1114,
+  "shopee_n": 1117,
   "shopee_q": {
    "Celular": 80,
    "Tech": 80,
@@ -2112,9 +2114,9 @@
    "Beleza": 80,
    "Esportes": 80,
    "Casa": 80,
-   "Eletro": 79,
-   "Ferramentas": 79,
-   "Carro": 79,
+   "Eletro": 80,
+   "Ferramentas": 80,
+   "Carro": 80,
    "Pet": 79,
    "Brinquedos": 79,
    "Bebês": 79
